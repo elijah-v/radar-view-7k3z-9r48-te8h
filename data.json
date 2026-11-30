@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-27T16:50:48+00:00",
+ "generated_at": "2026-11-30T11:52:48+00:00",
  "companies": [
   {
    "name": "CodeRabbit",
@@ -57,7 +57,7 @@
    "auto": false,
    "horizon": "now",
    "why_now": "SDR/BDR open, but the ad states no route to AE",
-   "signal_age": 107
+   "signal_age": 110
   },
   {
    "name": "Zenity",
@@ -83,8 +83,8 @@
    "source": "",
    "auto": false,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 12 days ago",
-   "signal_age": 12
+   "why_now": "UK / EMEA sales leader hire, 15 days ago",
+   "signal_age": 15
   },
   {
    "name": "incident.io",
@@ -110,8 +110,8 @@
    "source": "",
    "auto": true,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 43 days ago",
-   "signal_age": 43
+   "why_now": "UK / EMEA sales leader hire, 46 days ago",
+   "signal_age": 46
   },
   {
    "name": "Geordie AI",
@@ -153,7 +153,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 183
+   "signal_age": 186
   },
   {
    "name": "CloudBees",
@@ -195,7 +195,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 15
+   "signal_age": 18
   },
   {
    "name": "Cyera",
@@ -222,7 +222,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 141
+   "signal_age": 144
   },
   {
    "name": "Valarian",
@@ -249,7 +249,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 137
+   "signal_age": 140
   },
   {
    "name": "Arrakis",
@@ -276,7 +276,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 126
+   "signal_age": 129
   },
   {
    "name": "Fractile",
@@ -303,7 +303,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 10
+   "signal_age": 13
   },
   {
    "name": "Agon",
@@ -330,34 +330,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 4
-  },
-  {
-   "name": "Gradient Labs",
-   "sector": "Fintech",
-   "score": 64,
-   "status": "Watch",
-   "hiring": "No UK sales roles seen",
-   "parts": {
-    "team": 20,
-    "pay": 13,
-    "industry": 15,
-    "timing": 12,
-    "path": 4
-   },
-   "jobs": [],
-   "board": "https://jobs.ashbyhq.com/gradient-labs",
-   "board_kind": "ashby",
-   "board_verified": true,
-   "signal": "$26M Series A; US-first sales",
-   "signal_date": "2026-06-01",
-   "signal_kind": "funding",
-   "note": "",
-   "source": "",
-   "auto": false,
-   "horizon": "pipeline",
-   "why_now": "",
-   "signal_age": 179
+   "signal_age": 7
   },
   {
    "name": "Ankar",
@@ -384,7 +357,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 345
+   "signal_age": 348
   },
   {
    "name": "Model ML",
@@ -411,7 +384,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 10
+   "signal_age": 13
   },
   {
    "name": "BTIG",
@@ -438,7 +411,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 4
+   "signal_age": 7
   },
   {
    "name": "Goldman",
@@ -465,7 +438,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 0
+   "signal_age": 3
   },
   {
    "name": "Arrive",
@@ -492,7 +465,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 9
+   "signal_age": 12
   },
   {
    "name": "Mindgard",
@@ -519,7 +492,34 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 107
+   "signal_age": 110
+  },
+  {
+   "name": "Gradient Labs",
+   "sector": "Fintech",
+   "score": 58,
+   "status": "Watch",
+   "hiring": "No UK sales roles seen",
+   "parts": {
+    "team": 20,
+    "pay": 13,
+    "industry": 15,
+    "timing": 6,
+    "path": 4
+   },
+   "jobs": [],
+   "board": "https://jobs.ashbyhq.com/gradient-labs",
+   "board_kind": "ashby",
+   "board_verified": true,
+   "signal": "$26M Series A; US-first sales",
+   "signal_date": "2026-06-01",
+   "signal_kind": "funding",
+   "note": "",
+   "source": "",
+   "auto": false,
+   "horizon": "pipeline",
+   "why_now": "",
+   "signal_age": 182
   },
   {
    "name": "Tracebit",
@@ -563,11 +563,37 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 255
+   "signal_age": 258
   }
  ],
- "spotted": [],
+ "spotted": [
+  {
+   "name": "Ace Waves",
+   "score": 54,
+   "kind": "funding",
+   "title": "Ace Waves Raises $10M to Expand AI Support Agents to UK, US - The Recursive",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSXowbmlnMmo5ZmZ0R2FEc1VhdUR5blNoYTc0Y1VRV3YwZ042UjV6b2hQLWF2cHdnQzhXbXRGZVNuYkROM1Ywa0JETGthNUVCY01rRXZUNlR2b1JuTlk4VFBKd25IV1MzM1lLWk01c092dE1TRmFmUW52UVJkaURWV216dlBDemRsVG5lUmU2Vm5Fa1ZORVZMbkNjcVpvR0M0ZGgyMUNrTXIwR2liR1JUZ0VfVWNQN1N0V2c?oc=5",
+   "published": "2026-11-30",
+   "source": "The Recursive",
+   "sector": "Enterprise AI & data",
+   "covenant": false,
+   "tracked": false
+  }
+ ],
  "pipeline": [
+  {
+   "company": "Ace Waves",
+   "kind": "funding",
+   "date": "2026-11-30",
+   "title": "Ace Waves Raises $10M to Expand AI Support Agents to UK, US - The Recursive",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSXowbmlnMmo5ZmZ0R2FEc1VhdUR5blNoYTc0Y1VRV3YwZ042UjV6b2hQLWF2cHdnQzhXbXRGZVNuYkROM1Ywa0JETGthNUVCY01rRXZUNlR2b1JuTlk4VFBKd25IV1MzM1lLWk01c092dE1TRmFmUW52UVJkaURWV216dlBDemRsVG5lUmU2Vm5Fa1ZORVZMbkNjcVpvR0M0ZGgyMUNrTXIwR2liR1JUZ0VfVWNQN1N0V2c?oc=5",
+   "score": 54,
+   "sector": "Enterprise AI & data",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
   {
    "company": "Goldman",
    "kind": "leader",
@@ -821,7 +847,7 @@
    "date": "2026-06-01",
    "title": "$26M Series A; US-first sales",
    "link": "",
-   "score": 64,
+   "score": 58,
    "sector": "Fintech",
    "tracked": true,
    "hiring": "No UK sales roles seen",
