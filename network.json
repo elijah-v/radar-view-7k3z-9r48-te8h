@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T11:53:11+00:00",
+ "generated_at": "2026-11-30T19:32:26+00:00",
  "companies": [
   {
    "key": "boltz",
@@ -395,7 +395,7 @@
    "people_count": 0,
    "commercial_roles": [],
    "board": "https://job-boards.greenhouse.io/isomorphiclabs",
-   "open_roles": 38,
+   "open_roles": 39,
    "last_signal": "2026-05-13"
   },
   {

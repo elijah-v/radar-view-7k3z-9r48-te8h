@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T11:52:48+00:00",
+ "generated_at": "2026-11-30T19:32:03+00:00",
  "companies": [
   {
    "name": "CodeRabbit",
@@ -43,6 +43,23 @@
      "route": "none",
      "route_quote": "",
      "inbound_led": true,
+     "spanish": false
+    },
+    {
+     "title": "Account Executive DACH - Emerging Enterprise - London",
+     "location": "UK / Remote",
+     "url": "https://jobs.ashbyhq.com/coderabbit/37697076-c794-4699-b921-b7c82532242d",
+     "pay": "",
+     "kind": "ae",
+     "new": true,
+     "flags": [
+      "needs Dach?",
+      "needs German"
+     ],
+     "first_seen": "2026-11-30",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
      "spanish": false
     }
    ],
@@ -128,14 +145,14 @@
    },
    "jobs": [
     {
-     "title": "Account Executive, EMEA",
-     "location": "London Hybrid / Remote",
-     "url": "https://jobs.ashbyhq.com/geordieai/4100df8e-04ba-4e02-910c-e59d25292fc8",
+     "title": "Enterprise Account Executive - UK",
+     "location": "United Kingdom Remote / Remote",
+     "url": "https://jobs.ashbyhq.com/geordieai/992f1376-c6ed-42b9-a828-247d63d535d1",
      "pay": "",
      "kind": "ae",
-     "new": false,
+     "new": true,
      "flags": [],
-     "first_seen": "2026-07-27",
+     "first_seen": "2026-11-30",
      "route": "none",
      "route_quote": "",
      "inbound_led": false,
@@ -566,20 +583,7 @@
    "signal_age": 258
   }
  ],
- "spotted": [
-  {
-   "name": "Ace Waves",
-   "score": 54,
-   "kind": "funding",
-   "title": "Ace Waves Raises $10M to Expand AI Support Agents to UK, US - The Recursive",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSXowbmlnMmo5ZmZ0R2FEc1VhdUR5blNoYTc0Y1VRV3YwZ042UjV6b2hQLWF2cHdnQzhXbXRGZVNuYkROM1Ywa0JETGthNUVCY01rRXZUNlR2b1JuTlk4VFBKd25IV1MzM1lLWk01c092dE1TRmFmUW52UVJkaURWV216dlBDemRsVG5lUmU2Vm5Fa1ZORVZMbkNjcVpvR0M0ZGgyMUNrTXIwR2liR1JUZ0VfVWNQN1N0V2c?oc=5",
-   "published": "2026-11-30",
-   "source": "The Recursive",
-   "sector": "Enterprise AI & data",
-   "covenant": false,
-   "tracked": false
-  }
- ],
+ "spotted": [],
  "pipeline": [
   {
    "company": "Ace Waves",
