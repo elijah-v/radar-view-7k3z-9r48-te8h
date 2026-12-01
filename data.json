@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T19:32:03+00:00",
+ "generated_at": "2026-12-01T13:15:08+00:00",
  "companies": [
   {
    "name": "CodeRabbit",
@@ -51,7 +51,7 @@
      "url": "https://jobs.ashbyhq.com/coderabbit/37697076-c794-4699-b921-b7c82532242d",
      "pay": "",
      "kind": "ae",
-     "new": true,
+     "new": false,
      "flags": [
       "needs Dach?",
       "needs German"
@@ -74,7 +74,7 @@
    "auto": false,
    "horizon": "now",
    "why_now": "SDR/BDR open, but the ad states no route to AE",
-   "signal_age": 110
+   "signal_age": 111
   },
   {
    "name": "Zenity",
@@ -100,8 +100,8 @@
    "source": "",
    "auto": false,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 15 days ago",
-   "signal_age": 15
+   "why_now": "UK / EMEA sales leader hire, 16 days ago",
+   "signal_age": 16
   },
   {
    "name": "incident.io",
@@ -127,8 +127,8 @@
    "source": "",
    "auto": true,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 46 days ago",
-   "signal_age": 46
+   "why_now": "UK / EMEA sales leader hire, 47 days ago",
+   "signal_age": 47
   },
   {
    "name": "Geordie AI",
@@ -150,7 +150,7 @@
      "url": "https://jobs.ashbyhq.com/geordieai/992f1376-c6ed-42b9-a828-247d63d535d1",
      "pay": "",
      "kind": "ae",
-     "new": true,
+     "new": false,
      "flags": [],
      "first_seen": "2026-11-30",
      "route": "none",
@@ -170,7 +170,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 186
+   "signal_age": 187
   },
   {
    "name": "CloudBees",
@@ -186,6 +186,23 @@
     "path": 2
    },
    "jobs": [
+    {
+     "title": "Account Executive - German Speaking",
+     "location": "United Kingdom / Remote",
+     "url": "https://jobs.ashbyhq.com/cloudbees/8fc22c4e-5599-4e0a-851a-5d571cb106c4",
+     "pay": "",
+     "kind": "ae",
+     "new": true,
+     "flags": [
+      "needs German?",
+      "needs German"
+     ],
+     "first_seen": "2026-11-24",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": false
+    },
     {
      "title": "Account Executive - UK & Ireland Territories",
      "location": "United Kingdom / Remote",
@@ -212,7 +229,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 18
+   "signal_age": 19
   },
   {
    "name": "Cyera",
@@ -239,7 +256,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 144
+   "signal_age": 145
   },
   {
    "name": "Valarian",
@@ -266,7 +283,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 140
+   "signal_age": 141
   },
   {
    "name": "Arrakis",
@@ -293,7 +310,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 129
+   "signal_age": 130
   },
   {
    "name": "Fractile",
@@ -320,7 +337,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 13
+   "signal_age": 14
   },
   {
    "name": "Agon",
@@ -347,7 +364,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 7
+   "signal_age": 8
   },
   {
    "name": "Ankar",
@@ -374,7 +391,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 348
+   "signal_age": 349
   },
   {
    "name": "Model ML",
@@ -401,7 +418,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 13
+   "signal_age": 14
   },
   {
    "name": "BTIG",
@@ -428,7 +445,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 7
+   "signal_age": 8
   },
   {
    "name": "Goldman",
@@ -455,7 +472,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 3
+   "signal_age": 4
   },
   {
    "name": "Arrive",
@@ -482,7 +499,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 12
+   "signal_age": 13
   },
   {
    "name": "Mindgard",
@@ -509,7 +526,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 110
+   "signal_age": 111
   },
   {
    "name": "Gradient Labs",
@@ -536,7 +553,7 @@
    "auto": false,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 182
+   "signal_age": 183
   },
   {
    "name": "Tracebit",
@@ -580,11 +597,37 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 258
+   "signal_age": 259
   }
  ],
- "spotted": [],
+ "spotted": [
+  {
+   "name": "Scalo",
+   "score": 63,
+   "kind": "expansion",
+   "title": "Scalo opens London office at Lime Street to strengthen support for UK clients and accelerate growth across the region - EIN Presswire",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPY0J0NmtiaHNOaHdfQXc4WFk3QU41aTZmWFRqbGtCOGZCcUVIa2xhcUozT2UzdU1TdUwtYnBSQjRTejFid3RYVnNMbXl2d2V0WTYxeXJkV1Z1bnVlcW9xTG04UGpwaFZpeVFLbFdxcWE4cnE3WFdrX0d3c1l3NGNLS2pkUHFSVEx4LThnRkQwWEszel9nZElyX3VrUEh3aWhGOWVzYl91d1hYN21VQ05SMVAzeE5WX25nZUlyRWNSU2JhTkNva1Y0Tkp2TnV6YzU0WnBCdHlhZWxOT2RCWFpZdDZfZFpxMHpEbTZiOHUtTHNISHItOTJv?oc=5",
+   "published": "2026-12-01",
+   "source": "EIN Presswire",
+   "sector": "Other",
+   "covenant": false,
+   "tracked": true
+  }
+ ],
  "pipeline": [
+  {
+   "company": "Scalo",
+   "kind": "expansion",
+   "date": "2026-12-01",
+   "title": "Scalo opens London office at Lime Street to strengthen support for UK clients and accelerate growth across the region - EIN Presswire",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPY0J0NmtiaHNOaHdfQXc4WFk3QU41aTZmWFRqbGtCOGZCcUVIa2xhcUozT2UzdU1TdUwtYnBSQjRTejFid3RYVnNMbXl2d2V0WTYxeXJkV1Z1bnVlcW9xTG04UGpwaFZpeVFLbFdxcWE4cnE3WFdrX0d3c1l3NGNLS2pkUHFSVEx4LThnRkQwWEszel9nZElyX3VrUEh3aWhGOWVzYl91d1hYN21VQ05SMVAzeE5WX25nZUlyRWNSU2JhTkNva1Y0Tkp2TnV6YzU0WnBCdHlhZWxOT2RCWFpZdDZfZFpxMHpEbTZiOHUtTHNISHItOTJv?oc=5",
+   "score": 63,
+   "sector": "Other",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
   {
    "company": "Ace Waves",
    "kind": "funding",
