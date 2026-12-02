@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T13:15:31+00:00",
+ "generated_at": "2026-12-02T03:07:24+00:00",
  "companies": [
   {
    "key": "boltz",
@@ -35,7 +35,7 @@
    "people_count": 0,
    "commercial_roles": [],
    "board": "https://jobs.ashbyhq.com/boltz",
-   "open_roles": 10,
+   "open_roles": 11,
    "last_signal": "2026-11-18"
   },
   {
@@ -103,7 +103,7 @@
    "reason": {
     "kind": "hiring",
     "title": "Hiring commercial roles in the UK/Europe: (Senior) Account Executive, Business Development Associate",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "link": "https://apply.workable.com/helical"
    },
    "people_count": 0,
@@ -479,7 +479,7 @@
    "reason": {
     "kind": "hiring",
     "title": "Hiring commercial roles in the UK/Europe: Strategy & Solutions Lead",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "link": "https://jobs.ashbyhq.com/causaly"
    },
    "people_count": 0,
@@ -618,10 +618,10 @@
    "segment": "Pharma data & AI software",
    "model": "sells_to_pharma",
    "covenant": false,
-   "score": 47,
+   "score": 45,
    "parts": {
     "team": 6,
-    "momentum": 9,
+    "momentum": 7,
     "fit": 25,
     "uk": 7,
     "reach": 0

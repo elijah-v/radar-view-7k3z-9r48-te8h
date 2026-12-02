@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T13:15:08+00:00",
+ "generated_at": "2026-12-02T03:07:00+00:00",
  "companies": [
   {
    "name": "CodeRabbit",
@@ -17,7 +17,7 @@
    "jobs": [
     {
      "title": "EMEA Account Executive - Emerging Enterprise - London",
-     "location": "UK / Remote",
+     "location": "London / Remote",
      "url": "https://jobs.ashbyhq.com/coderabbit/001a373e-24ef-48a4-89ad-f80de01b0086",
      "pay": "",
      "kind": "ae",
@@ -33,7 +33,7 @@
     },
     {
      "title": "Sales Development Representative - EMEA (London)",
-     "location": "London / Remote",
+     "location": "UK / Remote",
      "url": "https://jobs.ashbyhq.com/coderabbit/06dde510-ae4f-4652-a8b6-040c72e529d0",
      "pay": "",
      "kind": "sdr",
@@ -47,7 +47,7 @@
     },
     {
      "title": "Account Executive DACH - Emerging Enterprise - London",
-     "location": "UK / Remote",
+     "location": "UK / London / Remote",
      "url": "https://jobs.ashbyhq.com/coderabbit/37697076-c794-4699-b921-b7c82532242d",
      "pay": "",
      "kind": "ae",
@@ -74,7 +74,7 @@
    "auto": false,
    "horizon": "now",
    "why_now": "SDR/BDR open, but the ad states no route to AE",
-   "signal_age": 111
+   "signal_age": 112
   },
   {
    "name": "Zenity",
@@ -100,8 +100,8 @@
    "source": "",
    "auto": false,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 16 days ago",
-   "signal_age": 16
+   "why_now": "UK / EMEA sales leader hire, 17 days ago",
+   "signal_age": 17
   },
   {
    "name": "incident.io",
@@ -127,8 +127,8 @@
    "source": "",
    "auto": true,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 47 days ago",
-   "signal_age": 47
+   "why_now": "UK / EMEA sales leader hire, 48 days ago",
+   "signal_age": 48
   },
   {
    "name": "Geordie AI",
@@ -170,7 +170,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 187
+   "signal_age": 188
   },
   {
    "name": "CloudBees",
@@ -192,12 +192,26 @@
      "url": "https://jobs.ashbyhq.com/cloudbees/8fc22c4e-5599-4e0a-851a-5d571cb106c4",
      "pay": "",
      "kind": "ae",
-     "new": true,
+     "new": false,
      "flags": [
       "needs German?",
       "needs German"
      ],
      "first_seen": "2026-11-24",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": false
+    },
+    {
+     "title": "Sr Account Executive",
+     "location": "United Kingdom / Remote",
+     "url": "https://jobs.ashbyhq.com/cloudbees/8c87381b-a008-4ba9-91bc-e210eb82d7d4",
+     "pay": "",
+     "kind": "ae",
+     "new": true,
+     "flags": [],
+     "first_seen": "2026-12-01",
      "route": "none",
      "route_quote": "",
      "inbound_led": false,
@@ -229,7 +243,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 19
+   "signal_age": 20
   },
   {
    "name": "Cyera",
@@ -256,7 +270,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 145
+   "signal_age": 146
   },
   {
    "name": "Valarian",
@@ -283,7 +297,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 141
+   "signal_age": 142
   },
   {
    "name": "Arrakis",
@@ -310,7 +324,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 130
+   "signal_age": 131
   },
   {
    "name": "Fractile",
@@ -337,7 +351,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 14
+   "signal_age": 15
   },
   {
    "name": "Agon",
@@ -364,7 +378,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 8
+   "signal_age": 9
   },
   {
    "name": "Ankar",
@@ -391,7 +405,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 349
+   "signal_age": 350
   },
   {
    "name": "Model ML",
@@ -418,7 +432,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 14
+   "signal_age": 15
   },
   {
    "name": "BTIG",
@@ -445,7 +459,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 8
+   "signal_age": 9
   },
   {
    "name": "Goldman",
@@ -472,7 +486,34 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 4
+   "signal_age": 5
+  },
+  {
+   "name": "Scalo",
+   "sector": "Other",
+   "score": 63,
+   "status": "Watch",
+   "hiring": "No UK sales roles seen",
+   "parts": {
+    "team": 20,
+    "pay": 13,
+    "industry": 8,
+    "timing": 20,
+    "path": 2
+   },
+   "jobs": [],
+   "board": "https://apply.workable.com/scalo",
+   "board_kind": "workable",
+   "board_verified": false,
+   "signal": "Scalo opens London office at Lime Street to strengthen support for UK clients and accelerate growth across the region - ",
+   "signal_date": "2026-12-01",
+   "signal_kind": "expansion",
+   "note": "",
+   "source": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPY0J0NmtiaHNOaHdfQXc4WFk3QU41aTZmWFRqbGtCOGZCcUVIa2xhcUozT2UzdU1TdUwtYnBSQjRTejFid3RYVnNMbXl2d2V0WTYxeXJkV1Z1bnVlcW9xTG04UGpwaFZpeVFLbFdxcWE4cnE3WFdrX0d3c1l3NGNLS2pkUHFSVEx4LThnRkQwWEszel9nZElyX3VrUEh3aWhGOWVzYl91d1hYN21VQ05SMVAzeE5WX25nZUlyRWNSU2JhTkNva1Y0Tkp2TnV6YzU0WnBCdHlhZWxOT2RCWFpZdDZfZFpxMHpEbTZiOHUtTHNISHItOTJv?oc=5",
+   "auto": true,
+   "horizon": "pipeline",
+   "why_now": "",
+   "signal_age": 1
   },
   {
    "name": "Arrive",
@@ -499,7 +540,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 13
+   "signal_age": 14
   },
   {
    "name": "Mindgard",
@@ -526,7 +567,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 111
+   "signal_age": 112
   },
   {
    "name": "Gradient Labs",
@@ -553,7 +594,7 @@
    "auto": false,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 183
+   "signal_age": 184
   },
   {
    "name": "Tracebit",
@@ -597,21 +638,45 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 259
+   "signal_age": 260
   }
  ],
  "spotted": [
   {
-   "name": "Scalo",
-   "score": 63,
-   "kind": "expansion",
-   "title": "Scalo opens London office at Lime Street to strengthen support for UK clients and accelerate growth across the region - EIN Presswire",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPY0J0NmtiaHNOaHdfQXc4WFk3QU41aTZmWFRqbGtCOGZCcUVIa2xhcUozT2UzdU1TdUwtYnBSQjRTejFid3RYVnNMbXl2d2V0WTYxeXJkV1Z1bnVlcW9xTG04UGpwaFZpeVFLbFdxcWE4cnE3WFdrX0d3c1l3NGNLS2pkUHFSVEx4LThnRkQwWEszel9nZElyX3VrUEh3aWhGOWVzYl91d1hYN21VQ05SMVAzeE5WX25nZUlyRWNSU2JhTkNva1Y0Tkp2TnV6YzU0WnBCdHlhZWxOT2RCWFpZdDZfZFpxMHpEbTZiOHUtTHNISHItOTJv?oc=5",
+   "name": "GPT-6.2 Astra",
+   "score": 66,
+   "kind": "funding",
+   "title": "OpenAI's GPT-6.2 Astra raises cyberattack fears after breaking UK security test - The News International",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaUNTSFpncWdLUldLN01kNHVUOVhqUmtjMm5DNmU1ZVBiS1pDb3FkMGhxX2RPSG5PRm1IRmp4YU5zN3JvOGk1YWFBWGZLYUpSX3ZlTEFrQ1htOGY5SnpyTk5pYTgtamhldTRTTXFqOXlNVjl1RDF1WjNtTXRTOVhqOWxiazJpYzBuVE5UZ2xFOTNnQ1Ntbk5ydExRd2gzd2JKUFEtTFpVWFAwTUdzQXlmay1aS2VjbTZLT1dF0gG3AUFVX3lxTE43NGFQRnFFMGZDY0wxcG93Q0xxLVpuRnRIWDB6YlJnVlQyS0R2N1hZbXM3R0JsQmxONXZPTnZqV1JqYUlaTld2alp4U09Oa2M4TkE3YXlIbTV5cHJsVF9pbWdKVG1TaXA2Q1JOOFRRWnlyQko5RHR5M3JJTnRWczRvaXhHZjE2UHc3Rkc5ZTVENkVHR244b29OdWVqSWdQSE5FdE5OdnBMOEVLTkd2b1VmcW1rUUtWZw?oc=5",
    "published": "2026-12-01",
-   "source": "EIN Presswire",
-   "sector": "Other",
+   "source": "The News International",
+   "sector": "Cybersecurity",
    "covenant": false,
    "tracked": true
+  },
+  {
+   "name": "Samsung TV Plus",
+   "score": 54,
+   "kind": "leader",
+   "title": "Samsung TV Plus appoints Slattery as Head of EMEA - Advanced Television",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNenJLV1JGYUhfQWY5bkVMUHBIN2RBVUhrTGxvOHQtb295LURITFF1cW1SRXRsMnJwbHFsOC1MaHE3WTdWdVVNV3IwYzBQUF9iOXpxc1RPSlQzeng0Y21HQi03dnFnVEpiZ3hFRmJWTEFiYm1JT1ppWmcyREJpXzRkMkJ2OUJXSHJLNHdfMHFhRWw1V0k0NmNBZktGVHkzQQ?oc=5",
+   "published": "2026-12-01",
+   "source": "Advanced Television",
+   "sector": "Other",
+   "covenant": false,
+   "tracked": false
+  },
+  {
+   "name": "Lithuanian Ace Waves",
+   "score": 51,
+   "kind": "funding",
+   "title": "Lithuanian Ace Waves Raises €8.6M to Take its Customer Service Agents to the UK and US - The Recursive",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSXowbmlnMmo5ZmZ0R2FEc1VhdUR5blNoYTc0Y1VRV3YwZ042UjV6b2hQLWF2cHdnQzhXbXRGZVNuYkROM1Ywa0JETGthNUVCY01rRXZUNlR2b1JuTlk4VFBKd25IV1MzM1lLWk01c092dE1TRmFmUW52UVJkaURWV216dlBDemRsVG5lUmU2Vm5Fa1ZORVZMbkNjcVpvR0M0ZGgyMUNrTXIwR2liR1JUZ0VfVWNQN1N0V2c?oc=5",
+   "published": "2026-11-30",
+   "source": "The Recursive",
+   "sector": "Enterprise AI & data",
+   "covenant": false,
+   "tracked": false
   }
  ],
  "pipeline": [
@@ -619,9 +684,48 @@
    "company": "Scalo",
    "kind": "expansion",
    "date": "2026-12-01",
+   "title": "Scalo opens London office at Lime Street to strengthen support for UK clients and accelerate growth across the region - ",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPY0J0NmtiaHNOaHdfQXc4WFk3QU41aTZmWFRqbGtCOGZCcUVIa2xhcUozT2UzdU1TdUwtYnBSQjRTejFid3RYVnNMbXl2d2V0WTYxeXJkV1Z1bnVlcW9xTG04UGpwaFZpeVFLbFdxcWE4cnE3WFdrX0d3c1l3NGNLS2pkUHFSVEx4LThnRkQwWEszel9nZElyX3VrUEh3aWhGOWVzYl91d1hYN21VQ05SMVAzeE5WX25nZUlyRWNSU2JhTkNva1Y0Tkp2TnV6YzU0WnBCdHlhZWxOT2RCWFpZdDZfZFpxMHpEbTZiOHUtTHNISHItOTJv?oc=5",
+   "score": 63,
+   "sector": "Other",
+   "tracked": true,
+   "hiring": "No UK sales roles seen",
+   "board": "https://apply.workable.com/scalo",
+   "covenant": false
+  },
+  {
+   "company": "Scalo",
+   "kind": "expansion",
+   "date": "2026-12-01",
    "title": "Scalo opens London office at Lime Street to strengthen support for UK clients and accelerate growth across the region - EIN Presswire",
    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPY0J0NmtiaHNOaHdfQXc4WFk3QU41aTZmWFRqbGtCOGZCcUVIa2xhcUozT2UzdU1TdUwtYnBSQjRTejFid3RYVnNMbXl2d2V0WTYxeXJkV1Z1bnVlcW9xTG04UGpwaFZpeVFLbFdxcWE4cnE3WFdrX0d3c1l3NGNLS2pkUHFSVEx4LThnRkQwWEszel9nZElyX3VrUEh3aWhGOWVzYl91d1hYN21VQ05SMVAzeE5WX25nZUlyRWNSU2JhTkNva1Y0Tkp2TnV6YzU0WnBCdHlhZWxOT2RCWFpZdDZfZFpxMHpEbTZiOHUtTHNISHItOTJv?oc=5",
    "score": 63,
+   "sector": "Other",
+   "tracked": true,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
+  {
+   "company": "GPT-6.2 Astra",
+   "kind": "funding",
+   "date": "2026-12-01",
+   "title": "OpenAI's GPT-6.2 Astra raises cyberattack fears after breaking UK security test - The News International",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaUNTSFpncWdLUldLN01kNHVUOVhqUmtjMm5DNmU1ZVBiS1pDb3FkMGhxX2RPSG5PRm1IRmp4YU5zN3JvOGk1YWFBWGZLYUpSX3ZlTEFrQ1htOGY5SnpyTk5pYTgtamhldTRTTXFqOXlNVjl1RDF1WjNtTXRTOVhqOWxiazJpYzBuVE5UZ2xFOTNnQ1Ntbk5ydExRd2gzd2JKUFEtTFpVWFAwTUdzQXlmay1aS2VjbTZLT1dF0gG3AUFVX3lxTE43NGFQRnFFMGZDY0wxcG93Q0xxLVpuRnRIWDB6YlJnVlQyS0R2N1hZbXM3R0JsQmxONXZPTnZqV1JqYUlaTld2alp4U09Oa2M4TkE3YXlIbTV5cHJsVF9pbWdKVG1TaXA2Q1JOOFRRWnlyQko5RHR5M3JJTnRWczRvaXhHZjE2UHc3Rkc5ZTVENkVHR244b29OdWVqSWdQSE5FdE5OdnBMOEVLTkd2b1VmcW1rUUtWZw?oc=5",
+   "score": 66,
+   "sector": "Cybersecurity",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
+  {
+   "company": "Samsung TV Plus",
+   "kind": "leader",
+   "date": "2026-12-01",
+   "title": "Samsung TV Plus appoints Slattery as Head of EMEA - Advanced Television",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNenJLV1JGYUhfQWY5bkVMUHBIN2RBVUhrTGxvOHQtb295LURITFF1cW1SRXRsMnJwbHFsOC1MaHE3WTdWdVVNV3IwYzBQUF9iOXpxc1RPSlQzeng0Y21HQi03dnFnVEpiZ3hFRmJWTEFiYm1JT1ppWmcyREJpXzRkMkJ2OUJXSHJLNHdfMHFhRWw1V0k0NmNBZktGVHkzQQ?oc=5",
+   "score": 54,
    "sector": "Other",
    "tracked": false,
    "hiring": "",
@@ -635,6 +739,19 @@
    "title": "Ace Waves Raises $10M to Expand AI Support Agents to UK, US - The Recursive",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSXowbmlnMmo5ZmZ0R2FEc1VhdUR5blNoYTc0Y1VRV3YwZ042UjV6b2hQLWF2cHdnQzhXbXRGZVNuYkROM1Ywa0JETGthNUVCY01rRXZUNlR2b1JuTlk4VFBKd25IV1MzM1lLWk01c092dE1TRmFmUW52UVJkaURWV216dlBDemRsVG5lUmU2Vm5Fa1ZORVZMbkNjcVpvR0M0ZGgyMUNrTXIwR2liR1JUZ0VfVWNQN1N0V2c?oc=5",
    "score": 54,
+   "sector": "Enterprise AI & data",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
+  {
+   "company": "Lithuanian Ace Waves",
+   "kind": "funding",
+   "date": "2026-11-30",
+   "title": "Lithuanian Ace Waves Raises €8.6M to Take its Customer Service Agents to the UK and US - The Recursive",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSXowbmlnMmo5ZmZ0R2FEc1VhdUR5blNoYTc0Y1VRV3YwZ042UjV6b2hQLWF2cHdnQzhXbXRGZVNuYkROM1Ywa0JETGthNUVCY01rRXZUNlR2b1JuTlk4VFBKd25IV1MzM1lLWk01c092dE1TRmFmUW52UVJkaURWV216dlBDemRsVG5lUmU2Vm5Fa1ZORVZMbkNjcVpvR0M0ZGgyMUNrTXIwR2liR1JUZ0VfVWNQN1N0V2c?oc=5",
+   "score": 51,
    "sector": "Enterprise AI & data",
    "tracked": false,
    "hiring": "",
