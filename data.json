@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T03:07:00+00:00",
+ "generated_at": "2026-12-03T07:52:45+00:00",
  "companies": [
   {
    "name": "CodeRabbit",
@@ -33,7 +33,7 @@
     },
     {
      "title": "Sales Development Representative - EMEA (London)",
-     "location": "UK / Remote",
+     "location": "London / Remote",
      "url": "https://jobs.ashbyhq.com/coderabbit/06dde510-ae4f-4652-a8b6-040c72e529d0",
      "pay": "",
      "kind": "sdr",
@@ -74,7 +74,7 @@
    "auto": false,
    "horizon": "now",
    "why_now": "SDR/BDR open, but the ad states no route to AE",
-   "signal_age": 112
+   "signal_age": 113
   },
   {
    "name": "Zenity",
@@ -100,8 +100,8 @@
    "source": "",
    "auto": false,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 17 days ago",
-   "signal_age": 17
+   "why_now": "UK / EMEA sales leader hire, 18 days ago",
+   "signal_age": 18
   },
   {
    "name": "incident.io",
@@ -127,8 +127,8 @@
    "source": "",
    "auto": true,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 48 days ago",
-   "signal_age": 48
+   "why_now": "UK / EMEA sales leader hire, 49 days ago",
+   "signal_age": 49
   },
   {
    "name": "Geordie AI",
@@ -170,7 +170,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 188
+   "signal_age": 189
   },
   {
    "name": "CloudBees",
@@ -205,11 +205,11 @@
     },
     {
      "title": "Sr Account Executive",
-     "location": "United Kingdom / Remote",
+     "location": "London / Remote",
      "url": "https://jobs.ashbyhq.com/cloudbees/8c87381b-a008-4ba9-91bc-e210eb82d7d4",
      "pay": "",
      "kind": "ae",
-     "new": true,
+     "new": false,
      "flags": [],
      "first_seen": "2026-12-01",
      "route": "none",
@@ -219,7 +219,7 @@
     },
     {
      "title": "Account Executive - UK & Ireland Territories",
-     "location": "United Kingdom / Remote",
+     "location": "London / Remote",
      "url": "https://jobs.ashbyhq.com/cloudbees/dd5d9c94-c6ff-41f9-b633-620999ea364f",
      "pay": "",
      "kind": "ae",
@@ -243,7 +243,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 20
+   "signal_age": 21
   },
   {
    "name": "Cyera",
@@ -270,7 +270,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 146
+   "signal_age": 147
   },
   {
    "name": "Valarian",
@@ -297,7 +297,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 142
+   "signal_age": 143
   },
   {
    "name": "Arrakis",
@@ -324,7 +324,34 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 131
+   "signal_age": 132
+  },
+  {
+   "name": "GPT-6.2 Astra",
+   "sector": "Cybersecurity",
+   "score": 66,
+   "status": "Watch",
+   "hiring": "Job board not found",
+   "parts": {
+    "team": 20,
+    "pay": 6,
+    "industry": 20,
+    "timing": 18,
+    "path": 2
+   },
+   "jobs": [],
+   "board": "",
+   "board_kind": "none",
+   "board_verified": false,
+   "signal": "OpenAI's GPT-6.2 Astra raises cyberattack fears after breaking UK security test - The News International",
+   "signal_date": "2026-12-01",
+   "signal_kind": "funding",
+   "note": "",
+   "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaUNTSFpncWdLUldLN01kNHVUOVhqUmtjMm5DNmU1ZVBiS1pDb3FkMGhxX2RPSG5PRm1IRmp4YU5zN3JvOGk1YWFBWGZLYUpSX3ZlTEFrQ1htOGY5SnpyTk5pYTgtamhldTRTTXFqOXlNVjl1RDF1WjNtTXRTOVhqOWxiazJpYzBuVE5UZ2xFOTNnQ1Ntbk5ydExRd2gzd2JKUFEtTFpVWFAwTUdzQXlmay1aS2VjbTZLT1dF0gG3AUFVX3lxTE43NGFQRnFFMGZDY0wxcG93Q0xxLVpuRnRIWDB6YlJnVlQyS0R2N1hZbXM3R0JsQmxONXZPTnZqV1JqYUlaTld2alp4U09Oa2M4TkE3YXlIbTV5cHJsVF9pbWdKVG1TaXA2Q1JOOFRRWnlyQko5RHR5M3JJTnRWczRvaXhHZjE2UHc3Rkc5ZTVENkVHR244b29OdWVqSWdQSE5FdE5OdnBMOEVLTkd2b1VmcW1rUUtWZw?oc=5",
+   "auto": true,
+   "horizon": "pipeline",
+   "why_now": "",
+   "signal_age": 2
   },
   {
    "name": "Fractile",
@@ -351,7 +378,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 15
+   "signal_age": 16
   },
   {
    "name": "Agon",
@@ -378,7 +405,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 9
+   "signal_age": 10
   },
   {
    "name": "Ankar",
@@ -405,7 +432,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 350
+   "signal_age": 351
   },
   {
    "name": "Model ML",
@@ -432,7 +459,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 15
+   "signal_age": 16
   },
   {
    "name": "BTIG",
@@ -459,7 +486,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 9
+   "signal_age": 10
   },
   {
    "name": "Goldman",
@@ -486,7 +513,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 5
+   "signal_age": 6
   },
   {
    "name": "Scalo",
@@ -513,7 +540,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 1
+   "signal_age": 2
   },
   {
    "name": "Arrive",
@@ -540,7 +567,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 14
+   "signal_age": 15
   },
   {
    "name": "Mindgard",
@@ -567,7 +594,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 112
+   "signal_age": 113
   },
   {
    "name": "Gradient Labs",
@@ -594,7 +621,7 @@
    "auto": false,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 184
+   "signal_age": 185
   },
   {
    "name": "Tracebit",
@@ -638,48 +665,61 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 260
+   "signal_age": 261
   }
  ],
  "spotted": [
   {
-   "name": "GPT-6.2 Astra",
-   "score": 66,
+   "name": "Jeff Dean",
+   "score": 77,
    "kind": "funding",
-   "title": "OpenAI's GPT-6.2 Astra raises cyberattack fears after breaking UK security test - The News International",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaUNTSFpncWdLUldLN01kNHVUOVhqUmtjMm5DNmU1ZVBiS1pDb3FkMGhxX2RPSG5PRm1IRmp4YU5zN3JvOGk1YWFBWGZLYUpSX3ZlTEFrQ1htOGY5SnpyTk5pYTgtamhldTRTTXFqOXlNVjl1RDF1WjNtTXRTOVhqOWxiazJpYzBuVE5UZ2xFOTNnQ1Ntbk5ydExRd2gzd2JKUFEtTFpVWFAwTUdzQXlmay1aS2VjbTZLT1dF0gG3AUFVX3lxTE43NGFQRnFFMGZDY0wxcG93Q0xxLVpuRnRIWDB6YlJnVlQyS0R2N1hZbXM3R0JsQmxONXZPTnZqV1JqYUlaTld2alp4U09Oa2M4TkE3YXlIbTV5cHJsVF9pbWdKVG1TaXA2Q1JOOFRRWnlyQko5RHR5M3JJTnRWczRvaXhHZjE2UHc3Rkc5ZTVENkVHR244b29OdWVqSWdQSE5FdE5OdnBMOEVLTkd2b1VmcW1rUUtWZw?oc=5",
-   "published": "2026-12-01",
-   "source": "The News International",
-   "sector": "Cybersecurity",
+   "title": "Former Google chief scientist Jeff Dean raises $1.2 billion for AI startup - FT - Investing.com UK",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWGRSQS1ZTzhQMXRLaThaTWNNZEpGVmd2WF9zRnBUTXNtdlo1aEpsX05TQ2R2WXJSREdnOE9lYVFqYmFzQ1RLMEtPbjdRa0NweEJLdTJuVlNERkVIOVNsWncxZW5fNDdPYmg5dnlHOGNFUGFXT2ZCY0RhLWNWZDZ2YmM3ckx4dDFtYnhCTUFyTXN4dm1iRjNLWDZGWjZGb19EdWdIbUd2bE5hX1RvSFMzendBbVcyQXZQUWxuTDNkdlVmdEVNTWpOSnEzVW0?oc=5",
+   "published": "2026-12-02",
+   "source": "Investing.com UK",
+   "sector": "Enterprise AI & data",
    "covenant": false,
    "tracked": true
   },
   {
-   "name": "Samsung TV Plus",
-   "score": 54,
-   "kind": "leader",
-   "title": "Samsung TV Plus appoints Slattery as Head of EMEA - Advanced Television",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNenJLV1JGYUhfQWY5bkVMUHBIN2RBVUhrTGxvOHQtb295LURITFF1cW1SRXRsMnJwbHFsOC1MaHE3WTdWdVVNV3IwYzBQUF9iOXpxc1RPSlQzeng0Y21HQi03dnFnVEpiZ3hFRmJWTEFiYm1JT1ppWmcyREJpXzRkMkJ2OUJXSHJLNHdfMHFhRWw1V0k0NmNBZktGVHkzQQ?oc=5",
+   "name": "Quandela",
+   "score": 56,
+   "kind": "funding",
+   "title": "French startup Quandela raises €130m to scale quantum chip production across Europe - BeBeez International",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRm0weEVXWW1OSE84WVFCZmtMMEYxeWVnSFJNNzFpdG04UmxpYXVabTVKMHNacEplSkN3SE1ZRE9QbXVaTjVrcWF2bVFqWEN0X0VWSGY4M2VRMlFSRks1UUpoenl3WTdPUWpqVkFJR3dLUF9pc2JhX0ZJcE1adXc3VXFnbC1BWDljd0ttQ0JWeDIwTDVLSVk1RUV0NlltazJtbXNFOUJWU2EtMzh3aU5tYWNfaw?oc=5",
    "published": "2026-12-01",
-   "source": "Advanced Television",
+   "source": "BeBeez International",
    "sector": "Other",
    "covenant": false,
    "tracked": false
   },
   {
-   "name": "Lithuanian Ace Waves",
-   "score": 51,
+   "name": "Cenotian",
+   "score": 52,
    "kind": "funding",
-   "title": "Lithuanian Ace Waves Raises €8.6M to Take its Customer Service Agents to the UK and US - The Recursive",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSXowbmlnMmo5ZmZ0R2FEc1VhdUR5blNoYTc0Y1VRV3YwZ042UjV6b2hQLWF2cHdnQzhXbXRGZVNuYkROM1Ywa0JETGthNUVCY01rRXZUNlR2b1JuTlk4VFBKd25IV1MzM1lLWk01c092dE1TRmFmUW52UVJkaURWV216dlBDemRsVG5lUmU2Vm5Fa1ZORVZMbkNjcVpvR0M0ZGgyMUNrTXIwR2liR1JUZ0VfVWNQN1N0V2c?oc=5",
-   "published": "2026-11-30",
-   "source": "The Recursive",
-   "sector": "Enterprise AI & data",
+   "title": "Cenotian raises $48M to fund robot rollouts in Europe and the US - The Next Web",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fbUU5Qk5xaDJucWw0VzhQRlpNOHY2aXRmd2dOa2tkenRWVXRhVTJFR1E1WjRhSDlYU2tWRUM0WXRrZlQ4anF6OVBwWG5NVTlKQkhHekxNRmlqSU1HbnBJTGZxVi1EaTBqWGk4c00yanNXeUk?oc=5",
+   "published": "2026-12-01",
+   "source": "The Next Web",
+   "sector": "Other",
    "covenant": false,
    "tracked": false
   }
  ],
  "pipeline": [
+  {
+   "company": "Jeff Dean",
+   "kind": "funding",
+   "date": "2026-12-02",
+   "title": "Former Google chief scientist Jeff Dean raises $1.2 billion for AI startup - FT - Investing.com UK",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWGRSQS1ZTzhQMXRLaThaTWNNZEpGVmd2WF9zRnBUTXNtdlo1aEpsX05TQ2R2WXJSREdnOE9lYVFqYmFzQ1RLMEtPbjdRa0NweEJLdTJuVlNERkVIOVNsWncxZW5fNDdPYmg5dnlHOGNFUGFXT2ZCY0RhLWNWZDZ2YmM3ckx4dDFtYnhCTUFyTXN4dm1iRjNLWDZGWjZGb19EdWdIbUd2bE5hX1RvSFMzendBbVcyQXZQUWxuTDNkdlVmdEVNTWpOSnEzVW0?oc=5",
+   "score": 77,
+   "sector": "Enterprise AI & data",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
   {
    "company": "Scalo",
    "kind": "expansion",
@@ -691,6 +731,19 @@
    "tracked": true,
    "hiring": "No UK sales roles seen",
    "board": "https://apply.workable.com/scalo",
+   "covenant": false
+  },
+  {
+   "company": "GPT-6.2 Astra",
+   "kind": "funding",
+   "date": "2026-12-01",
+   "title": "OpenAI's GPT-6.2 Astra raises cyberattack fears after breaking UK security test - The News International",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaUNTSFpncWdLUldLN01kNHVUOVhqUmtjMm5DNmU1ZVBiS1pDb3FkMGhxX2RPSG5PRm1IRmp4YU5zN3JvOGk1YWFBWGZLYUpSX3ZlTEFrQ1htOGY5SnpyTk5pYTgtamhldTRTTXFqOXlNVjl1RDF1WjNtTXRTOVhqOWxiazJpYzBuVE5UZ2xFOTNnQ1Ntbk5ydExRd2gzd2JKUFEtTFpVWFAwTUdzQXlmay1aS2VjbTZLT1dF0gG3AUFVX3lxTE43NGFQRnFFMGZDY0wxcG93Q0xxLVpuRnRIWDB6YlJnVlQyS0R2N1hZbXM3R0JsQmxONXZPTnZqV1JqYUlaTld2alp4U09Oa2M4TkE3YXlIbTV5cHJsVF9pbWdKVG1TaXA2Q1JOOFRRWnlyQko5RHR5M3JJTnRWczRvaXhHZjE2UHc3Rkc5ZTVENkVHR244b29OdWVqSWdQSE5FdE5OdnBMOEVLTkd2b1VmcW1rUUtWZw?oc=5",
+   "score": 66,
+   "sector": "Cybersecurity",
+   "tracked": true,
+   "hiring": "Job board not found",
+   "board": "",
    "covenant": false
   },
   {
@@ -707,25 +760,38 @@
    "covenant": false
   },
   {
-   "company": "GPT-6.2 Astra",
-   "kind": "funding",
-   "date": "2026-12-01",
-   "title": "OpenAI's GPT-6.2 Astra raises cyberattack fears after breaking UK security test - The News International",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaUNTSFpncWdLUldLN01kNHVUOVhqUmtjMm5DNmU1ZVBiS1pDb3FkMGhxX2RPSG5PRm1IRmp4YU5zN3JvOGk1YWFBWGZLYUpSX3ZlTEFrQ1htOGY5SnpyTk5pYTgtamhldTRTTXFqOXlNVjl1RDF1WjNtTXRTOVhqOWxiazJpYzBuVE5UZ2xFOTNnQ1Ntbk5ydExRd2gzd2JKUFEtTFpVWFAwTUdzQXlmay1aS2VjbTZLT1dF0gG3AUFVX3lxTE43NGFQRnFFMGZDY0wxcG93Q0xxLVpuRnRIWDB6YlJnVlQyS0R2N1hZbXM3R0JsQmxONXZPTnZqV1JqYUlaTld2alp4U09Oa2M4TkE3YXlIbTV5cHJsVF9pbWdKVG1TaXA2Q1JOOFRRWnlyQko5RHR5M3JJTnRWczRvaXhHZjE2UHc3Rkc5ZTVENkVHR244b29OdWVqSWdQSE5FdE5OdnBMOEVLTkd2b1VmcW1rUUtWZw?oc=5",
-   "score": 66,
-   "sector": "Cybersecurity",
-   "tracked": false,
-   "hiring": "",
-   "board": "",
-   "covenant": false
-  },
-  {
    "company": "Samsung TV Plus",
    "kind": "leader",
    "date": "2026-12-01",
    "title": "Samsung TV Plus appoints Slattery as Head of EMEA - Advanced Television",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNenJLV1JGYUhfQWY5bkVMUHBIN2RBVUhrTGxvOHQtb295LURITFF1cW1SRXRsMnJwbHFsOC1MaHE3WTdWdVVNV3IwYzBQUF9iOXpxc1RPSlQzeng0Y21HQi03dnFnVEpiZ3hFRmJWTEFiYm1JT1ppWmcyREJpXzRkMkJ2OUJXSHJLNHdfMHFhRWw1V0k0NmNBZktGVHkzQQ?oc=5",
    "score": 54,
+   "sector": "Other",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
+  {
+   "company": "Quandela",
+   "kind": "funding",
+   "date": "2026-12-01",
+   "title": "French startup Quandela raises €130m to scale quantum chip production across Europe - BeBeez International",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRm0weEVXWW1OSE84WVFCZmtMMEYxeWVnSFJNNzFpdG04UmxpYXVabTVKMHNacEplSkN3SE1ZRE9QbXVaTjVrcWF2bVFqWEN0X0VWSGY4M2VRMlFSRks1UUpoenl3WTdPUWpqVkFJR3dLUF9pc2JhX0ZJcE1adXc3VXFnbC1BWDljd0ttQ0JWeDIwTDVLSVk1RUV0NlltazJtbXNFOUJWU2EtMzh3aU5tYWNfaw?oc=5",
+   "score": 56,
+   "sector": "Other",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
+  {
+   "company": "Cenotian",
+   "kind": "funding",
+   "date": "2026-12-01",
+   "title": "Cenotian raises $48M to fund robot rollouts in Europe and the US - The Next Web",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fbUU5Qk5xaDJucWw0VzhQRlpNOHY2aXRmd2dOa2tkenRWVXRhVTJFR1E1WjRhSDlYU2tWRUM0WXRrZlQ4anF6OVBwWG5NVTlKQkhHekxNRmlqSU1HbnBJTGZxVi1EaTBqWGk4c00yanNXeUk?oc=5",
+   "score": 52,
    "sector": "Other",
    "tracked": false,
    "hiring": "",
