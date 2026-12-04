@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T07:52:45+00:00",
+ "generated_at": "2026-12-04T10:09:02+00:00",
  "companies": [
   {
    "name": "CodeRabbit",
@@ -74,7 +74,7 @@
    "auto": false,
    "horizon": "now",
    "why_now": "SDR/BDR open, but the ad states no route to AE",
-   "signal_age": 113
+   "signal_age": 114
   },
   {
    "name": "Zenity",
@@ -100,8 +100,8 @@
    "source": "",
    "auto": false,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 18 days ago",
-   "signal_age": 18
+   "why_now": "UK / EMEA sales leader hire, 19 days ago",
+   "signal_age": 19
   },
   {
    "name": "incident.io",
@@ -127,8 +127,8 @@
    "source": "",
    "auto": true,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 49 days ago",
-   "signal_age": 49
+   "why_now": "UK / EMEA sales leader hire, 50 days ago",
+   "signal_age": 50
   },
   {
    "name": "Geordie AI",
@@ -170,7 +170,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 189
+   "signal_age": 190
   },
   {
    "name": "CloudBees",
@@ -243,7 +243,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 21
+   "signal_age": 22
   },
   {
    "name": "Cyera",
@@ -270,7 +270,34 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 147
+   "signal_age": 148
+  },
+  {
+   "name": "Jeff Dean",
+   "sector": "Enterprise AI & data",
+   "score": 77,
+   "status": "Watch",
+   "hiring": "No UK sales roles seen",
+   "parts": {
+    "team": 20,
+    "pay": 20,
+    "industry": 17,
+    "timing": 18,
+    "path": 2
+   },
+   "jobs": [],
+   "board": "https://apply.workable.com/jeff",
+   "board_kind": "workable",
+   "board_verified": false,
+   "signal": "Former Google chief scientist Jeff Dean raises $1.2 billion for AI startup - FT - Investing.com UK",
+   "signal_date": "2026-12-02",
+   "signal_kind": "funding",
+   "note": "",
+   "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWGRSQS1ZTzhQMXRLaThaTWNNZEpGVmd2WF9zRnBUTXNtdlo1aEpsX05TQ2R2WXJSREdnOE9lYVFqYmFzQ1RLMEtPbjdRa0NweEJLdTJuVlNERkVIOVNsWncxZW5fNDdPYmg5dnlHOGNFUGFXT2ZCY0RhLWNWZDZ2YmM3ckx4dDFtYnhCTUFyTXN4dm1iRjNLWDZGWjZGb19EdWdIbUd2bE5hX1RvSFMzendBbVcyQXZQUWxuTDNkdlVmdEVNTWpOSnEzVW0?oc=5",
+   "auto": true,
+   "horizon": "pipeline",
+   "why_now": "",
+   "signal_age": 2
   },
   {
    "name": "Valarian",
@@ -297,7 +324,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 143
+   "signal_age": 144
   },
   {
    "name": "Arrakis",
@@ -324,7 +351,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 132
+   "signal_age": 133
   },
   {
    "name": "GPT-6.2 Astra",
@@ -351,7 +378,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 2
+   "signal_age": 3
   },
   {
    "name": "Fractile",
@@ -378,7 +405,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 16
+   "signal_age": 17
   },
   {
    "name": "Agon",
@@ -405,7 +432,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 10
+   "signal_age": 11
   },
   {
    "name": "Ankar",
@@ -432,7 +459,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 351
+   "signal_age": 352
   },
   {
    "name": "Model ML",
@@ -459,7 +486,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 16
+   "signal_age": 17
   },
   {
    "name": "BTIG",
@@ -486,7 +513,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 10
+   "signal_age": 11
   },
   {
    "name": "Goldman",
@@ -513,7 +540,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 6
+   "signal_age": 7
   },
   {
    "name": "Scalo",
@@ -540,7 +567,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 2
+   "signal_age": 3
   },
   {
    "name": "Arrive",
@@ -567,7 +594,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 15
+   "signal_age": 16
   },
   {
    "name": "Mindgard",
@@ -594,7 +621,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 113
+   "signal_age": 114
   },
   {
    "name": "Gradient Labs",
@@ -621,7 +648,7 @@
    "auto": false,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 185
+   "signal_age": 186
   },
   {
    "name": "Tracebit",
@@ -665,48 +692,74 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 261
+   "signal_age": 262
   }
  ],
  "spotted": [
   {
-   "name": "Jeff Dean",
-   "score": 77,
+   "name": "Hiverge",
+   "score": 61,
    "kind": "funding",
-   "title": "Former Google chief scientist Jeff Dean raises $1.2 billion for AI startup - FT - Investing.com UK",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWGRSQS1ZTzhQMXRLaThaTWNNZEpGVmd2WF9zRnBUTXNtdlo1aEpsX05TQ2R2WXJSREdnOE9lYVFqYmFzQ1RLMEtPbjdRa0NweEJLdTJuVlNERkVIOVNsWncxZW5fNDdPYmg5dnlHOGNFUGFXT2ZCY0RhLWNWZDZ2YmM3ckx4dDFtYnhCTUFyTXN4dm1iRjNLWDZGWjZGb19EdWdIbUd2bE5hX1RvSFMzendBbVcyQXZQUWxuTDNkdlVmdEVNTWpOSnEzVW0?oc=5",
-   "published": "2026-12-02",
-   "source": "Investing.com UK",
+   "title": "Cambridge AI startup Hiverge raises $40m in NVIDIA-backed round - BusinessCloud",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTHR3ek91VzJZYThpd3ExcWFZYmpaMU0zYmxhdEo5QndhdDN0RlpXQlNWbllicTFkcUJqWFdMbldocDJlTVR0VkpVQ09WNV9HUFZRcW5xUnVWd28yWV9KZjdablJmUUhoYkZhaFBTNXRuazFPQnRNRm1FUlpMZlBTdFRGTUVLTWRkOGp2Y0g5YzJjRTZDaHhLMUFNLU8?oc=5",
+   "published": "2026-12-03",
+   "source": "BusinessCloud",
    "sector": "Enterprise AI & data",
    "covenant": false,
    "tracked": true
   },
   {
-   "name": "Quandela",
-   "score": 56,
-   "kind": "funding",
-   "title": "French startup Quandela raises €130m to scale quantum chip production across Europe - BeBeez International",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRm0weEVXWW1OSE84WVFCZmtMMEYxeWVnSFJNNzFpdG04UmxpYXVabTVKMHNacEplSkN3SE1ZRE9QbXVaTjVrcWF2bVFqWEN0X0VWSGY4M2VRMlFSRks1UUpoenl3WTdPUWpqVkFJR3dLUF9pc2JhX0ZJcE1adXc3VXFnbC1BWDljd0ttQ0JWeDIwTDVLSVk1RUV0NlltazJtbXNFOUJWU2EtMzh3aU5tYWNfaw?oc=5",
-   "published": "2026-12-01",
-   "source": "BeBeez International",
-   "sector": "Other",
+   "name": "ClickUp",
+   "score": 60,
+   "kind": "expansion",
+   "title": "ClickUp opens Dublin EMEA headquarters as AI usage surges - Think Business",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZVM0QnhtNlotUzFrRU50eVJGWl9mNlVxMEJ6MWc4Z2YyVEpjQV95YVE1VzRUUms2UlZtME5DUm9NYWhPelRmRlhkM0d1cV9KN1dZdHNYOEFiNUhMQ1paeDJtVE9OWlNXOTRHOEZnS2x6NWNfSk1OMDlHMXVhWUoxQ3BzTQ?oc=5",
+   "published": "2026-12-03",
+   "source": "Think Business",
+   "sector": "Enterprise AI & data",
    "covenant": false,
-   "tracked": false
+   "tracked": true
   },
   {
-   "name": "Cenotian",
-   "score": 52,
+   "name": "Sequoia",
+   "score": 54,
    "kind": "funding",
-   "title": "Cenotian raises $48M to fund robot rollouts in Europe and the US - The Next Web",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fbUU5Qk5xaDJucWw0VzhQRlpNOHY2aXRmd2dOa2tkenRWVXRhVTJFR1E1WjRhSDlYU2tWRUM0WXRrZlQ4anF6OVBwWG5NVTlKQkhHekxNRmlqSU1HbnBJTGZxVi1EaTBqWGk4c00yanNXeUk?oc=5",
-   "published": "2026-12-01",
-   "source": "The Next Web",
+   "title": "Sequoia Closes London Office It Opened in 2020 [2026] - shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSkhsMXZKTWZ4YnMwV1pxSmdIM0ZUeUFPQ2xRUWg1Q3haOGcyVGo2dkdqdGtTQjRLOVhVZ3NMQVh1NDV0N0ZBbWI0TTlpUnljOHpYdm1RWjUtLV85Z3NiT1hOdmE1eTQyVmJLSE44Wl9iMndGakNPOXhsb0ZuRXFheA?oc=5",
+   "published": "2026-11-30",
+   "source": "shattered.io",
    "sector": "Other",
    "covenant": false,
    "tracked": false
   }
  ],
  "pipeline": [
+  {
+   "company": "Hiverge",
+   "kind": "funding",
+   "date": "2026-12-03",
+   "title": "Cambridge AI startup Hiverge raises $40m in NVIDIA-backed round - BusinessCloud",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTHR3ek91VzJZYThpd3ExcWFZYmpaMU0zYmxhdEo5QndhdDN0RlpXQlNWbllicTFkcUJqWFdMbldocDJlTVR0VkpVQ09WNV9HUFZRcW5xUnVWd28yWV9KZjdablJmUUhoYkZhaFBTNXRuazFPQnRNRm1FUlpMZlBTdFRGTUVLTWRkOGp2Y0g5YzJjRTZDaHhLMUFNLU8?oc=5",
+   "score": 61,
+   "sector": "Enterprise AI & data",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
+  {
+   "company": "ClickUp",
+   "kind": "expansion",
+   "date": "2026-12-03",
+   "title": "ClickUp opens Dublin EMEA headquarters as AI usage surges - Think Business",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZVM0QnhtNlotUzFrRU50eVJGWl9mNlVxMEJ6MWc4Z2YyVEpjQV95YVE1VzRUUms2UlZtME5DUm9NYWhPelRmRlhkM0d1cV9KN1dZdHNYOEFiNUhMQ1paeDJtVE9OWlNXOTRHOEZnS2x6NWNfSk1OMDlHMXVhWUoxQ3BzTQ?oc=5",
+   "score": 60,
+   "sector": "Enterprise AI & data",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
   {
    "company": "Jeff Dean",
    "kind": "funding",
@@ -715,9 +768,9 @@
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWGRSQS1ZTzhQMXRLaThaTWNNZEpGVmd2WF9zRnBUTXNtdlo1aEpsX05TQ2R2WXJSREdnOE9lYVFqYmFzQ1RLMEtPbjdRa0NweEJLdTJuVlNERkVIOVNsWncxZW5fNDdPYmg5dnlHOGNFUGFXT2ZCY0RhLWNWZDZ2YmM3ckx4dDFtYnhCTUFyTXN4dm1iRjNLWDZGWjZGb19EdWdIbUd2bE5hX1RvSFMzendBbVcyQXZQUWxuTDNkdlVmdEVNTWpOSnEzVW0?oc=5",
    "score": 77,
    "sector": "Enterprise AI & data",
-   "tracked": false,
-   "hiring": "",
-   "board": "",
+   "tracked": true,
+   "hiring": "No UK sales roles seen",
+   "board": "https://apply.workable.com/jeff",
    "covenant": false
   },
   {
@@ -819,6 +872,19 @@
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSXowbmlnMmo5ZmZ0R2FEc1VhdUR5blNoYTc0Y1VRV3YwZ042UjV6b2hQLWF2cHdnQzhXbXRGZVNuYkROM1Ywa0JETGthNUVCY01rRXZUNlR2b1JuTlk4VFBKd25IV1MzM1lLWk01c092dE1TRmFmUW52UVJkaURWV216dlBDemRsVG5lUmU2Vm5Fa1ZORVZMbkNjcVpvR0M0ZGgyMUNrTXIwR2liR1JUZ0VfVWNQN1N0V2c?oc=5",
    "score": 51,
    "sector": "Enterprise AI & data",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
+  {
+   "company": "Sequoia",
+   "kind": "funding",
+   "date": "2026-11-30",
+   "title": "Sequoia Closes London Office It Opened in 2020 [2026] - shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSkhsMXZKTWZ4YnMwV1pxSmdIM0ZUeUFPQ2xRUWg1Q3haOGcyVGo2dkdqdGtTQjRLOVhVZ3NMQVh1NDV0N0ZBbWI0TTlpUnljOHpYdm1RWjUtLV85Z3NiT1hOdmE1eTQyVmJLSE44Wl9iMndGakNPOXhsb0ZuRXFheA?oc=5",
+   "score": 54,
+   "sector": "Other",
    "tracked": false,
    "hiring": "",
    "board": "",

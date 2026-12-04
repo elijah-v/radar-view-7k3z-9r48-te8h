@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T07:53:09+00:00",
+ "generated_at": "2026-12-04T10:09:24+00:00",
  "companies": [
   {
    "key": "boltz",
@@ -35,7 +35,7 @@
    "people_count": 0,
    "commercial_roles": [],
    "board": "https://jobs.ashbyhq.com/boltz",
-   "open_roles": 11,
+   "open_roles": 10,
    "last_signal": "2026-11-18"
   },
   {
@@ -103,7 +103,7 @@
    "reason": {
     "kind": "hiring",
     "title": "Hiring commercial roles in the UK/Europe: (Senior) Account Executive, Business Development Associate",
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "link": "https://apply.workable.com/helical"
    },
    "people_count": 0,
@@ -395,7 +395,7 @@
    "people_count": 0,
    "commercial_roles": [],
    "board": "https://job-boards.greenhouse.io/isomorphiclabs",
-   "open_roles": 39,
+   "open_roles": 38,
    "last_signal": "2026-05-13"
   },
   {
@@ -479,7 +479,7 @@
    "reason": {
     "kind": "hiring",
     "title": "Hiring commercial roles in the UK/Europe: Strategy & Solutions Lead",
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "link": "https://jobs.ashbyhq.com/causaly"
    },
    "people_count": 0,
@@ -528,7 +528,7 @@
    "people_count": 1,
    "commercial_roles": [],
    "board": "https://jobs.ashbyhq.com/latentlabs",
-   "open_roles": 6,
+   "open_roles": 8,
    "last_signal": "2025-02-12"
   },
   {
