@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T10:09:02+00:00",
+ "generated_at": "2026-12-04T15:06:01+00:00",
  "companies": [
   {
    "name": "CodeRabbit",
@@ -173,6 +173,48 @@
    "signal_age": 190
   },
   {
+   "name": "Hiverge",
+   "sector": "Enterprise AI & data",
+   "score": 66,
+   "status": "Engage now",
+   "hiring": "AE hiring, no SDR",
+   "parts": {
+    "team": 8,
+    "pay": 16,
+    "industry": 17,
+    "timing": 23,
+    "path": 2
+   },
+   "jobs": [
+    {
+     "title": "Account Executive - Optimization",
+     "location": "San Francisco / London / Paris / New York / Remote",
+     "url": "https://jobs.ashbyhq.com/hiverge/3b4eb873-82b5-4f3f-b6ff-7c8bc4529f01",
+     "pay": "",
+     "kind": "ae",
+     "new": false,
+     "flags": [],
+     "first_seen": "2026-11-26",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": false
+    }
+   ],
+   "board": "https://jobs.ashbyhq.com/hiverge",
+   "board_kind": "ashby",
+   "board_verified": false,
+   "signal": "Cambridge AI startup Hiverge raises $40m in NVIDIA-backed round - BusinessCloud",
+   "signal_date": "2026-12-03",
+   "signal_kind": "funding",
+   "note": "",
+   "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTHR3ek91VzJZYThpd3ExcWFZYmpaMU0zYmxhdEo5QndhdDN0RlpXQlNWbllicTFkcUJqWFdMbldocDJlTVR0VkpVQ09WNV9HUFZRcW5xUnVWd28yWV9KZjdablJmUUhoYkZhaFBTNXRuazFPQnRNRm1FUlpMZlBTdFRGTUVLTWRkOGp2Y0g5YzJjRTZDaHhLMUFNLU8?oc=5",
+   "auto": true,
+   "horizon": "now",
+   "why_now": "AE hiring, no SDR",
+   "signal_age": 1
+  },
+  {
    "name": "CloudBees",
    "sector": "Dev tools",
    "score": 63,
@@ -244,6 +286,65 @@
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
    "signal_age": 22
+  },
+  {
+   "name": "ClickUp",
+   "sector": "Enterprise AI & data",
+   "score": 63,
+   "status": "Engage now",
+   "hiring": "Sales leader hiring",
+   "parts": {
+    "team": 8,
+    "pay": 13,
+    "industry": 17,
+    "timing": 23,
+    "path": 2
+   },
+   "jobs": [
+    {
+     "title": "Enterprise Account Executive - DACH",
+     "location": "Ireland - Dublin Office / United Kingdom - London Office / Remote",
+     "url": "https://jobs.ashbyhq.com/clickup/cf2c5ce9-5e57-4ada-a4fb-406dc13bf167",
+     "pay": "",
+     "kind": "ae",
+     "new": false,
+     "flags": [
+      "needs Dach?",
+      "needs German"
+     ],
+     "first_seen": "2026-10-27",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": false
+    },
+    {
+     "title": "Senior Regional Director, Enterprise Sales EMEA",
+     "location": "Ireland / United Kingdom - London Office / Remote",
+     "url": "https://jobs.ashbyhq.com/clickup/59255f27-853c-4f09-a6fc-aea4588845a7",
+     "pay": "",
+     "kind": "leader",
+     "new": false,
+     "flags": [],
+     "first_seen": "2026-11-24",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": false
+    }
+   ],
+   "board": "https://jobs.ashbyhq.com/clickup",
+   "board_kind": "ashby",
+   "board_verified": false,
+   "signal": "ClickUp opens Dublin EMEA headquarters as AI usage surges - Think Business",
+   "signal_date": "2026-12-03",
+   "signal_kind": "expansion",
+   "note": "",
+   "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZVM0QnhtNlotUzFrRU50eVJGWl9mNlVxMEJ6MWc4Z2YyVEpjQV95YVE1VzRUUms2UlZtME5DUm9NYWhPelRmRlhkM0d1cV9KN1dZdHNYOEFiNUhMQ1paeDJtVE9OWlNXOTRHOEZnS2x6NWNfSk1OMDlHMXVhWUoxQ3BzTQ?oc=5",
+   "auto": true,
+   "horizon": "now",
+   "why_now": "Sales leader hiring",
+   "signal_age": 1
   },
   {
    "name": "Cyera",
@@ -695,44 +796,7 @@
    "signal_age": 262
   }
  ],
- "spotted": [
-  {
-   "name": "Hiverge",
-   "score": 61,
-   "kind": "funding",
-   "title": "Cambridge AI startup Hiverge raises $40m in NVIDIA-backed round - BusinessCloud",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTHR3ek91VzJZYThpd3ExcWFZYmpaMU0zYmxhdEo5QndhdDN0RlpXQlNWbllicTFkcUJqWFdMbldocDJlTVR0VkpVQ09WNV9HUFZRcW5xUnVWd28yWV9KZjdablJmUUhoYkZhaFBTNXRuazFPQnRNRm1FUlpMZlBTdFRGTUVLTWRkOGp2Y0g5YzJjRTZDaHhLMUFNLU8?oc=5",
-   "published": "2026-12-03",
-   "source": "BusinessCloud",
-   "sector": "Enterprise AI & data",
-   "covenant": false,
-   "tracked": true
-  },
-  {
-   "name": "ClickUp",
-   "score": 60,
-   "kind": "expansion",
-   "title": "ClickUp opens Dublin EMEA headquarters as AI usage surges - Think Business",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZVM0QnhtNlotUzFrRU50eVJGWl9mNlVxMEJ6MWc4Z2YyVEpjQV95YVE1VzRUUms2UlZtME5DUm9NYWhPelRmRlhkM0d1cV9KN1dZdHNYOEFiNUhMQ1paeDJtVE9OWlNXOTRHOEZnS2x6NWNfSk1OMDlHMXVhWUoxQ3BzTQ?oc=5",
-   "published": "2026-12-03",
-   "source": "Think Business",
-   "sector": "Enterprise AI & data",
-   "covenant": false,
-   "tracked": true
-  },
-  {
-   "name": "Sequoia",
-   "score": 54,
-   "kind": "funding",
-   "title": "Sequoia Closes London Office It Opened in 2020 [2026] - shattered.io",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSkhsMXZKTWZ4YnMwV1pxSmdIM0ZUeUFPQ2xRUWg1Q3haOGcyVGo2dkdqdGtTQjRLOVhVZ3NMQVh1NDV0N0ZBbWI0TTlpUnljOHpYdm1RWjUtLV85Z3NiT1hOdmE1eTQyVmJLSE44Wl9iMndGakNPOXhsb0ZuRXFheA?oc=5",
-   "published": "2026-11-30",
-   "source": "shattered.io",
-   "sector": "Other",
-   "covenant": false,
-   "tracked": false
-  }
- ],
+ "spotted": [],
  "pipeline": [
   {
    "company": "Hiverge",
@@ -742,7 +806,7 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTHR3ek91VzJZYThpd3ExcWFZYmpaMU0zYmxhdEo5QndhdDN0RlpXQlNWbllicTFkcUJqWFdMbldocDJlTVR0VkpVQ09WNV9HUFZRcW5xUnVWd28yWV9KZjdablJmUUhoYkZhaFBTNXRuazFPQnRNRm1FUlpMZlBTdFRGTUVLTWRkOGp2Y0g5YzJjRTZDaHhLMUFNLU8?oc=5",
    "score": 61,
    "sector": "Enterprise AI & data",
-   "tracked": false,
+   "tracked": true,
    "hiring": "",
    "board": "",
    "covenant": false
@@ -755,7 +819,7 @@
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZVM0QnhtNlotUzFrRU50eVJGWl9mNlVxMEJ6MWc4Z2YyVEpjQV95YVE1VzRUUms2UlZtME5DUm9NYWhPelRmRlhkM0d1cV9KN1dZdHNYOEFiNUhMQ1paeDJtVE9OWlNXOTRHOEZnS2x6NWNfSk1OMDlHMXVhWUoxQ3BzTQ?oc=5",
    "score": 60,
    "sector": "Enterprise AI & data",
-   "tracked": false,
+   "tracked": true,
    "hiring": "",
    "board": "",
    "covenant": false

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T10:09:24+00:00",
+ "generated_at": "2026-12-04T15:06:21+00:00",
  "companies": [
   {
    "key": "boltz",
@@ -395,7 +395,7 @@
    "people_count": 0,
    "commercial_roles": [],
    "board": "https://job-boards.greenhouse.io/isomorphiclabs",
-   "open_roles": 38,
+   "open_roles": 39,
    "last_signal": "2026-05-13"
   },
   {
@@ -664,6 +664,44 @@
    "board": "",
    "open_roles": 0,
    "last_signal": "2026-09-02"
+  },
+  {
+   "key": "glp1soxfordmedicalproducts",
+   "name": "GLP-1s Oxford Medical Products",
+   "hq": "",
+   "segment": "Other life sciences tech",
+   "model": "unknown",
+   "covenant": false,
+   "score": 43,
+   "parts": {
+    "team": 13,
+    "momentum": 17,
+    "fit": 9,
+    "uk": 4,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "kind": "funding",
+     "date": "2026-12-04",
+     "title": "Beyond GLP-1s: Oxford Medical Products raises €17.13 million to advance drug-free weight management - EU-Startups",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOazlZYkxPREt1a0F2QTQzWWduc19rZ3dkZTJHX0FKTzBWTTVMd3FkbUxoSElyTzVZTWJHWkdGcVdkQ3BDaXVPU1oxZEJ1UkNZU2lpblo4emtudnNVdzg0eVY2R1puVE5HeW5DUUhnbGZwMUdfWXNlVWwwWm5CLW9kVTltbnh0OVczTXA2Q3hOb2pLSnA5M21YYUROVkpha2lfUkxwVmJLZDFndUd3Z0dLSXpYOVp3V05wLWFiTHNFRlBsRm85V0NWSDlraUlHVG1r?oc=5",
+     "source": "EU-Startups",
+     "amount_usd_m": 17.13
+    }
+   ],
+   "reason": {
+    "kind": "funding",
+    "title": "Beyond GLP-1s: Oxford Medical Products raises €17.13 million to advance drug-free weight management - EU-Startups",
+    "date": "2026-12-04",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOazlZYkxPREt1a0F2QTQzWWduc19rZ3dkZTJHX0FKTzBWTTVMd3FkbUxoSElyTzVZTWJHWkdGcVdkQ3BDaXVPU1oxZEJ1UkNZU2lpblo4emtudnNVdzg0eVY2R1puVE5HeW5DUUhnbGZwMUdfWXNlVWwwWm5CLW9kVTltbnh0OVczTXA2Q3hOb2pLSnA5M21YYUROVkpha2lfUkxwVmJLZDFndUd3Z0dLSXpYOVp3V05wLWFiTHNFRlBsRm85V0NWSDlraUlHVG1r?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-12-04"
   },
   {
    "key": "alchemabtherapeutics",
