@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T15:06:21+00:00",
+ "generated_at": "2026-12-07T19:57:20+00:00",
  "companies": [
   {
    "key": "boltz",
@@ -103,7 +103,7 @@
    "reason": {
     "kind": "hiring",
     "title": "Hiring commercial roles in the UK/Europe: (Senior) Account Executive, Business Development Associate",
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "link": "https://apply.workable.com/helical"
    },
    "people_count": 0,
@@ -194,7 +194,7 @@
    "people_count": 4,
    "commercial_roles": [],
    "board": "https://jobs.ashbyhq.com/inherent",
-   "open_roles": 6,
+   "open_roles": 5,
    "last_signal": "2026-05-29"
   },
   {
@@ -368,13 +368,13 @@
    "segment": "AI drug discovery & development",
    "model": "unknown",
    "covenant": false,
-   "score": 62,
+   "score": 66,
    "parts": {
     "team": 13,
     "momentum": 15,
     "fit": 19,
     "uk": 15,
-    "reach": 0
+    "reach": 4
    },
    "seeded": true,
    "signals": [
@@ -387,15 +387,21 @@
     }
    ],
    "reason": {
-    "kind": "funding",
-    "title": "Isomorphic Labs raises $2.1B for AI-enabled drug discovery drive",
-    "date": "2026-05-13",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUXZzWm1nMC10R04wQ2NSaTlDNjBaMVhORmw0dlNkOVE3THo1STdPbHZHUy1oTlRyTkduVnY2d2FTLUxYMTJTNFJEZ2FmM1JvWno4RWRzeFFNaDhJUHlCaHMtZzltOEZ6QzRSNEt4cllIQ21TX0xfREcwSzJKM1oycjlJMXowM19IWVhSTmJRVXkzVnoxNFdQYVFYenFDOUxhU19tS2VMNmE1MjV3aDd6Sg?oc=5"
+    "kind": "hiring",
+    "title": "Hiring commercial roles in the UK/Europe: Principal, Business Development (Data and Business Partnerships )",
+    "date": "2026-12-07",
+    "link": "https://job-boards.greenhouse.io/isomorphiclabs"
    },
    "people_count": 0,
-   "commercial_roles": [],
+   "commercial_roles": [
+    {
+     "title": "Principal, Business Development (Data and Business Partnerships )",
+     "location": "Cambridge, MA; London",
+     "url": "https://job-boards.greenhouse.io/isomorphiclabs/jobs/6214073004"
+    }
+   ],
    "board": "https://job-boards.greenhouse.io/isomorphiclabs",
-   "open_roles": 39,
+   "open_roles": 40,
    "last_signal": "2026-05-13"
   },
   {
@@ -479,7 +485,7 @@
    "reason": {
     "kind": "hiring",
     "title": "Hiring commercial roles in the UK/Europe: Strategy & Solutions Lead",
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "link": "https://jobs.ashbyhq.com/causaly"
    },
    "people_count": 0,

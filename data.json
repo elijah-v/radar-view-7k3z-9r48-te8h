@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T15:06:01+00:00",
+ "generated_at": "2026-12-07T19:56:57+00:00",
  "companies": [
   {
    "name": "CodeRabbit",
@@ -74,7 +74,7 @@
    "auto": false,
    "horizon": "now",
    "why_now": "SDR/BDR open, but the ad states no route to AE",
-   "signal_age": 114
+   "signal_age": 117
   },
   {
    "name": "Zenity",
@@ -100,8 +100,8 @@
    "source": "",
    "auto": false,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 19 days ago",
-   "signal_age": 19
+   "why_now": "UK / EMEA sales leader hire, 22 days ago",
+   "signal_age": 22
   },
   {
    "name": "incident.io",
@@ -127,8 +127,8 @@
    "source": "",
    "auto": true,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 50 days ago",
-   "signal_age": 50
+   "why_now": "UK / EMEA sales leader hire, 53 days ago",
+   "signal_age": 53
   },
   {
    "name": "Geordie AI",
@@ -170,7 +170,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 190
+   "signal_age": 193
   },
   {
    "name": "Hiverge",
@@ -212,7 +212,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 1
+   "signal_age": 4
   },
   {
    "name": "CloudBees",
@@ -285,7 +285,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 22
+   "signal_age": 25
   },
   {
    "name": "ClickUp",
@@ -344,7 +344,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "Sales leader hiring",
-   "signal_age": 1
+   "signal_age": 4
   },
   {
    "name": "Cyera",
@@ -371,7 +371,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 148
+   "signal_age": 151
   },
   {
    "name": "Jeff Dean",
@@ -398,7 +398,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 2
+   "signal_age": 5
   },
   {
    "name": "Valarian",
@@ -425,7 +425,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 144
+   "signal_age": 147
   },
   {
    "name": "Arrakis",
@@ -452,7 +452,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 133
+   "signal_age": 136
   },
   {
    "name": "GPT-6.2 Astra",
@@ -479,7 +479,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 3
+   "signal_age": 6
   },
   {
    "name": "Fractile",
@@ -506,7 +506,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 17
+   "signal_age": 20
   },
   {
    "name": "Agon",
@@ -533,7 +533,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 11
+   "signal_age": 14
   },
   {
    "name": "Ankar",
@@ -560,7 +560,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 352
+   "signal_age": 355
   },
   {
    "name": "Model ML",
@@ -587,7 +587,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 17
+   "signal_age": 20
   },
   {
    "name": "BTIG",
@@ -614,7 +614,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 11
+   "signal_age": 14
   },
   {
    "name": "Goldman",
@@ -641,7 +641,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 7
+   "signal_age": 10
   },
   {
    "name": "Scalo",
@@ -668,7 +668,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 3
+   "signal_age": 6
   },
   {
    "name": "Arrive",
@@ -695,7 +695,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 16
+   "signal_age": 19
   },
   {
    "name": "Mindgard",
@@ -722,7 +722,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 114
+   "signal_age": 117
   },
   {
    "name": "Gradient Labs",
@@ -749,7 +749,7 @@
    "auto": false,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 186
+   "signal_age": 189
   },
   {
    "name": "Tracebit",
@@ -793,11 +793,62 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 262
+   "signal_age": 265
   }
  ],
- "spotted": [],
+ "spotted": [
+  {
+   "name": "Arondite",
+   "score": 77,
+   "kind": "funding",
+   "title": "UK AI firms secure £146.8m in state chip deals as Palantir rival Arondite raises $30m - Tech Digest",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYlZNdjR6ZVJfa1hCUHVubGlwX3dBdTB0UVV2TlZ5ekJnMDc1Z3ZlNy1ndzRYa1dDaFRDTGE2RTNrUkxVZXd2dUlDUUsta1c5RHBFMk5JN3lXUHA4dHZuWE1YeFUzMDFpYnRfRmR0MUViYkpkUGZieGFnNXQ5d0RzVllUcndJZ1gtOFhHSF82eVdfU09vYTVfSUNydDFSZVNsU3VvX1F5S2RRclJWRThmeml6QVQ5V21ZaHpscHc0Zw?oc=5",
+   "published": "2026-12-07",
+   "source": "Tech Digest",
+   "sector": "Enterprise AI & data",
+   "covenant": false,
+   "tracked": true
+  },
+  {
+   "name": "Datology",
+   "score": 65,
+   "kind": "funding",
+   "title": "AI data startup Datology raises $100 million at $1 billio... - London School of Business and Research (LSBR)",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONHVHbUZZcjFsRWlqYUs3enAyNDN2YjBBdVlWNG56c2Vod3ZxU2otbzlfMVNNeUIzeVZZSDBRRzFOMTJZcnpsY2FaNUMxS0hPMkZGWk5wdmFxQlMxSmROYnBFdG1zenA2NldOV01pb0FQWGlSdl9KdnNMZTNnYURCZXhFLU1vaUpLQWJ6UGE1RGhUcEE1RXc?oc=5",
+   "published": "2026-12-07",
+   "source": "London School of Business and Research (LSBR)",
+   "sector": "Enterprise AI & data",
+   "covenant": false,
+   "tracked": true
+  }
+ ],
  "pipeline": [
+  {
+   "company": "Arondite",
+   "kind": "funding",
+   "date": "2026-12-07",
+   "title": "UK AI firms secure £146.8m in state chip deals as Palantir rival Arondite raises $30m - Tech Digest",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYlZNdjR6ZVJfa1hCUHVubGlwX3dBdTB0UVV2TlZ5ekJnMDc1Z3ZlNy1ndzRYa1dDaFRDTGE2RTNrUkxVZXd2dUlDUUsta1c5RHBFMk5JN3lXUHA4dHZuWE1YeFUzMDFpYnRfRmR0MUViYkpkUGZieGFnNXQ5d0RzVllUcndJZ1gtOFhHSF82eVdfU09vYTVfSUNydDFSZVNsU3VvX1F5S2RRclJWRThmeml6QVQ5V21ZaHpscHc0Zw?oc=5",
+   "score": 77,
+   "sector": "Enterprise AI & data",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
+  {
+   "company": "Datology",
+   "kind": "funding",
+   "date": "2026-12-07",
+   "title": "AI data startup Datology raises $100 million at $1 billio... - London School of Business and Research (LSBR)",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONHVHbUZZcjFsRWlqYUs3enAyNDN2YjBBdVlWNG56c2Vod3ZxU2otbzlfMVNNeUIzeVZZSDBRRzFOMTJZcnpsY2FaNUMxS0hPMkZGWk5wdmFxQlMxSmROYnBFdG1zenA2NldOV01pb0FQWGlSdl9KdnNMZTNnYURCZXhFLU1vaUpLQWJ6UGE1RGhUcEE1RXc?oc=5",
+   "score": 65,
+   "sector": "Enterprise AI & data",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
   {
    "company": "Hiverge",
    "kind": "funding",
