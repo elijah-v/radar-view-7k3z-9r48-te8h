@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T20:32:06+00:00",
+ "generated_at": "2026-12-08T20:46:50+00:00",
  "companies": [
   {
    "key": "boltz",
@@ -98,6 +98,14 @@
      "amount_usd_m": 10,
      "title": "Helical raises $10M seed led by redalpine for a virtual AI lab used by top-20 pharma, including a Pfizer collaboration",
      "link": "https://thenextweb.com/news/helical-10m-seed-bio-foundation-models-pharma-ai"
+    },
+    {
+     "kind": "funding",
+     "date": "2026-04-14",
+     "title": "Helical secures $10M to advance virtual AI lab for pharma research",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaHRZS1FJcHlHaHFza2pnY3VpYl9SVjZGcHFtcVdvZmVHVldTNVFlbDY4U2g5czh1Tzc4UjBuR2Y3R1l3X3dtZE82N1JYOVhFcy1YUnp1NkthalJ4R3lmQnNLOG9PWFUteFhoOWZ5S3hwYXZZdjcxalBQckNZYjFsZnhnb3FsaUhLcm5OZm9jalFSSWs4WTFYUQ?oc=5",
+     "source": "Tech.eu",
+     "amount_usd_m": 10.0
     }
    ],
    "reason": {
@@ -161,6 +169,57 @@
    "last_signal": "2025-09-23"
   },
   {
+   "key": "isomorphiclabs",
+   "name": "Isomorphic Labs",
+   "hq": "London",
+   "segment": "AI drug discovery & development",
+   "model": "unknown",
+   "covenant": false,
+   "score": 76,
+   "parts": {
+    "team": 13,
+    "momentum": 25,
+    "fit": 19,
+    "uk": 15,
+    "reach": 4
+   },
+   "seeded": true,
+   "signals": [
+    {
+     "kind": "funding",
+     "date": "2026-11-17",
+     "title": "AI drug discovery giant Isomorphic Labs raises €4.5 billion in blockbuster funding round - EU-Startups",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSGVLWUwwb0cwOFo1ZUlIWkgwbGcyNmZ0cGJsMG1sQXpJcUY1cGg3aUpnQnBUV2JDbzZQRmg3X0RtemMzUTJVSjZJdThVMHBPU1ljc2VxQmp2cFpzLXY0UjA3UUdFa21CR1BOdGk5SnF0V0JkMTBsT3Z1eldvSF84R2hqTU1FeDB2MWlmZ0sxTmFHY0NVaWI2OWowYk9PaVE2cno5T0M5dFpSQW1ROFQwaWRRYkJoMGZ6VkRzRDRaRUwwUmc?oc=5",
+     "source": "EU-Startups",
+     "amount_usd_m": 4500.0
+    },
+    {
+     "kind": "funding",
+     "date": "2026-05-13",
+     "amount_usd_m": 2100,
+     "title": "Isomorphic Labs raises $2.1B for AI-enabled drug discovery drive",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUXZzWm1nMC10R04wQ2NSaTlDNjBaMVhORmw0dlNkOVE3THo1STdPbHZHUy1oTlRyTkduVnY2d2FTLUxYMTJTNFJEZ2FmM1JvWno4RWRzeFFNaDhJUHlCaHMtZzltOEZ6QzRSNEt4cllIQ21TX0xfREcwSzJKM1oycjlJMXowM19IWVhSTmJRVXkzVnoxNFdQYVFYenFDOUxhU19tS2VMNmE1MjV3aDd6Sg?oc=5"
+    }
+   ],
+   "reason": {
+    "kind": "funding",
+    "title": "AI drug discovery giant Isomorphic Labs raises €4.5 billion in blockbuster funding round - EU-Startups",
+    "date": "2026-11-17",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSGVLWUwwb0cwOFo1ZUlIWkgwbGcyNmZ0cGJsMG1sQXpJcUY1cGg3aUpnQnBUV2JDbzZQRmg3X0RtemMzUTJVSjZJdThVMHBPU1ljc2VxQmp2cFpzLXY0UjA3UUdFa21CR1BOdGk5SnF0V0JkMTBsT3Z1eldvSF84R2hqTU1FeDB2MWlmZ0sxTmFHY0NVaWI2OWowYk9PaVE2cno5T0M5dFpSQW1ROFQwaWRRYkJoMGZ6VkRzRDRaRUwwUmc?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [
+    {
+     "title": "Principal, Business Development (Data and Business Partnerships )",
+     "location": "Cambridge, MA; London",
+     "url": "https://job-boards.greenhouse.io/isomorphiclabs/jobs/6214073004"
+    }
+   ],
+   "board": "https://job-boards.greenhouse.io/isomorphiclabs",
+   "open_roles": 41,
+   "last_signal": "2026-11-17"
+  },
+  {
    "key": "inherent",
    "name": "Inherent",
    "hq": "London",
@@ -220,6 +279,14 @@
      "amount_usd_m": 40,
      "title": "Adaptyv raises $40M Series A and plans a new London office and lab in Q4 2026; customers include Roche and Novo Nordisk",
      "link": "https://pulse2.com/adaptyv-raises-40-million-series-a-as-automated-biology-lab-throughput-grows-more-than-5x/amp/"
+    },
+    {
+     "kind": "funding",
+     "date": "2026-08-27",
+     "title": "Lausanne-based Adaptyv raises €34.35 million Series A to build the automated lab for agentic biology - EU-Startups",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYkY4UnNkNGJjZUkzYUZLUmNpSWN1MzVJMUwyMkZlRVNQcUZOVUJBVVJ4U29hUkNFZ01jMkFhVy1tVF9IVDhwOV9WbDJrbHRTb0pqQnhXVjNoX3d5aEJUdl9tRGp4dVZ2d3JWU0VoYlA5UmtEeE9JRk1vNVN0Yk8weUtWSlU2Nm5KdnQzSmdzYnd1bG1zX1dKUWxsaXBRa3g3bG5hdjN0aHU3b0xsWlpVOEVfeGVfOUhidHJzU0dPaEkzWnlLSTBKVE1lVVZ0dVFBMDNB?oc=5",
+     "source": "EU-Startups",
+     "amount_usd_m": 34.35
     }
    ],
    "reason": {
@@ -360,49 +427,6 @@
    "board": "https://jobs.ashbyhq.com/lindus",
    "open_roles": 1,
    "last_signal": "2025-01-22"
-  },
-  {
-   "key": "isomorphiclabs",
-   "name": "Isomorphic Labs",
-   "hq": "London",
-   "segment": "AI drug discovery & development",
-   "model": "unknown",
-   "covenant": false,
-   "score": 66,
-   "parts": {
-    "team": 13,
-    "momentum": 15,
-    "fit": 19,
-    "uk": 15,
-    "reach": 4
-   },
-   "seeded": true,
-   "signals": [
-    {
-     "kind": "funding",
-     "date": "2026-05-13",
-     "amount_usd_m": 2100,
-     "title": "Isomorphic Labs raises $2.1B for AI-enabled drug discovery drive",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUXZzWm1nMC10R04wQ2NSaTlDNjBaMVhORmw0dlNkOVE3THo1STdPbHZHUy1oTlRyTkduVnY2d2FTLUxYMTJTNFJEZ2FmM1JvWno4RWRzeFFNaDhJUHlCaHMtZzltOEZ6QzRSNEt4cllIQ21TX0xfREcwSzJKM1oycjlJMXowM19IWVhSTmJRVXkzVnoxNFdQYVFYenFDOUxhU19tS2VMNmE1MjV3aDd6Sg?oc=5"
-    }
-   ],
-   "reason": {
-    "kind": "hiring",
-    "title": "Hiring commercial roles in the UK/Europe: Principal, Business Development (Data and Business Partnerships )",
-    "date": "2026-12-08",
-    "link": "https://job-boards.greenhouse.io/isomorphiclabs"
-   },
-   "people_count": 0,
-   "commercial_roles": [
-    {
-     "title": "Principal, Business Development (Data and Business Partnerships )",
-     "location": "Cambridge, MA; London",
-     "url": "https://job-boards.greenhouse.io/isomorphiclabs/jobs/6214073004"
-    }
-   ],
-   "board": "https://job-boards.greenhouse.io/isomorphiclabs",
-   "open_roles": 41,
-   "last_signal": "2026-05-13"
   },
   {
    "key": "coriclinical",
@@ -581,6 +605,52 @@
    "last_signal": "2026-08-19"
   },
   {
+   "key": "omasstherapeutics",
+   "name": "OMass Therapeutics",
+   "hq": "",
+   "segment": "AI drug discovery & development",
+   "model": "own_pipeline",
+   "covenant": false,
+   "score": 53,
+   "parts": {
+    "team": 13,
+    "momentum": 25,
+    "fit": 11,
+    "uk": 4,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "kind": "funding",
+     "date": "2026-10-16",
+     "title": "Oxford spin-out OMass Therapeutics lands €275 million to bring novel small-molecule therapies closer to patients - EU-Startups",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaGN5c2Q3MEFfc0VUUU5UVG02NVBrTFdBRi1MNnJqVEQ3eXlmYjZscHRZVnpvSDl0YTZIVTlxc1EtZ2t3Q01RbkVVVlI5X1VMd0QwTnJ2RTQxSEJlN0R4QTJCNVM1a0g0MktFM0UwYU1aR3F2VnkzVjVhMXdpdEZVZXNxRlUxcWNSb0NoT0ZLbE9OQ1hDMGZCVU5fejdUalV3NS1qYWFKODYwbWtCeDJia3JxLTNnVkZOUmd0WHFoVjJhTElUZmxSRGY5Q01TQXhJR182dThwLXo0OVFTYTM5MjI2cw?oc=5",
+     "source": "EU-Startups",
+     "amount_usd_m": 275.0
+    },
+    {
+     "kind": "funding",
+     "date": "2026-10-15",
+     "title": "Oxford University spinout OMass Therapeutics raises $310m",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWTNWRXA1YkpkbWlDQ3cwN1QwX2tXalhqMnpWZkNQTE11VHhBcEN1QVllU25HYlpWY203alJBWGFPZ1ZrOThZdnJ6Z3JVXzA1YUE1YUVUWkNfRmxvME13WEtnaW9ZY2h1M09jNlFka0tJNnhvS0EyNjdlM09tdnE2aVRxVHlkZzdpeEZPeXgxN0tsSy1qUkFjQXFXelQ5eUR6N3hlTTJOeGVwdC1CUmRnUTZyUlc5NjdjTHRyOU9EaVNpRnp2?oc=5",
+     "source": "The Times",
+     "amount_usd_m": 310.0
+    }
+   ],
+   "reason": {
+    "kind": "funding",
+    "title": "Oxford spin-out OMass Therapeutics lands €275 million to bring novel small-molecule therapies closer to patients - EU-Startups",
+    "date": "2026-10-16",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaGN5c2Q3MEFfc0VUUU5UVG02NVBrTFdBRi1MNnJqVEQ3eXlmYjZscHRZVnpvSDl0YTZIVTlxc1EtZ2t3Q01RbkVVVlI5X1VMd0QwTnJ2RTQxSEJlN0R4QTJCNVM1a0g0MktFM0UwYU1aR3F2VnkzVjVhMXdpdEZVZXNxRlUxcWNSb0NoT0ZLbE9OQ1hDMGZCVU5fejdUalV3NS1qYWFKODYwbWtCeDJia3JxLTNnVkZOUmd0WHFoVjJhTElUZmxSRGY5Q01TQXhJR182dThwLXo0OVFTYTM5MjI2cw?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-10-16"
+  },
+  {
    "key": "bitfount",
    "name": "Bitfount",
    "hq": "London",
@@ -616,6 +686,68 @@
    "board": "https://apply.workable.com/bitfount",
    "open_roles": 0,
    "last_signal": "2025-07-23"
+  },
+  {
+   "key": "owkin",
+   "name": "Owkin",
+   "hq": "Paris and London",
+   "segment": "Pharma data & AI software",
+   "model": "sells_to_pharma",
+   "covenant": false,
+   "score": 46,
+   "parts": {
+    "team": 6,
+    "momentum": 0,
+    "fit": 25,
+    "uk": 15,
+    "reach": 0
+   },
+   "seeded": true,
+   "signals": [],
+   "reason": {},
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "https://jobs.ashbyhq.com/owkin",
+   "open_roles": 6,
+   "last_signal": ""
+  },
+  {
+   "key": "rivercell",
+   "name": "Rivercell",
+   "hq": "",
+   "segment": "AI drug discovery & development",
+   "model": "unknown",
+   "covenant": false,
+   "score": 46,
+   "parts": {
+    "team": 6,
+    "momentum": 17,
+    "fit": 19,
+    "uk": 4,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "kind": "launch",
+     "date": "2026-10-07",
+     "title": "France's Rivercell emerges from stealth with €22 million for AI-powered drug discovery infrastructure - EU-Startups",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUDVtd2wwYWNlTndqWEhjVGF5cW11MFpPejZfOHFBVG1iSWN0R3ZaSkJpWWlfWnhnR0lFS0wwdnlodjFsazdCVU1sclBXYUpxcHhhSTgwTzhHOHMxM1dNSG51eTduUGgtTS0wbUpEMlllX2NSZ1R3UEtuT25FdlZKX0M4TmtjcEN0MzU2R1E2d2cxNU1CZk1IcTlsWFV2OGR3YzZxalpGYmpvLTJsOTlXUnVabHdscDRYRldNdk1ZMkdfNUROa3pQeFpLS3Riejk5Ulpr?oc=5",
+     "source": "EU-Startups",
+     "amount_usd_m": 22.0
+    }
+   ],
+   "reason": {
+    "kind": "launch",
+    "title": "France's Rivercell emerges from stealth with €22 million for AI-powered drug discovery infrastructure - EU-Startups",
+    "date": "2026-10-07",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUDVtd2wwYWNlTndqWEhjVGF5cW11MFpPejZfOHFBVG1iSWN0R3ZaSkJpWWlfWnhnR0lFS0wwdnlodjFsazdCVU1sclBXYUpxcHhhSTgwTzhHOHMxM1dNSG51eTduUGgtTS0wbUpEMlllX2NSZ1R3UEtuT25FdlZKX0M4TmtjcEN0MzU2R1E2d2cxNU1CZk1IcTlsWFV2OGR3YzZxalpGYmpvLTJsOTlXUnVabHdscDRYRldNdk1ZMkdfNUROa3pQeFpLS3Riejk5Ulpr?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-10-07"
   },
   {
    "key": "pharosyn",
@@ -672,6 +804,212 @@
    "last_signal": "2026-09-02"
   },
   {
+   "key": "neela",
+   "name": "Neela",
+   "hq": "",
+   "segment": "Pharma data & AI software",
+   "model": "unknown",
+   "covenant": false,
+   "score": 45,
+   "parts": {
+    "team": 13,
+    "momentum": 9,
+    "fit": 19,
+    "uk": 4,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "kind": "funding",
+     "date": "2026-10-08",
+     "title": "Cambridge biotech startup Neela raises £2.1m to turn waste into aviation fuel",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZjNUS3pQa2lBUC1iWm5Ma2MwNjN4aklPb3pvWmxBeDFKWFIyakdudkZTblFRNkNreHM3NjhxSWZOMFBUU0tlT3c2Zm5fUlgzVUc3eUV4SW5Vc1dxcVJwWnU2UXZQTi0zM2c2ZEJWcjBlS0duY3ptVm0xQnpLZ2VWeUV4Q1NqUnBKbUpSVnpRS3NxbFE2N2J0MDNLVGdOaWo4YldiZno4cU44aWhQODNDYjdicXE3V001?oc=5",
+     "source": "UKTN",
+     "amount_usd_m": 2.1
+    }
+   ],
+   "reason": {
+    "kind": "funding",
+    "title": "Cambridge biotech startup Neela raises £2.1m to turn waste into aviation fuel",
+    "date": "2026-10-08",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZjNUS3pQa2lBUC1iWm5Ma2MwNjN4aklPb3pvWmxBeDFKWFIyakdudkZTblFRNkNreHM3NjhxSWZOMFBUU0tlT3c2Zm5fUlgzVUc3eUV4SW5Vc1dxcVJwWnU2UXZQTi0zM2c2ZEJWcjBlS0duY3ptVm0xQnpLZ2VWeUV4Q1NqUnBKbUpSVnpRS3NxbFE2N2J0MDNLVGdOaWo4YldiZno4cU44aWhQODNDYjdicXE3V001?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-10-08"
+  },
+  {
+   "key": "huma",
+   "name": "Huma",
+   "hq": "London",
+   "segment": "Clinical trials & real-world data",
+   "model": "sells_to_pharma",
+   "covenant": false,
+   "score": 43,
+   "parts": {
+    "team": 6,
+    "momentum": 0,
+    "fit": 22,
+    "uk": 15,
+    "reach": 0
+   },
+   "seeded": true,
+   "signals": [],
+   "reason": {},
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": ""
+  },
+  {
+   "key": "pangaeadata",
+   "name": "Pangaea Data",
+   "hq": "London",
+   "segment": "Clinical trials & real-world data",
+   "model": "sells_to_pharma",
+   "covenant": false,
+   "score": 43,
+   "parts": {
+    "team": 6,
+    "momentum": 0,
+    "fit": 22,
+    "uk": 15,
+    "reach": 0
+   },
+   "seeded": true,
+   "signals": [],
+   "reason": {},
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": ""
+  },
+  {
+   "key": "biorelate",
+   "name": "Biorelate",
+   "hq": "Manchester",
+   "segment": "Pharma data & AI software",
+   "model": "sells_to_pharma",
+   "covenant": false,
+   "score": 43,
+   "parts": {
+    "team": 6,
+    "momentum": 0,
+    "fit": 25,
+    "uk": 12,
+    "reach": 0
+   },
+   "seeded": true,
+   "signals": [],
+   "reason": {},
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": ""
+  },
+  {
+   "key": "synthace",
+   "name": "Synthace",
+   "hq": "London",
+   "segment": "Lab automation & bio-AI tools",
+   "model": "sells_to_pharma",
+   "covenant": false,
+   "score": 43,
+   "parts": {
+    "team": 6,
+    "momentum": 0,
+    "fit": 22,
+    "uk": 15,
+    "reach": 0
+   },
+   "seeded": true,
+   "signals": [],
+   "reason": {},
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "https://apply.workable.com/synthace",
+   "open_roles": 0,
+   "last_signal": ""
+  },
+  {
+   "key": "optibrium",
+   "name": "Optibrium",
+   "hq": "Cambridge",
+   "segment": "AI drug discovery & development",
+   "model": "sells_to_pharma",
+   "covenant": false,
+   "score": 43,
+   "parts": {
+    "team": 6,
+    "momentum": 0,
+    "fit": 25,
+    "uk": 12,
+    "reach": 0
+   },
+   "seeded": true,
+   "signals": [],
+   "reason": {},
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": ""
+  },
+  {
+   "key": "basecampresearch",
+   "name": "Basecamp Research",
+   "hq": "London",
+   "segment": "Lab automation & bio-AI tools",
+   "model": "sells_to_pharma",
+   "covenant": false,
+   "score": 43,
+   "parts": {
+    "team": 6,
+    "momentum": 0,
+    "fit": 22,
+    "uk": 15,
+    "reach": 0
+   },
+   "seeded": true,
+   "signals": [],
+   "reason": {},
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "https://jobs.ashbyhq.com/basecamp-research",
+   "open_roles": 8,
+   "last_signal": ""
+  },
+  {
+   "key": "cradle",
+   "name": "Cradle",
+   "hq": "Amsterdam (London presence)",
+   "segment": "Lab automation & bio-AI tools",
+   "model": "sells_to_pharma",
+   "covenant": false,
+   "score": 43,
+   "parts": {
+    "team": 6,
+    "momentum": 0,
+    "fit": 22,
+    "uk": 15,
+    "reach": 0
+   },
+   "seeded": true,
+   "signals": [],
+   "reason": {},
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": ""
+  },
+  {
    "key": "glp1soxfordmedicalproducts",
    "name": "GLP-1s Oxford Medical Products",
    "hq": "",
@@ -708,6 +1046,368 @@
    "board": "",
    "open_roles": 0,
    "last_signal": "2026-12-04"
+  },
+  {
+   "key": "alethiotherapeutics",
+   "name": "Alethio Therapeutics",
+   "hq": "",
+   "segment": "Other life sciences tech",
+   "model": "own_pipeline",
+   "covenant": false,
+   "score": 43,
+   "parts": {
+    "team": 13,
+    "momentum": 21,
+    "fit": 5,
+    "uk": 4,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "kind": "funding",
+     "date": "2026-11-06",
+     "title": "Oxford spin-out Alethio Therapeutics raises €80.46 million Series A to advance targeted blood cancer therapies - EU-Startups",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN3FhSGppZ3c0aEhGazBFbmZ6eGJpTlJubGYtQ1FlcWRkTEZCRXNST1RibURraU1nWE1hek05VUtNejBRYU01MlI1ZVNUZTFxUWc1WFFYNDdUVE5VNWpLalZoMG4tdHd3RkJGNlFyTWkydjBWcXVBTUhZenZidTRFSE1OSDg3RlNXd3AzdnAwUlZINDdTdDFFMUItMFZkaC1vd0lnT2E4dm9XRERid0xYSVhObWI1Y2ZOc0FjbjZEb2U4WVVZLW1hSU5vdVBXMzJjeUx3Z1pXVjRTMERWSlQ4dQ?oc=5",
+     "source": "EU-Startups",
+     "amount_usd_m": 80.46
+    }
+   ],
+   "reason": {
+    "kind": "funding",
+    "title": "Oxford spin-out Alethio Therapeutics raises €80.46 million Series A to advance targeted blood cancer therapies - EU-Startups",
+    "date": "2026-11-06",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN3FhSGppZ3c0aEhGazBFbmZ6eGJpTlJubGYtQ1FlcWRkTEZCRXNST1RibURraU1nWE1hek05VUtNejBRYU01MlI1ZVNUZTFxUWc1WFFYNDdUVE5VNWpLalZoMG4tdHd3RkJGNlFyTWkydjBWcXVBTUhZenZidTRFSE1OSDg3RlNXd3AzdnAwUlZINDdTdDFFMUItMFZkaC1vd0lnT2E4dm9XRERid0xYSVhObWI1Y2ZOc0FjbjZEb2U4WVVZLW1hSU5vdVBXMzJjeUx3Z1pXVjRTMERWSlQ4dQ?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-11-06"
+  },
+  {
+   "key": "sighterabiosciences",
+   "name": "Sightera Biosciences",
+   "hq": "",
+   "segment": "AI drug discovery & development",
+   "model": "sells_to_pharma",
+   "covenant": false,
+   "score": 42,
+   "parts": {
+    "team": 6,
+    "momentum": 7,
+    "fit": 25,
+    "uk": 4,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "kind": "funding",
+     "date": "2026-07-17",
+     "title": "Antwerp’s Sightera Biosciences raises €3 million to scale its patient-derived AI drug discovery platform - EU-Startups",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTF9Rbjh2M2h2MDJUeTBZbGllUFJLd2tnczhiWTBNOVFiVnFmQWlJaTBhNzJNNDJlT0phTmNOVTNLNk8ySHpqUHkwSVJEX2cxMVM2bk5hNUxBa24tUVczeUlzU1d2aFB3VXZnNmhrS1lkVTMxdTFIU0NoY2Q0d3hQN2xlMnBaMXhKWDB4N2ZvTktRMXVFVFBqc2JSem95ZnhTb3V2WlNQVVpqc0RhUlFvZnR4OWk3TWRSQ21pSGctRGlwN0tNOXJUa3RCMTdmSU5zenNGbUdodw?oc=5",
+     "source": "EU-Startups",
+     "amount_usd_m": 3.0
+    }
+   ],
+   "reason": {
+    "kind": "funding",
+    "title": "Antwerp’s Sightera Biosciences raises €3 million to scale its patient-derived AI drug discovery platform - EU-Startups",
+    "date": "2026-07-17",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTF9Rbjh2M2h2MDJUeTBZbGllUFJLd2tnczhiWTBNOVFiVnFmQWlJaTBhNzJNNDJlT0phTmNOVTNLNk8ySHpqUHkwSVJEX2cxMVM2bk5hNUxBa24tUVczeUlzU1d2aFB3VXZnNmhrS1lkVTMxdTFIU0NoY2Q0d3hQN2xlMnBaMXhKWDB4N2ZvTktRMXVFVFBqc2JSem95ZnhTb3V2WlNQVVpqc0RhUlFvZnR4OWk3TWRSQ21pSGctRGlwN0tNOXJUa3RCMTdmSU5zenNGbUdodw?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-07-17"
+  },
+  {
+   "key": "aptadirtherapeutics",
+   "name": "Aptadir Therapeutics",
+   "hq": "",
+   "segment": "Pharma data & AI software",
+   "model": "own_pipeline",
+   "covenant": false,
+   "score": 42,
+   "parts": {
+    "team": 6,
+    "momentum": 21,
+    "fit": 11,
+    "uk": 4,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "kind": "funding",
+     "date": "2026-09-29",
+     "title": "Milan-based biotech Aptadir Therapeutics raises $45M seed round",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSTZCaUdWNzhfMzk0RGx2MmUwb0Z1SmFCOFBBQjg1VGxEMUo2dnpNVjZXaXRDeUxLY04ySy13dENZcHJBcG1UMEg1VFVBOVA0ZFJqUzZZUmYxem40VmVKS3RhQ0VyRldMa1NCUWNGMjVuN1RheGc1TGVYeGx5b3V0WUk3MVpEMDFZMkhvdUxueDMyMU1i?oc=5",
+     "source": "Tech.eu",
+     "amount_usd_m": 45.0
+    }
+   ],
+   "reason": {
+    "kind": "funding",
+    "title": "Milan-based biotech Aptadir Therapeutics raises $45M seed round",
+    "date": "2026-09-29",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSTZCaUdWNzhfMzk0RGx2MmUwb0Z1SmFCOFBBQjg1VGxEMUo2dnpNVjZXaXRDeUxLY04ySy13dENZcHJBcG1UMEg1VFVBOVA0ZFJqUzZZUmYxem40VmVKS3RhQ0VyRldMa1NCUWNGMjVuN1RheGc1TGVYeGx5b3V0WUk3MVpEMDFZMkhvdUxueDMyMU1i?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-09-29"
+  },
+  {
+   "key": "atlasbio",
+   "name": "Atlas Bio",
+   "hq": "",
+   "segment": "AI drug discovery & development",
+   "model": "unknown",
+   "covenant": false,
+   "score": 42,
+   "parts": {
+    "team": 6,
+    "momentum": 13,
+    "fit": 19,
+    "uk": 4,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "kind": "funding",
+     "date": "2026-10-27",
+     "title": "Swiss startup Atlas Bio secures $12.5M to tackle drug development’s 70% failure rate and move beyond animal testing",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNN3g4Y0VkMkxvbTg2R09JSmF6QmVDNnJ3MmdlUnBzMjFJSkh5emNSaUE4d2g4RS1lWVRORDNyQnEwTjcwazNEXzJ2MVFRbTVJTUp0bUJEeXRaOGdKZVBFRUhEWFpvM0F3ZDdzdVV4LWlLNEJSTG9MRzhXVWtVUUVUc1Njc3dWY2tsVjkzNDdEaElVRVlWZmN0X191cDl1ay1UM29xa0VhYnI4elo1MFdpcDFVajg0eDM0dV9oNUpPektQOGVuU3N0UXJUZk1lWUtEMFY3a1FB?oc=5",
+     "source": "Tech.eu",
+     "amount_usd_m": 12.5
+    }
+   ],
+   "reason": {
+    "kind": "funding",
+    "title": "Swiss startup Atlas Bio secures $12.5M to tackle drug development’s 70% failure rate and move beyond animal testing",
+    "date": "2026-10-27",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNN3g4Y0VkMkxvbTg2R09JSmF6QmVDNnJ3MmdlUnBzMjFJSkh5emNSaUE4d2g4RS1lWVRORDNyQnEwTjcwazNEXzJ2MVFRbTVJTUp0bUJEeXRaOGdKZVBFRUhEWFpvM0F3ZDdzdVV4LWlLNEJSTG9MRzhXVWtVUUVUc1Njc3dWY2tsVjkzNDdEaElVRVlWZmN0X191cDl1ay1UM29xa0VhYnI4elo1MFdpcDFVajg0eDM0dV9oNUpPektQOGVuU3N0UXJUZk1lWUtEMFY3a1FB?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-10-27"
+  },
+  {
+   "key": "sanogenetics",
+   "name": "Sano Genetics",
+   "hq": "Cambridge",
+   "segment": "Clinical trials & real-world data",
+   "model": "sells_to_pharma",
+   "covenant": false,
+   "score": 40,
+   "parts": {
+    "team": 6,
+    "momentum": 0,
+    "fit": 22,
+    "uk": 12,
+    "reach": 0
+   },
+   "seeded": true,
+   "signals": [],
+   "reason": {},
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "https://apply.workable.com/sanogenetics",
+   "open_roles": 0,
+   "last_signal": ""
+  },
+  {
+   "key": "arctoris",
+   "name": "Arctoris",
+   "hq": "Oxford",
+   "segment": "Lab automation & bio-AI tools",
+   "model": "sells_to_pharma",
+   "covenant": false,
+   "score": 40,
+   "parts": {
+    "team": 6,
+    "momentum": 0,
+    "fit": 22,
+    "uk": 12,
+    "reach": 0
+   },
+   "seeded": true,
+   "signals": [],
+   "reason": {},
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": ""
+  },
+  {
+   "key": "cnbio",
+   "name": "CN Bio",
+   "hq": "Cambridge",
+   "segment": "Lab automation & bio-AI tools",
+   "model": "sells_to_pharma",
+   "covenant": false,
+   "score": 40,
+   "parts": {
+    "team": 6,
+    "momentum": 0,
+    "fit": 22,
+    "uk": 12,
+    "reach": 0
+   },
+   "seeded": true,
+   "signals": [],
+   "reason": {},
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "https://apply.workable.com/cn",
+   "open_roles": 0,
+   "last_signal": ""
+  },
+  {
+   "key": "bitbio",
+   "name": "bit.bio",
+   "hq": "Cambridge",
+   "segment": "Lab automation & bio-AI tools",
+   "model": "sells_to_pharma",
+   "covenant": false,
+   "score": 40,
+   "parts": {
+    "team": 6,
+    "momentum": 0,
+    "fit": 22,
+    "uk": 12,
+    "reach": 0
+   },
+   "seeded": true,
+   "signals": [],
+   "reason": {},
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "https://job-boards.greenhouse.io/bitbio",
+   "open_roles": 0,
+   "last_signal": ""
+  },
+  {
+   "key": "biorce",
+   "name": "Biorce",
+   "hq": "",
+   "segment": "Clinical trials & real-world data",
+   "model": "unknown",
+   "covenant": false,
+   "score": 39,
+   "parts": {
+    "team": 6,
+    "momentum": 13,
+    "fit": 16,
+    "uk": 4,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "kind": "funding",
+     "date": "2026-02-02",
+     "title": "Barcelona-based Biorce closes €43.8 million Series A to accelerate AI-driven clinical trials - EU-Startups",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNTJrTDgwRXpWa3d4cExFNmJDOG1pN0I2TE0tTU82Yk5yYjJJcjNNUG16ZGptVWZLNmNCNTl2UnJZM3NHc25faFhsYU51aWNZQjZhRklnT21vMVFCVll4YkRpRDNqUnpFaGpDdS1ra1RhYU9XYjZyQWxpV3I2bENGZ1Q0SUJlWVZ4dFZqSHJySTJ4d0hpN3NlR2lpZkNhX0JiUEctMnBQaFF5ZFJhcHN6emNYdW1qLUdhRUVUbEZKZEs?oc=5",
+     "source": "EU-Startups",
+     "amount_usd_m": 43.8
+    }
+   ],
+   "reason": {
+    "kind": "funding",
+    "title": "Barcelona-based Biorce closes €43.8 million Series A to accelerate AI-driven clinical trials - EU-Startups",
+    "date": "2026-02-02",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNTJrTDgwRXpWa3d4cExFNmJDOG1pN0I2TE0tTU82Yk5yYjJJcjNNUG16ZGptVWZLNmNCNTl2UnJZM3NHc25faFhsYU51aWNZQjZhRklnT21vMVFCVll4YkRpRDNqUnpFaGpDdS1ra1RhYU9XYjZyQWxpV3I2bENGZ1Q0SUJlWVZ4dFZqSHJySTJ4d0hpN3NlR2lpZkNhX0JiUEctMnBQaFF5ZFJhcHN6emNYdW1qLUdhRUVUbEZKZEs?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-02-02"
+  },
+  {
+   "key": "brenuspharma",
+   "name": "Brenus Pharma",
+   "hq": "",
+   "segment": "Pharma data & AI software",
+   "model": "unknown",
+   "covenant": false,
+   "score": 39,
+   "parts": {
+    "team": 6,
+    "momentum": 10,
+    "fit": 19,
+    "uk": 4,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "kind": "funding",
+     "date": "2026-07-22",
+     "title": "Brenus Pharma raises €11 million Series A extension to advance immunotherapy for hard-to-treat solid tumours - EU-Startups",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcEJ3d0NaY1Y3VzZ6aVE5LVRTU1hScDVTdGF0MzRpaHltUzdlLVFQQUd4dE5naC1YM2FZNkV5d3I1YlBVdWNYa1dxcHM5dm9HZFhfdmRRTTJBZDR5LUV6ZDZneUt0d3cyTG96SjBuNmtaMlFwX3pQRndNRUtfdDJZT1JkTFNiaURHSDhSeWU2REVYekpHZlRvZ0VHQUVSYTlIOEpZNVN1RmxNNm10Z3VGSHAxUWd0OVBoVFNvX3BvX21IVno3cDVLX3M5eHo5TDFERHVuTDA1WWdQZWc5NmFVaDdraXVTZVoz?oc=5",
+     "source": "EU-Startups",
+     "amount_usd_m": 11.0
+    }
+   ],
+   "reason": {
+    "kind": "funding",
+    "title": "Brenus Pharma raises €11 million Series A extension to advance immunotherapy for hard-to-treat solid tumours - EU-Startups",
+    "date": "2026-07-22",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcEJ3d0NaY1Y3VzZ6aVE5LVRTU1hScDVTdGF0MzRpaHltUzdlLVFQQUd4dE5naC1YM2FZNkV5d3I1YlBVdWNYa1dxcHM5dm9HZFhfdmRRTTJBZDR5LUV6ZDZneUt0d3cyTG96SjBuNmtaMlFwX3pQRndNRUtfdDJZT1JkTFNiaURHSDhSeWU2REVYekpHZlRvZ0VHQUVSYTlIOEpZNVN1RmxNNm10Z3VGSHAxUWd0OVBoVFNvX3BvX21IVno3cDVLX3M5eHo5TDFERHVuTDA1WWdQZWc5NmFVaDdraXVTZVoz?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-07-22"
+  },
+  {
+   "key": "novadipbiosciences",
+   "name": "Novadip Biosciences",
+   "hq": "",
+   "segment": "Clinical trials & real-world data",
+   "model": "unknown",
+   "covenant": false,
+   "score": 39,
+   "parts": {
+    "team": 6,
+    "momentum": 13,
+    "fit": 16,
+    "uk": 4,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "kind": "funding",
+     "date": "2026-09-21",
+     "title": "Belgium's Novadip Biosciences raises €10.4 million to fund pivotal clinical trial and unlock EIB loan tranche - EU-Startups",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcnhZRFRRN1czWmFhSENYZUticVFiZTBGdHRCSzBtR1BKWUprQmF2MzhiYnozY2w3bUI0OVZ6MXRZU2k4T3BKUEdYaEVnVWhraFVpQlRWM21ocGd6bVRqOUVsNFdHWEJxUUpjVTkzRkRJMWFjMlF3NTA1OGpmMFNkVzl4Q3NoUzZ0dXZWUlZpQkRFM1lkaS1FcEZYSDl6MF9tR20tdTI3ZVN1Z1hqc01DSVpuMXZyN1RfUmZ0dzc3R09wNXcxTGFoOTlDR2tsY1hSS3FUWllJTDNRcnlSS2c?oc=5",
+     "source": "EU-Startups",
+     "amount_usd_m": 10.4
+    }
+   ],
+   "reason": {
+    "kind": "funding",
+    "title": "Belgium's Novadip Biosciences raises €10.4 million to fund pivotal clinical trial and unlock EIB loan tranche - EU-Startups",
+    "date": "2026-09-21",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcnhZRFRRN1czWmFhSENYZUticVFiZTBGdHRCSzBtR1BKWUprQmF2MzhiYnozY2w3bUI0OVZ6MXRZU2k4T3BKUEdYaEVnVWhraFVpQlRWM21ocGd6bVRqOUVsNFdHWEJxUUpjVTkzRkRJMWFjMlF3NTA1OGpmMFNkVzl4Q3NoUzZ0dXZWUlZpQkRFM1lkaS1FcEZYSDl6MF9tR20tdTI3ZVN1Z1hqc01DSVpuMXZyN1RfUmZ0dzc3R09wNXcxTGFoOTlDR2tsY1hSS3FUWllJTDNRcnlSS2c?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-09-21"
   },
   {
    "key": "alchemabtherapeutics",
@@ -748,6 +1448,192 @@
    "last_signal": "2026-07-09"
   },
   {
+   "key": "genomicsplc",
+   "name": "Genomics plc",
+   "hq": "Oxford",
+   "segment": "Pharma data & AI software",
+   "model": "unknown",
+   "covenant": false,
+   "score": 37,
+   "parts": {
+    "team": 6,
+    "momentum": 0,
+    "fit": 19,
+    "uk": 12,
+    "reach": 0
+   },
+   "seeded": true,
+   "signals": [],
+   "reason": {},
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "https://jobs.ashbyhq.com/genomics",
+   "open_roles": 12,
+   "last_signal": ""
+  },
+  {
+   "key": "perspectum",
+   "name": "Perspectum",
+   "hq": "Oxford",
+   "segment": "Imaging & diagnostics AI",
+   "model": "sells_to_pharma",
+   "covenant": true,
+   "score": 36,
+   "parts": {
+    "team": 6,
+    "momentum": 0,
+    "fit": 18,
+    "uk": 12,
+    "reach": 0
+   },
+   "seeded": true,
+   "signals": [],
+   "reason": {},
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": ""
+  },
+  {
+   "key": "orakloncology",
+   "name": "Orakl Oncology",
+   "hq": "",
+   "segment": "Other life sciences tech",
+   "model": "unknown",
+   "covenant": false,
+   "score": 36,
+   "parts": {
+    "team": 6,
+    "momentum": 17,
+    "fit": 9,
+    "uk": 4,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "kind": "funding",
+     "date": "2026-11-12",
+     "title": "Can AI predict which cancer drugs will actually work? Orakl Oncology raises €30 million to find out - EU-Startups",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMnl4QjBUWU95ZG9GTHNzdWdMenY3dkc4eTdMQnNCSFp0cTMzR1ZObjJTaHhmRlBaakRBSEJHakV4dnFCTm12LVgtN3AzT3Vfa3F2OUxoOWhOaF9wUXU3U1BMMDRxbElYcXpvZm1TMm16eUQwWFFUM1Y2bVVVVjNQVlMyc3JIdkhueHRaazJFay1yOGgtVHVEb1NncDBzbGpGR0lncVRXRTl1am9uNVhYanFiSGxISjFzSjdFdVNidkJhc1ZLWlhRVGpPV2tQSkNG?oc=5",
+     "source": "EU-Startups",
+     "amount_usd_m": 30.0
+    }
+   ],
+   "reason": {
+    "kind": "funding",
+    "title": "Can AI predict which cancer drugs will actually work? Orakl Oncology raises €30 million to find out - EU-Startups",
+    "date": "2026-11-12",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMnl4QjBUWU95ZG9GTHNzdWdMenY3dkc4eTdMQnNCSFp0cTMzR1ZObjJTaHhmRlBaakRBSEJHakV4dnFCTm12LVgtN3AzT3Vfa3F2OUxoOWhOaF9wUXU3U1BMMDRxbElYcXpvZm1TMm16eUQwWFFUM1Y2bVVVVjNQVlMyc3JIdkhueHRaazJFay1yOGgtVHVEb1NncDBzbGpGR0lncVRXRTl1am9uNVhYanFiSGxISjFzSjdFdVNidkJhc1ZLWlhRVGpPV2tQSkNG?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-11-12"
+  },
+  {
+   "key": "vectorytherapeutics",
+   "name": "VectorY Therapeutics",
+   "hq": "",
+   "segment": "Other life sciences tech",
+   "model": "own_pipeline",
+   "covenant": false,
+   "score": 36,
+   "parts": {
+    "team": 6,
+    "momentum": 21,
+    "fit": 5,
+    "uk": 4,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "kind": "funding",
+     "date": "2026-11-13",
+     "title": "Amsterdam’s VectorY Therapeutics raises €74.5 million to tackle ALS and other neurodegenerative diseases - EU-Startups",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQamVwWDFURzNUV1I4blpidmpmQzN1S2U4b0dpakpRaEpwRlpBc3pXMW5HNlo0UVREazFUaFRTa1pFdWVxZGZDMG9ZcC01TUx4eUZrMC0yWm5YZm9OVkN4MEIyblBEWVcyNVkwZGxsSmsweWs5ajI2TC1NdnpSRWdtajRHX0ZablZjZU1Yb0Mxc2JvVlp1dlRnWkRpOXdxSjRNay0wSWhwdm5NTTZRdVdmV2p0Y0FoNXV2Y0FrbkpwcHZmNnNhRnUzVjlib3NkdG82SlFTdHhoOA?oc=5",
+     "source": "EU-Startups",
+     "amount_usd_m": 74.5
+    }
+   ],
+   "reason": {
+    "kind": "funding",
+    "title": "Amsterdam’s VectorY Therapeutics raises €74.5 million to tackle ALS and other neurodegenerative diseases - EU-Startups",
+    "date": "2026-11-13",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQamVwWDFURzNUV1I4blpidmpmQzN1S2U4b0dpakpRaEpwRlpBc3pXMW5HNlo0UVREazFUaFRTa1pFdWVxZGZDMG9ZcC01TUx4eUZrMC0yWm5YZm9OVkN4MEIyblBEWVcyNVkwZGxsSmsweWs5ajI2TC1NdnpSRWdtajRHX0ZablZjZU1Yb0Mxc2JvVlp1dlRnWkRpOXdxSjRNay0wSWhwdm5NTTZRdVdmV2p0Y0FoNXV2Y0FrbkpwcHZmNnNhRnUzVjlib3NkdG82SlFTdHhoOA?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-11-13"
+  },
+  {
+   "key": "undecimalbio",
+   "name": "Undecimal Bio",
+   "hq": "",
+   "segment": "Other life sciences tech",
+   "model": "unknown",
+   "covenant": false,
+   "score": 36,
+   "parts": {
+    "team": 6,
+    "momentum": 17,
+    "fit": 9,
+    "uk": 4,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "kind": "funding",
+     "date": "2026-10-13",
+     "title": "Undecimal Bio lands €16 million to develop targeted RNA medicines beyond the liver - EU-Startups",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQjN1cUZmalk5N3JvVjBwVFpVU2FyeTc2Zy1xVDlDV0hHNEVKX1ZNVEhEcG96aGhMX080bllFMUloNzFSQ3dxSmxEV084a25JWFNUTVV5aFV5aXVOY1E0QkNSRUpyZHpvcW9MQ25ZaTRleVdmN0dPNFNXNUZZcldESks4cmFvdTJqS1NZcGRMb1hxTXJDNWNlS3ZsbEo3aDBPVUd6X2pmZGo1MVZ3OXFMMncteWxMVlViSXhj?oc=5",
+     "source": "EU-Startups",
+     "amount_usd_m": 16.0
+    }
+   ],
+   "reason": {
+    "kind": "funding",
+    "title": "Undecimal Bio lands €16 million to develop targeted RNA medicines beyond the liver - EU-Startups",
+    "date": "2026-10-13",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQjN1cUZmalk5N3JvVjBwVFpVU2FyeTc2Zy1xVDlDV0hHNEVKX1ZNVEhEcG96aGhMX080bllFMUloNzFSQ3dxSmxEV084a25JWFNUTVV5aFV5aXVOY1E0QkNSRUpyZHpvcW9MQ25ZaTRleVdmN0dPNFNXNUZZcldESks4cmFvdTJqS1NZcGRMb1hxTXJDNWNlS3ZsbEo3aDBPVUd6X2pmZGo1MVZ3OXFMMncteWxMVlViSXhj?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-10-13"
+  },
+  {
+   "key": "bioptimus",
+   "name": "Bioptimus",
+   "hq": "Paris",
+   "segment": "Pharma data & AI software",
+   "model": "sells_to_pharma",
+   "covenant": false,
+   "score": 35,
+   "parts": {
+    "team": 6,
+    "momentum": 0,
+    "fit": 25,
+    "uk": 4,
+    "reach": 0
+   },
+   "seeded": true,
+   "signals": [],
+   "reason": {},
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": ""
+  },
+  {
    "key": "glycanage",
    "name": "GlycanAge",
    "hq": "",
@@ -786,6 +1672,478 @@
    "last_signal": "2025-12-18"
   },
   {
+   "key": "outpostbio",
+   "name": "OutPost Bio",
+   "hq": "",
+   "segment": "Pharma data & AI software",
+   "model": "unknown",
+   "covenant": false,
+   "score": 34,
+   "parts": {
+    "team": 6,
+    "momentum": 5,
+    "fit": 19,
+    "uk": 4,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "kind": "funding",
+     "date": "2026-03-02",
+     "title": "Female-led BioTech startup OutPost Bio raises €2.9 million to make human microbiology computable - EU-Startups",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWDkwdmE4YUFraVJNajR0V1ZwOHJKcHJtQkRCck1Vdk5WV0RqS3B5cVZYRzNZNVB6YUlBV1VDZ2YtX0JRa3lBcS1PckpGSWstZUliYXBvOUJXb1JoLVExNVBzNXEtV3hRT19WSWh5TU1BMGdfQWJqbVlJQ1MyQS0tNXhYNXRxYzg2Z0d3a3V4Q293S0RuYmk4YVgxdEdzVlQzSHdlR3VWS0JzZkROY0l5ZWlsNVQyNTkzcVc0Sk5QbFNYRFZKRElDTzI0QXM2Zw?oc=5",
+     "source": "EU-Startups",
+     "amount_usd_m": 2.9
+    }
+   ],
+   "reason": {
+    "kind": "funding",
+    "title": "Female-led BioTech startup OutPost Bio raises €2.9 million to make human microbiology computable - EU-Startups",
+    "date": "2026-03-02",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWDkwdmE4YUFraVJNajR0V1ZwOHJKcHJtQkRCck1Vdk5WV0RqS3B5cVZYRzNZNVB6YUlBV1VDZ2YtX0JRa3lBcS1PckpGSWstZUliYXBvOUJXb1JoLVExNVBzNXEtV3hRT19WSWh5TU1BMGdfQWJqbVlJQ1MyQS0tNXhYNXRxYzg2Z0d3a3V4Q293S0RuYmk4YVgxdEdzVlQzSHdlR3VWS0JzZkROY0l5ZWlsNVQyNTkzcVc0Sk5QbFNYRFZKRElDTzI0QXM2Zw?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-03-02"
+  },
+  {
+   "key": "rivia",
+   "name": "Rivia",
+   "hq": "",
+   "segment": "Clinical trials & real-world data",
+   "model": "unknown",
+   "covenant": false,
+   "score": 34,
+   "parts": {
+    "team": 6,
+    "momentum": 8,
+    "fit": 16,
+    "uk": 4,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "kind": "funding",
+     "date": "2026-03-18",
+     "title": "Zurich-based Rivia raises €13 million to power complex clinical trials with its agentic data engine - EU-Startups",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLTZnalJrN09CSzRNY092LVI4ZUpTdElUcFVuT0RHa2lQWlVodUxEYzhCTm1hU0RmT3JuY1NVeUtDNkNQNGJxVE11VkNCVGtVajliVjNsZTFHUEFZMGNnUktoZ0N6T1o5amhIRGhKaE1vcjlkRlFMWW11eHNYWDNNVTJOMjU1eE5BbTliMEMtX3gzZnJWTUJSTkdmVkZHejIyeXVlUTUwNXZUY0Y1WlhkSDNLam01bnhTazBiNEJtLUljMHpZWV9uY3FUa19VM0pS?oc=5",
+     "source": "EU-Startups",
+     "amount_usd_m": 13.0
+    }
+   ],
+   "reason": {
+    "kind": "funding",
+    "title": "Zurich-based Rivia raises €13 million to power complex clinical trials with its agentic data engine - EU-Startups",
+    "date": "2026-03-18",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLTZnalJrN09CSzRNY092LVI4ZUpTdElUcFVuT0RHa2lQWlVodUxEYzhCTm1hU0RmT3JuY1NVeUtDNkNQNGJxVE11VkNCVGtVajliVjNsZTFHUEFZMGNnUktoZ0N6T1o5amhIRGhKaE1vcjlkRlFMWW11eHNYWDNNVTJOMjU1eE5BbTliMEMtX3gzZnJWTUJSTkdmVkZHejIyeXVlUTUwNXZUY0Y1WlhkSDNLam01bnhTazBiNEJtLUljMHpZWV9uY3FUa19VM0pS?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-03-18"
+  },
+  {
+   "key": "brainomix",
+   "name": "Brainomix",
+   "hq": "Oxford",
+   "segment": "Imaging & diagnostics AI",
+   "model": "unknown",
+   "covenant": false,
+   "score": 32,
+   "parts": {
+    "team": 6,
+    "momentum": 0,
+    "fit": 14,
+    "uk": 12,
+    "reach": 0
+   },
+   "seeded": true,
+   "signals": [],
+   "reason": {},
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "https://apply.workable.com/brainomix",
+   "open_roles": 0,
+   "last_signal": ""
+  },
+  {
+   "key": "optellum",
+   "name": "Optellum",
+   "hq": "Oxford",
+   "segment": "Imaging & diagnostics AI",
+   "model": "unknown",
+   "covenant": false,
+   "score": 32,
+   "parts": {
+    "team": 6,
+    "momentum": 0,
+    "fit": 14,
+    "uk": 12,
+    "reach": 0
+   },
+   "seeded": true,
+   "signals": [],
+   "reason": {},
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": ""
+  },
+  {
+   "key": "lucidamedical",
+   "name": "Lucida Medical",
+   "hq": "Cambridge",
+   "segment": "Imaging & diagnostics AI",
+   "model": "unknown",
+   "covenant": false,
+   "score": 32,
+   "parts": {
+    "team": 6,
+    "momentum": 0,
+    "fit": 14,
+    "uk": 12,
+    "reach": 0
+   },
+   "seeded": true,
+   "signals": [],
+   "reason": {},
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "https://apply.workable.com/lucida",
+   "open_roles": 0,
+   "last_signal": ""
+  },
+  {
+   "key": "relationtherapeutics",
+   "name": "Relation Therapeutics",
+   "hq": "London",
+   "segment": "AI drug discovery & development",
+   "model": "own_pipeline",
+   "covenant": false,
+   "score": 32,
+   "parts": {
+    "team": 6,
+    "momentum": 0,
+    "fit": 11,
+    "uk": 15,
+    "reach": 0
+   },
+   "seeded": true,
+   "signals": [],
+   "reason": {},
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": ""
+  },
+  {
+   "key": "labgenius",
+   "name": "LabGenius",
+   "hq": "London",
+   "segment": "AI drug discovery & development",
+   "model": "own_pipeline",
+   "covenant": false,
+   "score": 32,
+   "parts": {
+    "team": 6,
+    "momentum": 0,
+    "fit": 11,
+    "uk": 15,
+    "reach": 0
+   },
+   "seeded": true,
+   "signals": [],
+   "reason": {},
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": ""
+  },
+  {
+   "key": "charmtherapeutics",
+   "name": "CHARM Therapeutics",
+   "hq": "London and Cambridge",
+   "segment": "AI drug discovery & development",
+   "model": "own_pipeline",
+   "covenant": false,
+   "score": 32,
+   "parts": {
+    "team": 6,
+    "momentum": 0,
+    "fit": 11,
+    "uk": 15,
+    "reach": 0
+   },
+   "seeded": true,
+   "signals": [],
+   "reason": {},
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": ""
+  },
+  {
+   "key": "switchpointbio",
+   "name": "Switchpoint Bio",
+   "hq": "",
+   "segment": "Other life sciences tech",
+   "model": "unknown",
+   "covenant": false,
+   "score": 32,
+   "parts": {
+    "team": 6,
+    "momentum": 13,
+    "fit": 9,
+    "uk": 4,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "kind": "funding",
+     "date": "2026-11-11",
+     "title": "Why do some patients respond to drugs and others don't? Switchpoint Bio raises $5.3M to find out",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcmdNNTc5VGtOVGI2X21NclFGZld3dWl6VGFKMjVFM2w1NndqTWZ4WGRXWkhta2NhdFlFakkweEtoVThaeTQ5Y0JBYmZBM3h0YU1vVVQ4U1kxSjFVYkpaVjAxSUVycmF6UERrLW9Cc052TTlWMERNQ0N0NHUtQmYxd3RzWV90TFhmNVJXaFlwUFdVTmo4MzBwYXI1b0hXd1VwYlhWbktYdW9wNlA5c2VUYnFxTkxldHdWQ1RVNA?oc=5",
+     "source": "Tech.eu",
+     "amount_usd_m": 5.3
+    }
+   ],
+   "reason": {
+    "kind": "funding",
+    "title": "Why do some patients respond to drugs and others don't? Switchpoint Bio raises $5.3M to find out",
+    "date": "2026-11-11",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcmdNNTc5VGtOVGI2X21NclFGZld3dWl6VGFKMjVFM2w1NndqTWZ4WGRXWkhta2NhdFlFakkweEtoVThaeTQ5Y0JBYmZBM3h0YU1vVVQ4U1kxSjFVYkpaVjAxSUVycmF6UERrLW9Cc052TTlWMERNQ0N0NHUtQmYxd3RzWV90TFhmNVJXaFlwUFdVTmo4MzBwYXI1b0hXd1VwYlhWbktYdW9wNlA5c2VUYnFxTkxldHdWQ1RVNA?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-11-11"
+  },
+  {
+   "key": "bigpicturebio",
+   "name": "Big Picture Bio",
+   "hq": "",
+   "segment": "Other life sciences tech",
+   "model": "unknown",
+   "covenant": false,
+   "score": 31,
+   "parts": {
+    "team": 6,
+    "momentum": 9,
+    "fit": 9,
+    "uk": 7,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "kind": "launch",
+     "date": "2026-09-18",
+     "title": "London-based Big Picture Bio emerges from stealth with €2.55 million to develop AI-designed cancer drug combinations - EU-Startups",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUjJpTnRmS1FEaGwzZzdFZVBvMTgtcDRxeHVqQ19uaEp0M19OZ1UxMktEMDNFN3IwbTNydGJERF9MWW5BY3NCclctX1RPS21BZ0ZyS2Vwd1piVC0zd2VmYXN4ZTFZS0FKMXB2bXBhak9YVUxwLWJId2w4TG0wUlR5WVBnZDBpQmllb0pDYWktYXJnMEJuSlZsVlZyTVRpcEZWbnprR3lPRUdhT1RGMkxxZTU0NC1kT2xkWVpCN1ktMXZaN0dlNy1KZFdfd3FKaG5HWi03aGs2ZTdTS0pMOTl0RWdwTUZESW11?oc=5",
+     "source": "EU-Startups",
+     "amount_usd_m": 2.55
+    }
+   ],
+   "reason": {
+    "kind": "launch",
+    "title": "London-based Big Picture Bio emerges from stealth with €2.55 million to develop AI-designed cancer drug combinations - EU-Startups",
+    "date": "2026-09-18",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUjJpTnRmS1FEaGwzZzdFZVBvMTgtcDRxeHVqQ19uaEp0M19OZ1UxMktEMDNFN3IwbTNydGJERF9MWW5BY3NCclctX1RPS21BZ0ZyS2Vwd1piVC0zd2VmYXN4ZTFZS0FKMXB2bXBhak9YVUxwLWJId2w4TG0wUlR5WVBnZDBpQmllb0pDYWktYXJnMEJuSlZsVlZyTVRpcEZWbnprR3lPRUdhT1RGMkxxZTU0NC1kT2xkWVpCN1ktMXZaN0dlNy1KZFdfd3FKaG5HWi03aGs2ZTdTS0pMOTl0RWdwTUZESW11?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-09-18"
+  },
+  {
+   "key": "resurrectbio",
+   "name": "Resurrect Bio",
+   "hq": "",
+   "segment": "Other life sciences tech",
+   "model": "unknown",
+   "covenant": false,
+   "score": 30,
+   "parts": {
+    "team": 6,
+    "momentum": 8,
+    "fit": 9,
+    "uk": 7,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "kind": "funding",
+     "date": "2026-05-14",
+     "title": "UK AgriBioTech startup Resurrect Bio closes €8.8 million Series A to develop disease-resistant crops - EU-Startups",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMjJZU21XOVBRYTZpd3ZENVVEYjNzVU1YZ0pITW5pMFNuSFZCWGVSNktoNnh5Y2hCcDJkcUcyT1k2WEJQSWdhcG5rbHBndlFNQVp2UUw2OWNiWUlUUTFNYmxKTi14VjlUbjk4cXZlYWZZVWk3YmlremdCTU9aVGlOQ2pybzI4UWVCZzl0VVFrZmlwZk1OVzBjSGs4eDU0VWUtVElqekF3dVFIcndpTmxqTEpVd2FkSWZJVG1XQ09QbVhIajd0RE50OXRKQ0JvRWg3Nkhz?oc=5",
+     "source": "EU-Startups",
+     "amount_usd_m": 8.8
+    }
+   ],
+   "reason": {
+    "kind": "funding",
+    "title": "UK AgriBioTech startup Resurrect Bio closes €8.8 million Series A to develop disease-resistant crops - EU-Startups",
+    "date": "2026-05-14",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMjJZU21XOVBRYTZpd3ZENVVEYjNzVU1YZ0pITW5pMFNuSFZCWGVSNktoNnh5Y2hCcDJkcUcyT1k2WEJQSWdhcG5rbHBndlFNQVp2UUw2OWNiWUlUUTFNYmxKTi14VjlUbjk4cXZlYWZZVWk3YmlremdCTU9aVGlOQ2pybzI4UWVCZzl0VVFrZmlwZk1OVzBjSGs4eDU0VWUtVElqekF3dVFIcndpTmxqTEpVd2FkSWZJVG1XQ09QbVhIajd0RE50OXRKQ0JvRWg3Nkhz?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-05-14"
+  },
+  {
+   "key": "healx",
+   "name": "Healx",
+   "hq": "Cambridge",
+   "segment": "AI drug discovery & development",
+   "model": "own_pipeline",
+   "covenant": false,
+   "score": 29,
+   "parts": {
+    "team": 6,
+    "momentum": 0,
+    "fit": 11,
+    "uk": 12,
+    "reach": 0
+   },
+   "seeded": true,
+   "signals": [],
+   "reason": {},
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "https://jobs.lever.co/healx",
+   "open_roles": 1,
+   "last_signal": ""
+  },
+  {
+   "key": "cercamagnetics",
+   "name": "Cerca Magnetics",
+   "hq": "",
+   "segment": "Imaging & diagnostics AI",
+   "model": "unknown",
+   "covenant": false,
+   "score": 29,
+   "parts": {
+    "team": 6,
+    "momentum": 5,
+    "fit": 14,
+    "uk": 4,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "kind": "funding",
+     "date": "2026-04-24",
+     "title": "Cerca Magnetics raises €4.3 million to scale wearable brain imaging systems powered by quantum sensing - EU-Startups",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaUd3cUc3T1VwQ2RRYU1OQ2F1SDBsV0oxdktmbjA1MWlKeUhkWUpZWHdOX3kwQWJrSGJDeUh6Q29aTDU5MExSOTRnVDdHcHdQWU9yTzRpLUlrdTMxQW4zeGVUejVXOHRzMGM3LS1LSnBXOWYtNDlSMy1lNUUwMllmWFdSV0JjcEM0MTRRLTd5NVRWZXp0T2pEcTR2LV90WkQ0SW83clliQ3N1MWhuSFRCNTA1RmkyTC1LX3hORjNycTczUm85bGREQ0pQQzAwSDVHZEczZHV3?oc=5",
+     "source": "EU-Startups",
+     "amount_usd_m": 4.3
+    }
+   ],
+   "reason": {
+    "kind": "funding",
+    "title": "Cerca Magnetics raises €4.3 million to scale wearable brain imaging systems powered by quantum sensing - EU-Startups",
+    "date": "2026-04-24",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaUd3cUc3T1VwQ2RRYU1OQ2F1SDBsV0oxdktmbjA1MWlKeUhkWUpZWHdOX3kwQWJrSGJDeUh6Q29aTDU5MExSOTRnVDdHcHdQWU9yTzRpLUlrdTMxQW4zeGVUejVXOHRzMGM3LS1LSnBXOWYtNDlSMy1lNUUwMllmWFdSV0JjcEM0MTRRLTd5NVRWZXp0T2pEcTR2LV90WkQ0SW83clliQ3N1MWhuSFRCNTA1RmkyTC1LX3hORjNycTczUm85bGREQ0pQQzAwSDVHZEczZHV3?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-04-24"
+  },
+  {
+   "key": "epitometherapeutics",
+   "name": "Epitome Therapeutics",
+   "hq": "",
+   "segment": "Pharma data & AI software",
+   "model": "own_pipeline",
+   "covenant": false,
+   "score": 28,
+   "parts": {
+    "team": 6,
+    "momentum": 7,
+    "fit": 11,
+    "uk": 4,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "kind": "funding",
+     "date": "2026-06-30",
+     "title": "Austrian BioTech startup Epitome Therapeutics announces €4 million in funding to advance programmes and grow team - EU-Startups",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMFQ4SUkyRkh2eDdneHpJUndHZ0pjbVJncHg4VjhOZ0syVkpjalBNWkQtZWtsNHNSS3dzV3VGTm55aVg0YUpfUFZDaDFqWkl5Z3FzUWRiLTVwZjVzb2xnTTFjX01QbjNLQzZyR1dRWnFTQlcwX2JMbDhIcjc5aFRoMXY2TEtzdWdaT0diRmhWWk1QQTMwemVrQlJ2dnIwekl2Tmhjal9vN0x6blBtVFhBNU9lUllERlZpMnF2TGhiZWRpOVRvWDB6UnEzQmh2anB1TlNBNTVDZENjRzFfWkhaSDNMODE?oc=5",
+     "source": "EU-Startups",
+     "amount_usd_m": 4.0
+    }
+   ],
+   "reason": {
+    "kind": "funding",
+    "title": "Austrian BioTech startup Epitome Therapeutics announces €4 million in funding to advance programmes and grow team - EU-Startups",
+    "date": "2026-06-30",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMFQ4SUkyRkh2eDdneHpJUndHZ0pjbVJncHg4VjhOZ0syVkpjalBNWkQtZWtsNHNSS3dzV3VGTm55aVg0YUpfUFZDaDFqWkl5Z3FzUWRiLTVwZjVzb2xnTTFjX01QbjNLQzZyR1dRWnFTQlcwX2JMbDhIcjc5aFRoMXY2TEtzdWdaT0diRmhWWk1QQTMwemVrQlJ2dnIwekl2Tmhjal9vN0x6blBtVFhBNU9lUllERlZpMnF2TGhiZWRpOVRvWDB6UnEzQmh2anB1TlNBNTVDZENjRzFfWkhaSDNMODE?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-06-30"
+  },
+  {
+   "key": "ttherapeutics",
+   "name": "T-Therapeutics",
+   "hq": "",
+   "segment": "Other life sciences tech",
+   "model": "own_pipeline",
+   "covenant": false,
+   "score": 28,
+   "parts": {
+    "team": 13,
+    "momentum": 6,
+    "fit": 5,
+    "uk": 4,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "kind": "funding",
+     "date": "2025-11-13",
+     "title": "Cambridge startup T-Therapeutics secures €27.5 million to improve how the immune system targets disease - EU-Startups",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPanBsQnN3Vk9RU3dhNVBoRUR4amtXTHBHeHAxZEluM2U2ZGlrSzlrbi1tWUw4QU9QUEJpMGs0c3VCemVUa0w4QkwyVU0yR3dKcE4yMjkwMHdzZVZvZVlYUld2Wm9pTDFHQzVISXpwTmZsQ0hBQVhmcnNmZEZZUmk2MGQ2eFp3WmRKTFprQ2dfWHBZd0JkeWgxYXBGY3NyYlFVSHo3TVkteU5rd0p0MWFhMHptaVViaVNtWjZ6a2N0WjVrWnlCZVVhWldHVVRxbDV2VWU1T3oydw?oc=5",
+     "source": "EU-Startups",
+     "amount_usd_m": 27.5
+    }
+   ],
+   "reason": {
+    "kind": "funding",
+    "title": "Cambridge startup T-Therapeutics secures €27.5 million to improve how the immune system targets disease - EU-Startups",
+    "date": "2025-11-13",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPanBsQnN3Vk9RU3dhNVBoRUR4amtXTHBHeHAxZEluM2U2ZGlrSzlrbi1tWUw4QU9QUEJpMGs0c3VCemVUa0w4QkwyVU0yR3dKcE4yMjkwMHdzZVZvZVlYUld2Wm9pTDFHQzVISXpwTmZsQ0hBQVhmcnNmZEZZUmk2MGQ2eFp3WmRKTFprQ2dfWHBZd0JkeWgxYXBGY3NyYlFVSHo3TVkteU5rd0p0MWFhMHptaVViaVNtWjZ6a2N0WjVrWnlCZVVhWldHVVRxbDV2VWU1T3oydw?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2025-11-13"
+  },
+  {
    "key": "sablebio",
    "name": "Sable Bio",
    "hq": "",
@@ -822,6 +2180,82 @@
    "board": "",
    "open_roles": 0,
    "last_signal": "2026-02-11"
+  },
+  {
+   "key": "houdinibio",
+   "name": "Houdini Bio",
+   "hq": "",
+   "segment": "Other life sciences tech",
+   "model": "unknown",
+   "covenant": false,
+   "score": 26,
+   "parts": {
+    "team": 6,
+    "momentum": 7,
+    "fit": 9,
+    "uk": 4,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "kind": "launch",
+     "date": "2026-06-19",
+     "title": "Houdini Bio emerges from stealth with €1.7 million to tackle DNA silencing in gene therapies - EU-Startups",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZzEzejAxNWVMWEk0SXVaaEh5QjZTd1dob194cERVeENSV1ZFakQ5V09EZHcxZ3hCckdJX0V3YkRWRmRtampHMkR3UDBDcDJYaXVfUF9udnlINXJ6RGNHQzlLVklJUFNaWlNrTXlJM2pjbTRiakJHM1hBTHJNa3pJQ01WeEZMQ0hXVjdkcGJVODV3ZFg2anJNNk5ybjFOV1pFQnFsaElNTWNnM2Qyb2tTVzlxSXRweHdHcFh4cmJGQjNRcnAzanU4OQ?oc=5",
+     "source": "EU-Startups",
+     "amount_usd_m": 1.7
+    }
+   ],
+   "reason": {
+    "kind": "launch",
+    "title": "Houdini Bio emerges from stealth with €1.7 million to tackle DNA silencing in gene therapies - EU-Startups",
+    "date": "2026-06-19",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZzEzejAxNWVMWEk0SXVaaEh5QjZTd1dob194cERVeENSV1ZFakQ5V09EZHcxZ3hCckdJX0V3YkRWRmRtampHMkR3UDBDcDJYaXVfUF9udnlINXJ6RGNHQzlLVklJUFNaWlNrTXlJM2pjbTRiakJHM1hBTHJNa3pJQ01WeEZMQ0hXVjdkcGJVODV3ZFg2anJNNk5ybjFOV1pFQnFsaElNTWNnM2Qyb2tTVzlxSXRweHdHcFh4cmJGQjNRcnAzanU4OQ?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-06-19"
+  },
+  {
+   "key": "signacortherapeutics",
+   "name": "SignaCor Therapeutics",
+   "hq": "",
+   "segment": "Other life sciences tech",
+   "model": "own_pipeline",
+   "covenant": false,
+   "score": 20,
+   "parts": {
+    "team": 6,
+    "momentum": 5,
+    "fit": 5,
+    "uk": 4,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "kind": "funding",
+     "date": "2026-03-09",
+     "title": "Advancing cardiovascular health - SignaCor Therapeutics lands €288k investment as pat of €1.1 million Seed round - EU-Startups",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZ09TcGllVEE4VlZxZlQ2NWd6dmlQNzJ3NDRBa0V4a0dQZzF6MFlNTER0akJvQk1SV29LR0pUdi1hY2Z0cjE4cjR6N1RaNHpZM0FqUlAzQ0dPZkp2Nk5BNGpqZUMxbW9WbnR2cXZVX2ZDQ3lpSzZlTkNscjlDc0FoOFQwR0lOZXRMXzZ5cThHWmxMTXpxU3ZvMEJBMmpOMlFtY3Z4X1hwREk5VGtYVnhHSFZydG5xbXM2SUYwTi1oOVgzdVI0cC1LVDI1MFd6RTVTSFlmdnJCNkZJQ0lVa2EzWTVKWjlpaElrMDJkQzFn?oc=5",
+     "source": "EU-Startups",
+     "amount_usd_m": 1.1
+    }
+   ],
+   "reason": {
+    "kind": "funding",
+    "title": "Advancing cardiovascular health - SignaCor Therapeutics lands €288k investment as pat of €1.1 million Seed round - EU-Startups",
+    "date": "2026-03-09",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZ09TcGllVEE4VlZxZlQ2NWd6dmlQNzJ3NDRBa0V4a0dQZzF6MFlNTER0akJvQk1SV29LR0pUdi1hY2Z0cjE4cjR6N1RaNHpZM0FqUlAzQ0dPZkp2Nk5BNGpqZUMxbW9WbnR2cXZVX2ZDQ3lpSzZlTkNscjlDc0FoOFQwR0lOZXRMXzZ5cThHWmxMTXpxU3ZvMEJBMmpOMlFtY3Z4X1hwREk5VGtYVnhHSFZydG5xbXM2SUYwTi1oOVgzdVI0cC1LVDI1MFd6RTVTSFlmdnJCNkZJQ0lVa2EzWTVKWjlpaElrMDJkQzFn?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-03-09"
   }
  ],
  "segments": [

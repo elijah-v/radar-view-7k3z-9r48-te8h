@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T20:31:43+00:00",
+ "generated_at": "2026-12-08T20:44:54+00:00",
  "companies": [
   {
    "name": "CodeRabbit",
@@ -75,6 +75,132 @@
    "horizon": "now",
    "why_now": "SDR/BDR open, but the ad states no route to AE",
    "signal_age": 118
+  },
+  {
+   "name": "Tenable",
+   "sector": "Cybersecurity",
+   "score": 74,
+   "status": "Check first",
+   "hiring": "SDR/BDR open, but the ad states no route to AE",
+   "parts": {
+    "team": 12,
+    "pay": 13,
+    "industry": 20,
+    "timing": 25,
+    "path": 4
+   },
+   "jobs": [
+    {
+     "title": "Sales Development Representative",
+     "location": "UK - Office - London",
+     "url": "https://job-boards.greenhouse.io/tenableinc/jobs/5463333008",
+     "pay": "",
+     "kind": "sdr",
+     "new": false,
+     "flags": [],
+     "first_seen": "2026-10-27",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": false
+    }
+   ],
+   "board": "https://job-boards.greenhouse.io/tenableinc",
+   "board_kind": "greenhouse",
+   "board_verified": true,
+   "signal": "",
+   "signal_date": "",
+   "signal_kind": "",
+   "note": "From the company universe",
+   "source": "",
+   "auto": true,
+   "horizon": "now",
+   "why_now": "SDR/BDR open, but the ad states no route to AE",
+   "signal_age": null
+  },
+  {
+   "name": "SpyCloud",
+   "sector": "Cybersecurity",
+   "score": 74,
+   "status": "Check first",
+   "hiring": "SDR/BDR open, but the ad states no route to AE",
+   "parts": {
+    "team": 12,
+    "pay": 13,
+    "industry": 20,
+    "timing": 25,
+    "path": 4
+   },
+   "jobs": [
+    {
+     "title": "Sales Development Representative, EMEA",
+     "location": "Remote - UK",
+     "url": "https://job-boards.greenhouse.io/spycloud/jobs/8219503003",
+     "pay": "",
+     "kind": "sdr",
+     "new": false,
+     "flags": [],
+     "first_seen": "2026-11-30",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": false
+    }
+   ],
+   "board": "https://job-boards.greenhouse.io/spycloud",
+   "board_kind": "greenhouse",
+   "board_verified": true,
+   "signal": "",
+   "signal_date": "",
+   "signal_kind": "",
+   "note": "From the company universe",
+   "source": "",
+   "auto": true,
+   "horizon": "now",
+   "why_now": "SDR/BDR open, but the ad states no route to AE",
+   "signal_age": null
+  },
+  {
+   "name": "Attio",
+   "sector": "Enterprise AI & data",
+   "score": 71,
+   "status": "Check first",
+   "hiring": "SDR/BDR open, but the ad states no route to AE",
+   "parts": {
+    "team": 12,
+    "pay": 13,
+    "industry": 17,
+    "timing": 25,
+    "path": 4
+   },
+   "jobs": [
+    {
+     "title": "Sales Development Representative",
+     "location": "London / Remote",
+     "url": "https://jobs.ashbyhq.com/attio/feec1ac7-9d6d-4925-91cc-7b9b8ce01e58",
+     "pay": "",
+     "kind": "sdr",
+     "new": false,
+     "flags": [],
+     "first_seen": "2026-12-07",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": false
+    }
+   ],
+   "board": "https://jobs.ashbyhq.com/attio",
+   "board_kind": "ashby",
+   "board_verified": true,
+   "signal": "",
+   "signal_date": "",
+   "signal_kind": "",
+   "note": "From the company universe",
+   "source": "",
+   "auto": true,
+   "horizon": "now",
+   "why_now": "SDR/BDR open, but the ad states no route to AE",
+   "signal_age": null
   },
   {
    "name": "Zenity",
@@ -374,33 +500,6 @@
    "signal_age": 152
   },
   {
-   "name": "Jeff Dean",
-   "sector": "Enterprise AI & data",
-   "score": 77,
-   "status": "Watch",
-   "hiring": "No UK sales roles seen",
-   "parts": {
-    "team": 20,
-    "pay": 20,
-    "industry": 17,
-    "timing": 18,
-    "path": 2
-   },
-   "jobs": [],
-   "board": "https://apply.workable.com/jeff",
-   "board_kind": "workable",
-   "board_verified": false,
-   "signal": "Former Google chief scientist Jeff Dean raises $1.2 billion for AI startup - FT - Investing.com UK",
-   "signal_date": "2026-12-02",
-   "signal_kind": "funding",
-   "note": "",
-   "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWGRSQS1ZTzhQMXRLaThaTWNNZEpGVmd2WF9zRnBUTXNtdlo1aEpsX05TQ2R2WXJSREdnOE9lYVFqYmFzQ1RLMEtPbjdRa0NweEJLdTJuVlNERkVIOVNsWncxZW5fNDdPYmg5dnlHOGNFUGFXT2ZCY0RhLWNWZDZ2YmM3ckx4dDFtYnhCTUFyTXN4dm1iRjNLWDZGWjZGb19EdWdIbUd2bE5hX1RvSFMzendBbVcyQXZQUWxuTDNkdlVmdEVNTWpOSnEzVW0?oc=5",
-   "auto": true,
-   "horizon": "pipeline",
-   "why_now": "",
-   "signal_age": 6
-  },
-  {
    "name": "Arondite",
    "sector": "Enterprise AI & data",
    "score": 77,
@@ -480,33 +579,6 @@
    "horizon": "pipeline",
    "why_now": "",
    "signal_age": 137
-  },
-  {
-   "name": "GPT-6.2 Astra",
-   "sector": "Cybersecurity",
-   "score": 66,
-   "status": "Watch",
-   "hiring": "Job board not found",
-   "parts": {
-    "team": 20,
-    "pay": 6,
-    "industry": 20,
-    "timing": 18,
-    "path": 2
-   },
-   "jobs": [],
-   "board": "",
-   "board_kind": "none",
-   "board_verified": false,
-   "signal": "OpenAI's GPT-6.2 Astra raises cyberattack fears after breaking UK security test - The News International",
-   "signal_date": "2026-12-01",
-   "signal_kind": "funding",
-   "note": "",
-   "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaUNTSFpncWdLUldLN01kNHVUOVhqUmtjMm5DNmU1ZVBiS1pDb3FkMGhxX2RPSG5PRm1IRmp4YU5zN3JvOGk1YWFBWGZLYUpSX3ZlTEFrQ1htOGY5SnpyTk5pYTgtamhldTRTTXFqOXlNVjl1RDF1WjNtTXRTOVhqOWxiazJpYzBuVE5UZ2xFOTNnQ1Ntbk5ydExRd2gzd2JKUFEtTFpVWFAwTUdzQXlmay1aS2VjbTZLT1dF0gG3AUFVX3lxTE43NGFQRnFFMGZDY0wxcG93Q0xxLVpuRnRIWDB6YlJnVlQyS0R2N1hZbXM3R0JsQmxONXZPTnZqV1JqYUlaTld2alp4U09Oa2M4TkE3YXlIbTV5cHJsVF9pbWdKVG1TaXA2Q1JOOFRRWnlyQko5RHR5M3JJTnRWczRvaXhHZjE2UHc3Rkc5ZTVENkVHR244b29OdWVqSWdQSE5FdE5OdnBMOEVLTkd2b1VmcW1rUUtWZw?oc=5",
-   "auto": true,
-   "horizon": "pipeline",
-   "why_now": "",
-   "signal_age": 7
   },
   {
    "name": "Fractile",
@@ -644,87 +716,6 @@
    "signal_age": 21
   },
   {
-   "name": "BTIG",
-   "sector": "Dev tools",
-   "score": 63,
-   "status": "Watch",
-   "hiring": "Job board not found",
-   "parts": {
-    "team": 8,
-    "pay": 13,
-    "industry": 17,
-    "timing": 23,
-    "path": 2
-   },
-   "jobs": [],
-   "board": "",
-   "board_kind": "none",
-   "board_verified": false,
-   "signal": "U.S. Bancorp | BTIG Appoints Mark Hankinson Head of EMEA Capital Markets - citybiz",
-   "signal_date": "2026-11-23",
-   "signal_kind": "leader",
-   "note": "",
-   "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRVM5S0pFUnJDZVJ3OF92cjk0UUVxUllKTmVPNEtFZXFCeEtqU2ZTaVR6R3FKbUF6OUhZOFhvdHNLY3R2VEQ2QXdEaUZiSmd6LWVvdzhRb2RXXzdLSEVFQXg4a29oV05SUW9ydEhhV19LSW5RVkxzVFNaemJ3bW8zTzV6WmV6OEFUUFVybWhiZExFRFQxaXJmeG51YVUwR2FjQ0hZVFFmdlE0Ui1u?oc=5",
-   "auto": true,
-   "horizon": "pipeline",
-   "why_now": "",
-   "signal_age": 15
-  },
-  {
-   "name": "Goldman",
-   "sector": "Dev tools",
-   "score": 63,
-   "status": "Watch",
-   "hiring": "Job board not found",
-   "parts": {
-    "team": 8,
-    "pay": 13,
-    "industry": 17,
-    "timing": 23,
-    "path": 2
-   },
-   "jobs": [],
-   "board": "",
-   "board_kind": "none",
-   "board_verified": false,
-   "signal": "Goldman hires Principal exec as head of EMEA capital formation - Green Street News",
-   "signal_date": "2026-11-27",
-   "signal_kind": "leader",
-   "note": "",
-   "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWU1rV1lwdkNubzhaUGVfOXE5b2VOS0wxNjJ0aURHczc0b2JuM3A3SF9WbERwbXZqdHNMODk4Y2pRYnItWjI2NkxscVFpYVY3YUFMOHV4LW9YY2tBbGxZYkhYSS02bHdiMjMweV9tM21xOHh5eWZYMF8wcUZaTUMyWXdEQlJCYng3Y2xTOHRaaHFlRjc4d285OURTSFVKV3Nv?oc=5",
-   "auto": true,
-   "horizon": "pipeline",
-   "why_now": "",
-   "signal_age": 11
-  },
-  {
-   "name": "Scalo",
-   "sector": "Other",
-   "score": 63,
-   "status": "Watch",
-   "hiring": "No UK sales roles seen",
-   "parts": {
-    "team": 20,
-    "pay": 13,
-    "industry": 8,
-    "timing": 20,
-    "path": 2
-   },
-   "jobs": [],
-   "board": "https://apply.workable.com/scalo",
-   "board_kind": "workable",
-   "board_verified": false,
-   "signal": "Scalo opens London office at Lime Street to strengthen support for UK clients and accelerate growth across the region - ",
-   "signal_date": "2026-12-01",
-   "signal_kind": "expansion",
-   "note": "",
-   "source": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPY0J0NmtiaHNOaHdfQXc4WFk3QU41aTZmWFRqbGtCOGZCcUVIa2xhcUozT2UzdU1TdUwtYnBSQjRTejFid3RYVnNMbXl2d2V0WTYxeXJkV1Z1bnVlcW9xTG04UGpwaFZpeVFLbFdxcWE4cnE3WFdrX0d3c1l3NGNLS2pkUHFSVEx4LThnRkQwWEszel9nZElyX3VrUEh3aWhGOWVzYl91d1hYN21VQ05SMVAzeE5WX25nZUlyRWNSU2JhTkNva1Y0Tkp2TnV6YzU0WnBCdHlhZWxOT2RCWFpZdDZfZFpxMHpEbTZiOHUtTHNISHItOTJv?oc=5",
-   "auto": true,
-   "horizon": "pipeline",
-   "why_now": "",
-   "signal_age": 7
-  },
-  {
    "name": "Arrive",
    "sector": "Enterprise AI & data",
    "score": 60,
@@ -850,20 +841,7 @@
    "signal_age": 266
   }
  ],
- "spotted": [
-  {
-   "name": "Neuberger Berman",
-   "score": 54,
-   "kind": "leader",
-   "title": "Neuberger Berman appoints Matt Malloy as head of EMEA & Dik van Lomwel assumes role of vice chairman EMEA - RankiaPro",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZEtWb0ZqaElsRWp1TFpVTWNKNGU2NFZ6a2J3RUNNSFh2Xy1BcXp0cnZzRkt1QnRaTlVxRlY2OE53MUkxVHdaSFBGZ0NPN0F5d1JGVlVrQlUzMHZ4b3JmakI4aEJ5S085NjN3THF4NXc2TUgyQXgwOFJ3YV9KUTZVZld5UnFPb2VzZm5Z?oc=5",
-   "published": "2026-11-25",
-   "source": "RankiaPro",
-   "sector": "Other",
-   "covenant": false,
-   "tracked": false
-  }
- ],
+ "spotted": [],
  "pipeline": [
   {
    "company": "Arondite",
@@ -925,34 +903,8 @@
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWGRSQS1ZTzhQMXRLaThaTWNNZEpGVmd2WF9zRnBUTXNtdlo1aEpsX05TQ2R2WXJSREdnOE9lYVFqYmFzQ1RLMEtPbjdRa0NweEJLdTJuVlNERkVIOVNsWncxZW5fNDdPYmg5dnlHOGNFUGFXT2ZCY0RhLWNWZDZ2YmM3ckx4dDFtYnhCTUFyTXN4dm1iRjNLWDZGWjZGb19EdWdIbUd2bE5hX1RvSFMzendBbVcyQXZQUWxuTDNkdlVmdEVNTWpOSnEzVW0?oc=5",
    "score": 77,
    "sector": "Enterprise AI & data",
-   "tracked": true,
-   "hiring": "No UK sales roles seen",
-   "board": "https://apply.workable.com/jeff",
-   "covenant": false
-  },
-  {
-   "company": "Scalo",
-   "kind": "expansion",
-   "date": "2026-12-01",
-   "title": "Scalo opens London office at Lime Street to strengthen support for UK clients and accelerate growth across the region - ",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPY0J0NmtiaHNOaHdfQXc4WFk3QU41aTZmWFRqbGtCOGZCcUVIa2xhcUozT2UzdU1TdUwtYnBSQjRTejFid3RYVnNMbXl2d2V0WTYxeXJkV1Z1bnVlcW9xTG04UGpwaFZpeVFLbFdxcWE4cnE3WFdrX0d3c1l3NGNLS2pkUHFSVEx4LThnRkQwWEszel9nZElyX3VrUEh3aWhGOWVzYl91d1hYN21VQ05SMVAzeE5WX25nZUlyRWNSU2JhTkNva1Y0Tkp2TnV6YzU0WnBCdHlhZWxOT2RCWFpZdDZfZFpxMHpEbTZiOHUtTHNISHItOTJv?oc=5",
-   "score": 63,
-   "sector": "Other",
-   "tracked": true,
-   "hiring": "No UK sales roles seen",
-   "board": "https://apply.workable.com/scalo",
-   "covenant": false
-  },
-  {
-   "company": "GPT-6.2 Astra",
-   "kind": "funding",
-   "date": "2026-12-01",
-   "title": "OpenAI's GPT-6.2 Astra raises cyberattack fears after breaking UK security test - The News International",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaUNTSFpncWdLUldLN01kNHVUOVhqUmtjMm5DNmU1ZVBiS1pDb3FkMGhxX2RPSG5PRm1IRmp4YU5zN3JvOGk1YWFBWGZLYUpSX3ZlTEFrQ1htOGY5SnpyTk5pYTgtamhldTRTTXFqOXlNVjl1RDF1WjNtTXRTOVhqOWxiazJpYzBuVE5UZ2xFOTNnQ1Ntbk5ydExRd2gzd2JKUFEtTFpVWFAwTUdzQXlmay1aS2VjbTZLT1dF0gG3AUFVX3lxTE43NGFQRnFFMGZDY0wxcG93Q0xxLVpuRnRIWDB6YlJnVlQyS0R2N1hZbXM3R0JsQmxONXZPTnZqV1JqYUlaTld2alp4U09Oa2M4TkE3YXlIbTV5cHJsVF9pbWdKVG1TaXA2Q1JOOFRRWnlyQko5RHR5M3JJTnRWczRvaXhHZjE2UHc3Rkc5ZTVENkVHR244b29OdWVqSWdQSE5FdE5OdnBMOEVLTkd2b1VmcW1rUUtWZw?oc=5",
-   "score": 66,
-   "sector": "Cybersecurity",
-   "tracked": true,
-   "hiring": "Job board not found",
+   "tracked": false,
+   "hiring": "",
    "board": "",
    "covenant": false
   },
@@ -964,7 +916,20 @@
    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPY0J0NmtiaHNOaHdfQXc4WFk3QU41aTZmWFRqbGtCOGZCcUVIa2xhcUozT2UzdU1TdUwtYnBSQjRTejFid3RYVnNMbXl2d2V0WTYxeXJkV1Z1bnVlcW9xTG04UGpwaFZpeVFLbFdxcWE4cnE3WFdrX0d3c1l3NGNLS2pkUHFSVEx4LThnRkQwWEszel9nZElyX3VrUEh3aWhGOWVzYl91d1hYN21VQ05SMVAzeE5WX25nZUlyRWNSU2JhTkNva1Y0Tkp2TnV6YzU0WnBCdHlhZWxOT2RCWFpZdDZfZFpxMHpEbTZiOHUtTHNISHItOTJv?oc=5",
    "score": 63,
    "sector": "Other",
-   "tracked": true,
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
+  {
+   "company": "GPT-6.2 Astra",
+   "kind": "funding",
+   "date": "2026-12-01",
+   "title": "OpenAI's GPT-6.2 Astra raises cyberattack fears after breaking UK security test - The News International",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaUNTSFpncWdLUldLN01kNHVUOVhqUmtjMm5DNmU1ZVBiS1pDb3FkMGhxX2RPSG5PRm1IRmp4YU5zN3JvOGk1YWFBWGZLYUpSX3ZlTEFrQ1htOGY5SnpyTk5pYTgtamhldTRTTXFqOXlNVjl1RDF1WjNtTXRTOVhqOWxiazJpYzBuVE5UZ2xFOTNnQ1Ntbk5ydExRd2gzd2JKUFEtTFpVWFAwTUdzQXlmay1aS2VjbTZLT1dF0gG3AUFVX3lxTE43NGFQRnFFMGZDY0wxcG93Q0xxLVpuRnRIWDB6YlJnVlQyS0R2N1hZbXM3R0JsQmxONXZPTnZqV1JqYUlaTld2alp4U09Oa2M4TkE3YXlIbTV5cHJsVF9pbWdKVG1TaXA2Q1JOOFRRWnlyQko5RHR5M3JJTnRWczRvaXhHZjE2UHc3Rkc5ZTVENkVHR244b29OdWVqSWdQSE5FdE5OdnBMOEVLTkd2b1VmcW1rUUtWZw?oc=5",
+   "score": 66,
+   "sector": "Cybersecurity",
+   "tracked": false,
    "hiring": "",
    "board": "",
    "covenant": false
@@ -1055,8 +1020,8 @@
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWU1rV1lwdkNubzhaUGVfOXE5b2VOS0wxNjJ0aURHczc0b2JuM3A3SF9WbERwbXZqdHNMODk4Y2pRYnItWjI2NkxscVFpYVY3YUFMOHV4LW9YY2tBbGxZYkhYSS02bHdiMjMweV9tM21xOHh5eWZYMF8wcUZaTUMyWXdEQlJCYng3Y2xTOHRaaHFlRjc4d285OURTSFVKV3Nv?oc=5",
    "score": 63,
    "sector": "Dev tools",
-   "tracked": true,
-   "hiring": "Job board not found",
+   "tracked": false,
+   "hiring": "",
    "board": "",
    "covenant": false
   },
@@ -1152,19 +1117,6 @@
    "covenant": false
   },
   {
-   "company": "BTIG",
-   "kind": "leader",
-   "date": "2026-11-23",
-   "title": "U.S. Bancorp | BTIG Appoints Mark Hankinson Head of EMEA Capital Markets - citybiz",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRVM5S0pFUnJDZVJ3OF92cjk0UUVxUllKTmVPNEtFZXFCeEtqU2ZTaVR6R3FKbUF6OUhZOFhvdHNLY3R2VEQ2QXdEaUZiSmd6LWVvdzhRb2RXXzdLSEVFQXg4a29oV05SUW9ydEhhV19LSW5RVkxzVFNaemJ3bW8zTzV6WmV6OEFUUFVybWhiZExFRFQxaXJmeG51YVUwR2FjQ0hZVFFmdlE0Ui1u?oc=5",
-   "score": 63,
-   "sector": "Dev tools",
-   "tracked": true,
-   "hiring": "Job board not found",
-   "board": "",
-   "covenant": false
-  },
-  {
    "company": "Agon",
    "kind": "funding",
    "date": "2026-11-23",
@@ -1173,6 +1125,19 @@
    "score": 65,
    "sector": "Enterprise AI & data",
    "tracked": true,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
+  {
+   "company": "BTIG",
+   "kind": "leader",
+   "date": "2026-11-23",
+   "title": "U.S. Bancorp | BTIG Appoints Mark Hankinson Head of EMEA Capital Markets - citybiz",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRVM5S0pFUnJDZVJ3OF92cjk0UUVxUllKTmVPNEtFZXFCeEtqU2ZTaVR6R3FKbUF6OUhZOFhvdHNLY3R2VEQ2QXdEaUZiSmd6LWVvdzhRb2RXXzdLSEVFQXg4a29oV05SUW9ydEhhV19LSW5RVkxzVFNaemJ3bW8zTzV6WmV6OEFUUFVybWhiZExFRFQxaXJmeG51YVUwR2FjQ0hZVFFmdlE0Ui1u?oc=5",
+   "score": 63,
+   "sector": "Dev tools",
+   "tracked": false,
    "hiring": "",
    "board": "",
    "covenant": false
