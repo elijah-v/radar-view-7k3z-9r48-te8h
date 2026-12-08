@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T18:49:53+00:00",
+ "generated_at": "2026-12-08T20:31:43+00:00",
  "companies": [
   {
    "name": "CodeRabbit",
@@ -850,7 +850,20 @@
    "signal_age": 266
   }
  ],
- "spotted": [],
+ "spotted": [
+  {
+   "name": "Neuberger Berman",
+   "score": 54,
+   "kind": "leader",
+   "title": "Neuberger Berman appoints Matt Malloy as head of EMEA & Dik van Lomwel assumes role of vice chairman EMEA - RankiaPro",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZEtWb0ZqaElsRWp1TFpVTWNKNGU2NFZ6a2J3RUNNSFh2Xy1BcXp0cnZzRkt1QnRaTlVxRlY2OE53MUkxVHdaSFBGZ0NPN0F5d1JGVlVrQlUzMHZ4b3JmakI4aEJ5S085NjN3THF4NXc2TUgyQXgwOFJ3YV9KUTZVZld5UnFPb2VzZm5Z?oc=5",
+   "published": "2026-11-25",
+   "source": "RankiaPro",
+   "sector": "Other",
+   "covenant": false,
+   "tracked": false
+  }
+ ],
  "pipeline": [
   {
    "company": "Arondite",
@@ -1072,6 +1085,19 @@
    "hiring": "",
    "board": "",
    "covenant": true
+  },
+  {
+   "company": "Neuberger Berman",
+   "kind": "leader",
+   "date": "2026-11-25",
+   "title": "Neuberger Berman appoints Matt Malloy as head of EMEA & Dik van Lomwel assumes role of vice chairman EMEA - RankiaPro",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZEtWb0ZqaElsRWp1TFpVTWNKNGU2NFZ6a2J3RUNNSFh2Xy1BcXp0cnZzRkt1QnRaTlVxRlY2OE53MUkxVHdaSFBGZ0NPN0F5d1JGVlVrQlUzMHZ4b3JmakI4aEJ5S085NjN3THF4NXc2TUgyQXgwOFJ3YV9KUTZVZld5UnFPb2VzZm5Z?oc=5",
+   "score": 54,
+   "sector": "Other",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
   },
   {
    "company": "Franklin Templeton",
