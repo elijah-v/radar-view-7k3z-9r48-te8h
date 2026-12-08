@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T19:56:57+00:00",
+ "generated_at": "2026-12-08T18:49:53+00:00",
  "companies": [
   {
    "name": "CodeRabbit",
@@ -74,7 +74,7 @@
    "auto": false,
    "horizon": "now",
    "why_now": "SDR/BDR open, but the ad states no route to AE",
-   "signal_age": 117
+   "signal_age": 118
   },
   {
    "name": "Zenity",
@@ -100,8 +100,8 @@
    "source": "",
    "auto": false,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 22 days ago",
-   "signal_age": 22
+   "why_now": "UK / EMEA sales leader hire, 23 days ago",
+   "signal_age": 23
   },
   {
    "name": "incident.io",
@@ -127,8 +127,8 @@
    "source": "",
    "auto": true,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 53 days ago",
-   "signal_age": 53
+   "why_now": "UK / EMEA sales leader hire, 54 days ago",
+   "signal_age": 54
   },
   {
    "name": "Geordie AI",
@@ -170,7 +170,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 193
+   "signal_age": 194
   },
   {
    "name": "Hiverge",
@@ -212,7 +212,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 4
+   "signal_age": 5
   },
   {
    "name": "CloudBees",
@@ -285,7 +285,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 25
+   "signal_age": 26
   },
   {
    "name": "ClickUp",
@@ -344,7 +344,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "Sales leader hiring",
-   "signal_age": 4
+   "signal_age": 5
   },
   {
    "name": "Cyera",
@@ -371,7 +371,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 151
+   "signal_age": 152
   },
   {
    "name": "Jeff Dean",
@@ -398,7 +398,34 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 5
+   "signal_age": 6
+  },
+  {
+   "name": "Arondite",
+   "sector": "Enterprise AI & data",
+   "score": 77,
+   "status": "Watch",
+   "hiring": "No UK sales roles seen",
+   "parts": {
+    "team": 20,
+    "pay": 20,
+    "industry": 17,
+    "timing": 18,
+    "path": 2
+   },
+   "jobs": [],
+   "board": "https://apply.workable.com/arondite",
+   "board_kind": "workable",
+   "board_verified": false,
+   "signal": "UK AI firms secure £146.8m in state chip deals as Palantir rival Arondite raises $30m - Tech Digest",
+   "signal_date": "2026-12-07",
+   "signal_kind": "funding",
+   "note": "",
+   "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYlZNdjR6ZVJfa1hCUHVubGlwX3dBdTB0UVV2TlZ5ekJnMDc1Z3ZlNy1ndzRYa1dDaFRDTGE2RTNrUkxVZXd2dUlDUUsta1c5RHBFMk5JN3lXUHA4dHZuWE1YeFUzMDFpYnRfRmR0MUViYkpkUGZieGFnNXQ5d0RzVllUcndJZ1gtOFhHSF82eVdfU09vYTVfSUNydDFSZVNsU3VvX1F5S2RRclJWRThmeml6QVQ5V21ZaHpscHc0Zw?oc=5",
+   "auto": true,
+   "horizon": "pipeline",
+   "why_now": "",
+   "signal_age": 1
   },
   {
    "name": "Valarian",
@@ -425,7 +452,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 147
+   "signal_age": 148
   },
   {
    "name": "Arrakis",
@@ -452,7 +479,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 136
+   "signal_age": 137
   },
   {
    "name": "GPT-6.2 Astra",
@@ -479,7 +506,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 6
+   "signal_age": 7
   },
   {
    "name": "Fractile",
@@ -506,7 +533,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 20
+   "signal_age": 21
   },
   {
    "name": "Agon",
@@ -533,7 +560,34 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 14
+   "signal_age": 15
+  },
+  {
+   "name": "Datology",
+   "sector": "Enterprise AI & data",
+   "score": 65,
+   "status": "Watch",
+   "hiring": "Job board not found",
+   "parts": {
+    "team": 8,
+    "pay": 20,
+    "industry": 17,
+    "timing": 18,
+    "path": 2
+   },
+   "jobs": [],
+   "board": "",
+   "board_kind": "none",
+   "board_verified": false,
+   "signal": "AI data startup Datology raises $100 million at $1 billio... - London School of Business and Research (LSBR)",
+   "signal_date": "2026-12-07",
+   "signal_kind": "funding",
+   "note": "",
+   "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONHVHbUZZcjFsRWlqYUs3enAyNDN2YjBBdVlWNG56c2Vod3ZxU2otbzlfMVNNeUIzeVZZSDBRRzFOMTJZcnpsY2FaNUMxS0hPMkZGWk5wdmFxQlMxSmROYnBFdG1zenA2NldOV01pb0FQWGlSdl9KdnNMZTNnYURCZXhFLU1vaUpLQWJ6UGE1RGhUcEE1RXc?oc=5",
+   "auto": true,
+   "horizon": "pipeline",
+   "why_now": "",
+   "signal_age": 1
   },
   {
    "name": "Ankar",
@@ -560,7 +614,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 355
+   "signal_age": 356
   },
   {
    "name": "Model ML",
@@ -587,7 +641,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 20
+   "signal_age": 21
   },
   {
    "name": "BTIG",
@@ -614,7 +668,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 14
+   "signal_age": 15
   },
   {
    "name": "Goldman",
@@ -641,7 +695,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 10
+   "signal_age": 11
   },
   {
    "name": "Scalo",
@@ -668,7 +722,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 6
+   "signal_age": 7
   },
   {
    "name": "Arrive",
@@ -695,7 +749,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 19
+   "signal_age": 20
   },
   {
    "name": "Mindgard",
@@ -722,7 +776,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 117
+   "signal_age": 118
   },
   {
    "name": "Gradient Labs",
@@ -749,7 +803,7 @@
    "auto": false,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 189
+   "signal_age": 190
   },
   {
    "name": "Tracebit",
@@ -793,35 +847,10 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 265
+   "signal_age": 266
   }
  ],
- "spotted": [
-  {
-   "name": "Arondite",
-   "score": 77,
-   "kind": "funding",
-   "title": "UK AI firms secure £146.8m in state chip deals as Palantir rival Arondite raises $30m - Tech Digest",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYlZNdjR6ZVJfa1hCUHVubGlwX3dBdTB0UVV2TlZ5ekJnMDc1Z3ZlNy1ndzRYa1dDaFRDTGE2RTNrUkxVZXd2dUlDUUsta1c5RHBFMk5JN3lXUHA4dHZuWE1YeFUzMDFpYnRfRmR0MUViYkpkUGZieGFnNXQ5d0RzVllUcndJZ1gtOFhHSF82eVdfU09vYTVfSUNydDFSZVNsU3VvX1F5S2RRclJWRThmeml6QVQ5V21ZaHpscHc0Zw?oc=5",
-   "published": "2026-12-07",
-   "source": "Tech Digest",
-   "sector": "Enterprise AI & data",
-   "covenant": false,
-   "tracked": true
-  },
-  {
-   "name": "Datology",
-   "score": 65,
-   "kind": "funding",
-   "title": "AI data startup Datology raises $100 million at $1 billio... - London School of Business and Research (LSBR)",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONHVHbUZZcjFsRWlqYUs3enAyNDN2YjBBdVlWNG56c2Vod3ZxU2otbzlfMVNNeUIzeVZZSDBRRzFOMTJZcnpsY2FaNUMxS0hPMkZGWk5wdmFxQlMxSmROYnBFdG1zenA2NldOV01pb0FQWGlSdl9KdnNMZTNnYURCZXhFLU1vaUpLQWJ6UGE1RGhUcEE1RXc?oc=5",
-   "published": "2026-12-07",
-   "source": "London School of Business and Research (LSBR)",
-   "sector": "Enterprise AI & data",
-   "covenant": false,
-   "tracked": true
-  }
- ],
+ "spotted": [],
  "pipeline": [
   {
    "company": "Arondite",
@@ -831,9 +860,9 @@
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYlZNdjR6ZVJfa1hCUHVubGlwX3dBdTB0UVV2TlZ5ekJnMDc1Z3ZlNy1ndzRYa1dDaFRDTGE2RTNrUkxVZXd2dUlDUUsta1c5RHBFMk5JN3lXUHA4dHZuWE1YeFUzMDFpYnRfRmR0MUViYkpkUGZieGFnNXQ5d0RzVllUcndJZ1gtOFhHSF82eVdfU09vYTVfSUNydDFSZVNsU3VvX1F5S2RRclJWRThmeml6QVQ5V21ZaHpscHc0Zw?oc=5",
    "score": 77,
    "sector": "Enterprise AI & data",
-   "tracked": false,
-   "hiring": "",
-   "board": "",
+   "tracked": true,
+   "hiring": "No UK sales roles seen",
+   "board": "https://apply.workable.com/arondite",
    "covenant": false
   },
   {
@@ -844,8 +873,8 @@
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONHVHbUZZcjFsRWlqYUs3enAyNDN2YjBBdVlWNG56c2Vod3ZxU2otbzlfMVNNeUIzeVZZSDBRRzFOMTJZcnpsY2FaNUMxS0hPMkZGWk5wdmFxQlMxSmROYnBFdG1zenA2NldOV01pb0FQWGlSdl9KdnNMZTNnYURCZXhFLU1vaUpLQWJ6UGE1RGhUcEE1RXc?oc=5",
    "score": 65,
    "sector": "Enterprise AI & data",
-   "tracked": false,
-   "hiring": "",
+   "tracked": true,
+   "hiring": "Job board not found",
    "board": "",
    "covenant": false
   },
