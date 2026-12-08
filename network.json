@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T21:15:15+00:00",
+ "generated_at": "2026-12-08T21:20:15+00:00",
  "companies": [
   {
    "key": "boltz",
@@ -193,6 +193,62 @@
    "board": "",
    "open_roles": 0,
    "last_signal": "2026-05-28"
+  },
+  {
+   "key": "helical",
+   "name": "Helical",
+   "hq": "London",
+   "segment": "Pharma data & AI software",
+   "model": "sells_to_pharma",
+   "covenant": false,
+   "score": 77,
+   "parts": {
+    "team": 25,
+    "momentum": 8,
+    "fit": 25,
+    "uk": 15,
+    "reach": 4
+   },
+   "seeded": true,
+   "signals": [
+    {
+     "kind": "funding",
+     "date": "2026-04-14",
+     "amount_usd_m": 10,
+     "title": "Helical raises $10M seed led by redalpine for a virtual AI lab used by top-20 pharma, including a Pfizer collaboration",
+     "link": "https://thenextweb.com/news/helical-10m-seed-bio-foundation-models-pharma-ai"
+    },
+    {
+     "date": "2026-04-14",
+     "title": "How Helical Puts AI In Reach Of Drug Developers And Researchers",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU2NtZWZFWGlkWENUOVp5NVA1aGJwWDl5bE1SbXN5UlZuSno2UXFtRm9lUlJwMHRZVnljS210ZDRCVnBiVXBOdFZwNzJoc0s3WU9fc1NRZG1Wci1tb1ZMWW9RZlNlYUJzdHY3S3Z6Y0J6cjlpbHp0aDJWdk9HR0tLeDA0MmtaQ2R3NHJuTmFWNzNRYkpmb1Q1NXR1NmFzRUppbjFGZ01qNjVqMEVLQ1ZvMGpoQTBYanp3?oc=5",
+     "source": "Forbes",
+     "amount_usd_m": null,
+     "kind": "news"
+    }
+   ],
+   "reason": {
+    "kind": "hiring",
+    "title": "Hiring commercial roles in the UK/Europe: (Senior) Account Executive, Business Development Associate",
+    "date": "2026-12-08",
+    "link": "https://apply.workable.com/helical"
+   },
+   "people_count": 0,
+   "commercial_roles": [
+    {
+     "title": "(Senior) Account Executive",
+     "location": "London, United Kingdom",
+     "url": "https://apply.workable.com/j/0F4C3F46CA"
+    },
+    {
+     "title": "Business Development Associate",
+     "location": "London, United Kingdom",
+     "url": "https://apply.workable.com/j/5B93724884"
+    }
+   ],
+   "board": "https://apply.workable.com/helical",
+   "open_roles": 14,
+   "last_signal": "2026-04-14"
   },
   {
    "key": "isomorphiclabs",
@@ -488,51 +544,6 @@
    "board": "https://jobs.ashbyhq.com/adaptyv",
    "open_roles": 47,
    "last_signal": "2026-11-26"
-  },
-  {
-   "key": "helical",
-   "name": "Helical",
-   "hq": "London",
-   "segment": "Pharma data & AI software",
-   "model": "sells_to_pharma",
-   "covenant": false,
-   "score": 73,
-   "parts": {
-    "team": 25,
-    "momentum": 8,
-    "fit": 25,
-    "uk": 15,
-    "reach": 0
-   },
-   "seeded": true,
-   "signals": [
-    {
-     "kind": "funding",
-     "date": "2026-04-14",
-     "amount_usd_m": 10,
-     "title": "Helical raises $10M seed led by redalpine for a virtual AI lab used by top-20 pharma, including a Pfizer collaboration",
-     "link": "https://thenextweb.com/news/helical-10m-seed-bio-foundation-models-pharma-ai"
-    },
-    {
-     "date": "2026-04-14",
-     "title": "How Helical Puts AI In Reach Of Drug Developers And Researchers",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU2NtZWZFWGlkWENUOVp5NVA1aGJwWDl5bE1SbXN5UlZuSno2UXFtRm9lUlJwMHRZVnljS210ZDRCVnBiVXBOdFZwNzJoc0s3WU9fc1NRZG1Wci1tb1ZMWW9RZlNlYUJzdHY3S3Z6Y0J6cjlpbHp0aDJWdk9HR0tLeDA0MmtaQ2R3NHJuTmFWNzNRYkpmb1Q1NXR1NmFzRUppbjFGZ01qNjVqMEVLQ1ZvMGpoQTBYanp3?oc=5",
-     "source": "Forbes",
-     "amount_usd_m": null,
-     "kind": "news"
-    }
-   ],
-   "reason": {
-    "kind": "funding",
-    "title": "Helical raises $10M seed led by redalpine for a virtual AI lab used by top-20 pharma, including a Pfizer collaboration",
-    "date": "2026-04-14",
-    "link": "https://thenextweb.com/news/helical-10m-seed-bio-foundation-models-pharma-ai"
-   },
-   "people_count": 0,
-   "commercial_roles": [],
-   "board": "https://apply.workable.com/helical",
-   "open_roles": 0,
-   "last_signal": "2026-04-14"
   },
   {
    "key": "owkin",
@@ -1515,7 +1526,7 @@
    "people_count": 1,
    "commercial_roles": [],
    "board": "https://apply.workable.com/qureight",
-   "open_roles": 0,
+   "open_roles": 8,
    "last_signal": "2026-12-03"
   },
   {

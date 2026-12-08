@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T21:13:39+00:00",
+ "generated_at": "2026-12-08T21:18:37+00:00",
  "companies": [
   {
    "name": "Beamery",
@@ -111,6 +111,92 @@
    "auto": true,
    "horizon": "now",
    "why_now": "UK SDR/BDR role open, and the ad states a route to AE",
+   "signal_age": null
+  },
+  {
+   "name": "GitLab",
+   "sector": "Dev tools",
+   "score": 71,
+   "status": "Apply now",
+   "hiring": "SDR/BDR open, route to AE stated (job board matched by name: check it's the right company)",
+   "parts": {
+    "team": 12,
+    "pay": 13,
+    "industry": 17,
+    "timing": 25,
+    "path": 4
+   },
+   "jobs": [
+    {
+     "title": "Business Development Representative",
+     "location": "Remote, Ireland; Remote, Spain; Remote, United Kingdom",
+     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8532274002",
+     "pay": "",
+     "kind": "sdr",
+     "new": true,
+     "flags": [],
+     "first_seen": "2026-05-01",
+     "route": "stated",
+     "route_quote": "…GitLab, video calls, and shared playbooks. This role provides a clear path for advancing to an Account Executive position within GitLab. Remote-Global How GitLab Supports Full-Time E…",
+     "inbound_led": false,
+     "spanish": false
+    },
+    {
+     "title": "Major Account Executive, UK Public Sector",
+     "location": "Remote, United Kingdom",
+     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8860271002",
+     "pay": "",
+     "kind": "ae",
+     "new": true,
+     "flags": [],
+     "first_seen": "2026-10-02",
+     "route": "vague",
+     "route_quote": "…GitLab’s policies and practices relating to recruitment, employment, career development and advancement, promotion, and retirement are based solely on merit,…",
+     "inbound_led": false,
+     "spanish": false
+    },
+    {
+     "title": "New Business Account Executive - Nordics",
+     "location": "Remote, Netherlands; Remote, Sweden; Remote, United Kingdom",
+     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8949667002",
+     "pay": "",
+     "kind": "ae",
+     "new": true,
+     "flags": [
+      "needs Nordics?"
+     ],
+     "first_seen": "2026-11-19",
+     "route": "vague",
+     "route_quote": "…GitLab’s policies and practices relating to recruitment, employment, career development and advancement, promotion, and retirement are based solely on merit,…",
+     "inbound_led": false,
+     "spanish": false
+    },
+    {
+     "title": "Regional Director - Public Sector, UK/I",
+     "location": "Remote, United Kingdom",
+     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8883078002",
+     "pay": "",
+     "kind": "leader",
+     "new": true,
+     "flags": [],
+     "first_seen": "2026-10-16",
+     "route": "vague",
+     "route_quote": "…GitLab’s policies and practices relating to recruitment, employment, career development and advancement, promotion, and retirement are based solely on merit,…",
+     "inbound_led": false,
+     "spanish": false
+    }
+   ],
+   "board": "https://job-boards.greenhouse.io/gitlab",
+   "board_kind": "greenhouse",
+   "board_verified": false,
+   "signal": "",
+   "signal_date": "",
+   "signal_kind": "",
+   "note": "From the company universe",
+   "source": "",
+   "auto": true,
+   "horizon": "now",
+   "why_now": "SDR/BDR open, route to AE stated (job board matched by name: check it's the right company)",
    "signal_age": null
   },
   {
@@ -390,7 +476,7 @@
      "url": "https://jobs.ashbyhq.com/sardine/d913dd28-070b-45c9-8ebf-20f0a2233ed6",
      "pay": "$75K – $95K • Offers Equity • Offers Commission • Multiple Ranges | $75K – $95K • Offers Equity • Offers Commission | United States | Offers Equity | Offers Commission | $75K – $95K | CA$80K – CA$115K • Offers Equity • Offers Commission | Canada | CA$80K – CA$115K | R$225K – R$280K • Offers Equity • Offers Commission | Brazil | R$225K – R$280K | MX$645K – MX$830K • Offers Equity • Offers Commission | Mexico | MX$645K – MX$830K | £50K – £60K • Offers Equity • Offers Commission | United Kingdom | £50K – £60K | €44K – €53K • Offers Equity • Offers Commission | Portugal | €44K – €53K | A$100K – A$120K • Offers Equity • Offers Commission | Australia | A$100K – A$120K",
      "kind": "sdr",
-     "new": true,
+     "new": false,
      "flags": [],
      "first_seen": "2026-10-14",
      "route": "none",
@@ -432,7 +518,7 @@
      "url": "https://jobs.lever.co/saviynt/73b92781-6468-4574-bac8-3fb090b7d1b0",
      "pay": "",
      "kind": "sdr",
-     "new": true,
+     "new": false,
      "flags": [
       "needs German?"
      ],
@@ -448,7 +534,7 @@
      "url": "https://jobs.lever.co/saviynt/d50560da-234b-4334-83f4-2e4edb19e6ab",
      "pay": "",
      "kind": "sdr",
-     "new": true,
+     "new": false,
      "flags": [],
      "first_seen": "2026-11-12",
      "route": "none",
@@ -462,7 +548,7 @@
      "url": "https://jobs.lever.co/saviynt/ffa5bae0-a6dd-41ff-a469-ad425397dec4",
      "pay": "",
      "kind": "ae",
-     "new": true,
+     "new": false,
      "flags": [],
      "first_seen": "2025-10-02",
      "route": "none",
@@ -880,6 +966,106 @@
    "auto": true,
    "horizon": "now",
    "why_now": "SDR/BDR open, but the ad states no route to AE",
+   "signal_age": null
+  },
+  {
+   "name": "Pleo",
+   "sector": "Fintech",
+   "score": 69,
+   "status": "Check first",
+   "hiring": "SDR/BDR open, but the ad states no route to AE (job board matched by name: check it's the right company)",
+   "parts": {
+    "team": 12,
+    "pay": 13,
+    "industry": 15,
+    "timing": 25,
+    "path": 4
+   },
+   "jobs": [
+    {
+     "title": "Sales Development Representative - Dutch Speaking",
+     "location": "Amsterdam / Lisbon / London / Madrid / Remote",
+     "url": "https://jobs.ashbyhq.com/pleo/9434403c-8559-4240-8b39-f5dbcb965092",
+     "pay": "",
+     "kind": "sdr",
+     "new": true,
+     "flags": [
+      "needs Dutch?"
+     ],
+     "first_seen": "2026-12-02",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": false
+    },
+    {
+     "title": "Sales Development Representative - UK & I",
+     "location": "Lisbon / London / Remote",
+     "url": "https://jobs.ashbyhq.com/pleo/53e879fd-10b0-42cf-9647-d623427c9b7a",
+     "pay": "",
+     "kind": "sdr",
+     "new": true,
+     "flags": [],
+     "first_seen": "2026-10-26",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": false
+    }
+   ],
+   "board": "https://jobs.ashbyhq.com/pleo",
+   "board_kind": "ashby",
+   "board_verified": false,
+   "signal": "",
+   "signal_date": "",
+   "signal_kind": "",
+   "note": "From the company universe",
+   "source": "",
+   "auto": true,
+   "horizon": "now",
+   "why_now": "SDR/BDR open, but the ad states no route to AE (job board matched by name: check it's the right company)",
+   "signal_age": null
+  },
+  {
+   "name": "Zilch",
+   "sector": "Fintech",
+   "score": 69,
+   "status": "Check first",
+   "hiring": "SDR/BDR open, but the ad states no route to AE (job board matched by name: check it's the right company)",
+   "parts": {
+    "team": 12,
+    "pay": 13,
+    "industry": 15,
+    "timing": 25,
+    "path": 4
+   },
+   "jobs": [
+    {
+     "title": "Sales Development Representative",
+     "location": "Zilch UK / Remote",
+     "url": "https://jobs.ashbyhq.com/zilch/2c7bf67c-3601-4640-8945-9ef57dd131fb",
+     "pay": "",
+     "kind": "sdr",
+     "new": true,
+     "flags": [],
+     "first_seen": "2026-11-26",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": false
+    }
+   ],
+   "board": "https://jobs.ashbyhq.com/zilch",
+   "board_kind": "ashby",
+   "board_verified": false,
+   "signal": "",
+   "signal_date": "",
+   "signal_kind": "",
+   "note": "From the company universe",
+   "source": "",
+   "auto": true,
+   "horizon": "now",
+   "why_now": "SDR/BDR open, but the ad states no route to AE (job board matched by name: check it's the right company)",
    "signal_age": null
   },
   {
