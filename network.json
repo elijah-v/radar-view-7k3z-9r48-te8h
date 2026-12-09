@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T21:27:09+00:00",
+ "generated_at": "2026-12-09T21:27:42+00:00",
  "companies": [
   {
    "key": "boltz",
@@ -92,7 +92,7 @@
    "people_count": 0,
    "commercial_roles": [],
    "board": "https://jobs.ashbyhq.com/boltz",
-   "open_roles": 10,
+   "open_roles": 11,
    "last_signal": "2026-11-20"
   },
   {
@@ -113,6 +113,14 @@
    "seeded": true,
    "signals": [
     {
+     "date": "2026-12-09",
+     "title": "Bonito Biosciences and DaltonTx Expand Collaboration to Advance AI-Driven Small Molecule Delivery Ligand Discovery",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNamNJUi1aa3JpeHYxeURqUDktdHNQSFBlVWhoajdmcm1jRElVV0RxQnVCNk5XNFlKTTRobGhOUXBjODFKUVU3b2U1OGJ6OFFxcXNPMHpjYzA5YkJkaWZYOUpSNUtOUVFiMGxkY2dRY1l4TVFPcXkxM3FiT1p2WnBfaERxQWQyY1NDTGgyRWdQZlpTVGtYQTFadl9aZnVpaWxHbWpYSVRRcVRta1pYTnVrQ1BB?oc=5",
+     "source": "Yahoo Finance",
+     "amount_usd_m": null,
+     "kind": "partnership"
+    },
+    {
      "date": "2026-10-15",
      "title": "Gates Foundation backs DaltonTx's AI push for faster tuberculosis drugs",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQci1EYkpaeEtNZFFOU014ZDNtMHliUnRyc2VNNVk3SzM1WWtoVWRuQkJNMXJIWTRsaUFKXzNqZzlFUzl4ZnZSY0VXd0JSN2NTdHBQel9neGthRDBaSEpYWVhGem9EaHkyLThvcU1HdWNtSTgwSjNEcktjVklNQ1FYUDQxZGlVZ1MzSV9Ub2lPYnFuT0oxdGw0YXhwdDFGSUFZcTBHTm1pV1M?oc=5",
@@ -127,6 +135,14 @@
      "source": "BioProcess International",
      "amount_usd_m": null,
      "kind": "news"
+    },
+    {
+     "date": "2026-06-04",
+     "title": "Sygnature Discovery Collaborates with DaltonTx to Advance AI-enabled Drug Discovery",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRi03TFlOVUVzNUJaMjNkQ0ZEZ3dOVkprM2tScjFvTk1uWEhnNzAzSklRRUtMT1diLVduSmI3MUh5cHNpdmhNWF9lbEpXVGZhcEY3Z0VETFNRU3ltREtMTWhNdm1jQnhpNDAtTTlnSVg5T0VPQk8xYnFvYkdDRGJscHlvdTBmQjZFNFYwS0hPeHNGb0lZdlU3VjY1MzltdlRFWTc5TFNqcFVCek9wYU53bGVveHZZQVRIcUhFLXp3?oc=5",
+     "source": "CHEManager",
+     "amount_usd_m": null,
+     "kind": "partnership"
     },
     {
      "kind": "funding",
@@ -146,7 +162,7 @@
    "commercial_roles": [],
    "board": "",
    "open_roles": 0,
-   "last_signal": "2026-10-15"
+   "last_signal": "2026-12-09"
   },
   {
    "key": "perceptic",
@@ -230,7 +246,7 @@
    "reason": {
     "kind": "hiring",
     "title": "Hiring commercial roles in the UK/Europe: (Senior) Account Executive, Business Development Associate",
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "link": "https://apply.workable.com/helical"
    },
    "people_count": 0,
@@ -268,10 +284,10 @@
    "seeded": true,
    "signals": [
     {
-     "date": "2026-12-04",
-     "title": "Partnering with Isomorphic Labs: Drug Discovery Is an AI Problem",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeUl2LUZJdllvOXQzTW9RVUo1US1qWFF2RmxKV3oxUHFyUko4SzdZU1BzTTVsNDBlR0VENEt0LU5mRERVXzJsOHpyeW53SUJsOVB4WUhSdWJKMjBySmtvajZmMjBoSDJ1M2twMnkyZ0Z1Yl9NREhsZWxGQXUwRlE3cDhSU1NPS3ktcDZlbWJjT1dKMmRDRTVwX2JB?oc=5",
-     "source": "Sequoia Capital",
+     "date": "2026-12-07",
+     "title": "Isomorphic Labs first clinical cancer trial begins by...?",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZXNkTzY2NHAtbzYtZC0zR1RpS0YxTFJDeF9NNzNic2FIQUlSU0J0QjVmNmtsUXREVk1aX01PN1BENGR2X3pVVTI0LXJNTUVVTHBDV09teV9vR2ozeDFEZUkzQjZqZlRBdklRbmZibFM5ZW55TVBBd0h4YlBMU1QzYXJRcWJNa2ZNVU9pTGF0N0c?oc=5",
+     "source": "Decrypt",
      "amount_usd_m": null,
      "kind": "news"
     },
@@ -380,7 +396,7 @@
    ],
    "board": "https://job-boards.greenhouse.io/isomorphiclabs",
    "open_roles": 41,
-   "last_signal": "2026-12-04"
+   "last_signal": "2026-12-07"
   },
   {
    "key": "inherent",
@@ -542,7 +558,7 @@
     }
    ],
    "board": "https://jobs.ashbyhq.com/adaptyv",
-   "open_roles": 47,
+   "open_roles": 44,
    "last_signal": "2026-11-26"
   },
   {
@@ -1209,10 +1225,10 @@
     }
    ],
    "reason": {
-    "kind": "funding",
-    "title": "Causaly and Syneos Health Partner to Raise the Scientific Intensity of Clinical Research",
-    "date": "2026-08-18",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUVpWTll3bUYzYlJVVHM2V2FzUkRtMUhDTkpQTTJyOW1kZ29IdHd6RGE4cmRzQU50SlBwTlFPMFd1ODlFSkFldFFsRFZ2SUhTaVVwVnF4YnZvQmVEUWVidS1XYjgyTmo5am94dzhSMVJnOWxDZy1YNWdBRUtyYVViU0lFSnA5eEdRalpFNXVGLUpMcEtBbEtpNUFuSF9CWXNsYlpGVEgzc283bmNWazdLa3ItY2s2Y3RDTThWb2FmM1IzeEFxMURTWFFKdDZ5eDE1SEpKZzRsWE12OTZV?oc=5"
+    "kind": "partnership",
+    "title": "Causaly Announces Agreement with Springer Nature, Bringing World-leading Research into Its Agentic AI Platform",
+    "date": "2026-12-08",
+    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPOW1NWlkwMVhBdlJTQmx3d0tPWFpyYU5oY3hrNFc5OTFIcV9UV1VfZDR3bmVyZ1RIZ3VXaW1mdVFOaTFTYnFwRjUzYUFfTFgwbEcxanZvWWpiS3FoOUw1YVlPYWxDUEVYbEVweEtDNm9fZ3huREh2aEk0dnROMlpVOV9zNjBMdG1hSFpxcmlkQ3d2YlFBSXpnUnpjNGRIQjlZbFdtM2VpcHdBRlhadFFUVVQ1OU9falp5aGkyZU1LV2JFY3ZkNS00TENUa0RWazNXTkN3OW1Tb1FLYmhHRWFrUWFKTkwyQnZNcm5lWThUaEcyaW9FcjdzWUFnaw?oc=5"
    },
    "people_count": 0,
    "commercial_roles": [
@@ -1276,10 +1292,10 @@
      "kind": "funding"
     },
     {
-     "date": "2025-12-09",
-     "title": "Mishcon de Reya advises Relation Therapeutics on strategic multi-programme collaboration with Novartis",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQWlaNUJiN1U3STgwODZ2WEk2MkpLUm1sVjJMQV9Ka0g3d1FDQjVSaXZHOGtOMmQ3RHRXWFcwTUkycHFyTkw1TEVsZHg2OU16LUQ4WEY4SzhaZ0pWNW1aRTdZeWdaNk1BaTd0TExublFwT2ZBUEVrSHItMHZCV3I0ZjlaeG0xQ0JjQS1INjdidTVTX1BJRm1paDlVWGlPY3NEYWIwTlQxOFQ0OUVPU3VrOEh1ci11anVTLWFHQ255elZ1Z0Q3RzRicnRGbw?oc=5",
-     "source": "Mishcon de Reya LLP",
+     "date": "2025-12-10",
+     "title": "Novartis Partners With Relation Therapeutics",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNekdXbmJvTjVTNVB0SWhyZ2VmMXJJQ3ZSZXZaSVIzbW5yczBPclBVWm14V0RGcFd0UThmZ244em5rSkotNGk1Nm5zSVd5eVRTWWRyWDNPUHJpSC1TVnZKbG4wOUc0V0xiSTUxbGxORk9hRlFZSlZuLWMyQmJMM0J6V1RRUFNoaHhqRGplU3ROQQ?oc=5",
+     "source": "NAVLIN DAILY",
      "amount_usd_m": null,
      "kind": "partnership"
     }
@@ -1408,7 +1424,7 @@
    "people_count": 1,
    "commercial_roles": [],
    "board": "https://jobs.ashbyhq.com/latentlabs",
-   "open_roles": 8,
+   "open_roles": 9,
    "last_signal": "2026-11-18"
   },
   {
@@ -1526,7 +1542,7 @@
    "people_count": 1,
    "commercial_roles": [],
    "board": "https://apply.workable.com/qureight",
-   "open_roles": 8,
+   "open_roles": 4,
    "last_signal": "2026-12-03"
   },
   {
