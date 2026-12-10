@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T21:25:57+00:00",
+ "generated_at": "2026-12-10T23:10:24+00:00",
  "companies": [
   {
    "name": "CodeRabbit",
@@ -74,7 +74,7 @@
    "auto": false,
    "horizon": "now",
    "why_now": "SDR/BDR open; route to AE not stated: ask on first contact",
-   "signal_age": 119
+   "signal_age": 120
   },
   {
    "name": "Dust",
@@ -583,7 +583,7 @@
      "spanish": false
     },
     {
-     "title": "Sales Development Representative (London) - EMEA",
+     "title": "Sales Development Representative (London)",
      "location": "London",
      "url": "https://jobs.ashbyhq.com/langchain/8807d9b6-64ef-4254-b2e0-ec712fd9ff77",
      "pay": "£110K • Offers Equity • Offers Commission | Offers Commission | £110K | Offers Equity",
@@ -597,7 +597,7 @@
      "spanish": false
     },
     {
-     "title": "Enterprise Account Executive, South EMEA (UK)",
+     "title": "Enterprise Account Executive (UK)",
      "location": "London",
      "url": "https://jobs.ashbyhq.com/langchain/df3a645d-5c08-4ea2-8823-7e40a5cbf9a6",
      "pay": "$225K – $350K • Offers Equity • Offers Commission | OTE $225K – $350K • Offers Equity • Offers Commission | Offers Commission | OTE $225K – $350K | Offers Equity",
@@ -607,6 +607,20 @@
       "needs French"
      ],
      "first_seen": "2026-05-07",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": false
+    },
+    {
+     "title": "Vice President, Sales (EMEA)",
+     "location": "London",
+     "url": "https://jobs.ashbyhq.com/langchain/7b54b0b9-703a-49f0-b927-98c43494b23a",
+     "pay": "",
+     "kind": "leader",
+     "new": true,
+     "flags": [],
+     "first_seen": "2026-11-03",
      "route": "none",
      "route_quote": "",
      "inbound_led": false,
@@ -1134,8 +1148,8 @@
    "source": "",
    "auto": false,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 24 days ago",
-   "signal_age": 24
+   "why_now": "UK / EMEA sales leader hire, 25 days ago",
+   "signal_age": 25
   },
   {
    "name": "incident.io",
@@ -1161,8 +1175,8 @@
    "source": "",
    "auto": true,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 55 days ago",
-   "signal_age": 55
+   "why_now": "UK / EMEA sales leader hire, 56 days ago",
+   "signal_age": 56
   },
   {
    "name": "Geordie AI",
@@ -1204,7 +1218,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 195
+   "signal_age": 196
   },
   {
    "name": "Hiverge",
@@ -1246,7 +1260,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 6
+   "signal_age": 7
   },
   {
    "name": "CloudBees",
@@ -1319,7 +1333,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 27
+   "signal_age": 28
   },
   {
    "name": "ClickUp",
@@ -1378,7 +1392,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "Sales leader hiring",
-   "signal_age": 6
+   "signal_age": 7
   },
   {
    "name": "Cyera",
@@ -1405,7 +1419,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 153
+   "signal_age": 154
   },
   {
    "name": "Arondite",
@@ -1432,7 +1446,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 2
+   "signal_age": 3
   },
   {
    "name": "Valarian",
@@ -1459,7 +1473,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 149
+   "signal_age": 150
   },
   {
    "name": "Arrakis",
@@ -1486,7 +1500,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 138
+   "signal_age": 139
   },
   {
    "name": "Fractile",
@@ -1513,7 +1527,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 22
+   "signal_age": 23
   },
   {
    "name": "Agon",
@@ -1540,7 +1554,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 16
+   "signal_age": 17
   },
   {
    "name": "Datology",
@@ -1567,7 +1581,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 2
+   "signal_age": 3
   },
   {
    "name": "Ankar",
@@ -1594,7 +1608,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 357
+   "signal_age": 358
   },
   {
    "name": "Model ML",
@@ -1621,7 +1635,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 22
+   "signal_age": 23
   },
   {
    "name": "Arrive",
@@ -1648,7 +1662,34 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 21
+   "signal_age": 22
+  },
+  {
+   "name": "FTV Capital",
+   "sector": "Dev tools",
+   "score": 60,
+   "status": "Watch",
+   "hiring": "No UK sales roles seen",
+   "parts": {
+    "team": 8,
+    "pay": 13,
+    "industry": 17,
+    "timing": 20,
+    "path": 2
+   },
+   "jobs": [],
+   "board": "https://apply.workable.com/ftv",
+   "board_kind": "workable",
+   "board_verified": false,
+   "signal": "FTV Capital expands footprint with new London office - PEI Private Equity",
+   "signal_date": "2026-12-08",
+   "signal_kind": "expansion",
+   "note": "",
+   "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRHAwaFhFaUNyRFhFUzBfYTFOMjZQYy1RN3ZyOUF6NXEtN1E1ZUVPOHltR1pDOU1FMUdGVlhKdjNCejhfZ09jQkRmMjY1aldlSDlrTVFISk1Nb0QyU0gwMXdiYnRqLXRxamlJOWxzSXN6djJfSDEzbFI2eTlSd1d3WDVwMG42c0NLYy1FRjY5M2hiQm44enJLeWRrX08?oc=5",
+   "auto": true,
+   "horizon": "pipeline",
+   "why_now": "",
+   "signal_age": 2
   },
   {
    "name": "Mindgard",
@@ -1675,7 +1716,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 119
+   "signal_age": 120
   },
   {
    "name": "Gradient Labs",
@@ -1702,7 +1743,7 @@
    "auto": false,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 191
+   "signal_age": 192
   },
   {
    "name": "Tracebit",
@@ -1746,18 +1787,42 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 267
+   "signal_age": 268
   }
  ],
  "spotted": [
   {
-   "name": "FTV Capital",
-   "score": 60,
-   "kind": "expansion",
-   "title": "FTV Capital expands footprint with new London office - PEI Private Equity",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRHAwaFhFaUNyRFhFUzBfYTFOMjZQYy1RN3ZyOUF6NXEtN1E1ZUVPOHltR1pDOU1FMUdGVlhKdjNCejhfZ09jQkRmMjY1aldlSDlrTVFISk1Nb0QyU0gwMXdiYnRqLXRxamlJOWxzSXN6djJfSDEzbFI2eTlSd1d3WDVwMG42c0NLYy1FRjY5M2hiQm44enJLeWRrX08?oc=5",
-   "published": "2026-12-08",
-   "source": "PEI Private Equity",
+   "name": "Conduct",
+   "score": 68,
+   "kind": "funding",
+   "title": "London Startup Conduct Raises $100 Million at $1.35 Billion Valuation - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd21PS0plYzV5YlFpVFJXelROUU51SzRMZ3dFVktueWx1cFFsS0lfY0QtMTVDRVRyZW54Zzl1WGZXdzhKLTkzU1ZWeHNoZUkya1U2U3Y0TEN5UDZmbzRYYllZTHZkcWlnQm52a0VRa0NGMS1VOWhSdG5OWUhpYXBOSGkwaEw?oc=5",
+   "published": "2026-12-10",
+   "source": "Wisevoter",
+   "sector": "Other",
+   "covenant": false,
+   "tracked": true
+  },
+  {
+   "name": "Onyx Security",
+   "score": 66,
+   "kind": "funding",
+   "title": "Onyx Security Expands in EMEA With London Headquarters and George Bonser as General Manager - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XYlVUNkdVRDIybGVxbWxUSjluejJuOUNlQUVxcUdXWVV0YzVwa1BPOTd6ZkRHT3NRdWwwWmtsZWJ5RTdrZ3puN1RkVmI2U01LaDdkUm5hN1dYZFQ5aWRUdTRFcWlXZElZS1BiRDRDSUdxWHlubGtLWldWWk4?oc=5",
+   "published": "2026-12-10",
+   "source": "Wisevoter",
+   "sector": "Cybersecurity",
+   "covenant": false,
+   "tracked": true
+  },
+  {
+   "name": "Capital Group",
+   "score": 63,
+   "kind": "leader",
+   "title": "Capital Group hires BlackRock director to lead ETF specialism in Europe - ETF Stream",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRUJSbXFaR3UxalRMZ2I1YVJHMEg3OXBBRkR3V2xKVnhoRnpiTGVvV3dDV3VjSXpnWnJFTXZGV3hpcVpXS2pVUkxKaFNuNFNVZHJBMDhna0FpZ3VSYjVXbkdwU1dSY0JFcmw0NEd2dEFqc05LdnFuNHdZM3lHUWY5ejZtUk5fUUZXVDRoQ2ZfeGtRWXc1Z1hlLW85QjJJZjJsRWpKRWJ3Rm82UQ?oc=5",
+   "published": "2026-12-09",
+   "source": "ETF Stream",
    "sector": "Dev tools",
    "covenant": false,
    "tracked": true
@@ -1766,10 +1831,10 @@
    "name": "Park Place",
    "score": 51,
    "kind": "expansion",
-   "title": "Park Place opens new EMEA headquarters in London - IT Brief UK",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdmRZZ1RnaTdyTnJuVXlub3IwMFh2WEVsNGloLU5xem5mMkNOQk9xa1FkUk9WVFBVdks1d0NzZEhjT3NVR0N4bmo4UHZieS1HZi10U1I1cjhkdDdJbDBYRDZFOWs2TlJJenZsb082TnA0eVV0NTM0UnJnbGJnZl83Sl93?oc=5",
+   "title": "Park Place opens new EMEA headquarters in London - ChannelLife UK",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc3lZcWk3bjhUVTB1VDFsbzRrUWNyS214U3F0ZnEtR3pQU0Ezd1Ayb3VNZmJfalBLRzN1YWZ4emR0ZXZKY1VRbExHdjRUVkdRY0NsMGpmdVpOaHU0djhhdktRNkE3VTRFMzVGU2VaaXl3cmZIbTluNDJiTkpiZWx1OFpGcVhVMDg?oc=5",
    "published": "2026-12-09",
-   "source": "IT Brief UK",
+   "source": "ChannelLife UK",
    "sector": "Other",
    "covenant": false,
    "tracked": false
@@ -1777,11 +1842,63 @@
  ],
  "pipeline": [
   {
+   "company": "Conduct",
+   "kind": "funding",
+   "date": "2026-12-10",
+   "title": "London Startup Conduct Raises $100 Million at $1.35 Billion Valuation - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd21PS0plYzV5YlFpVFJXelROUU51SzRMZ3dFVktueWx1cFFsS0lfY0QtMTVDRVRyZW54Zzl1WGZXdzhKLTkzU1ZWeHNoZUkya1U2U3Y0TEN5UDZmbzRYYllZTHZkcWlnQm52a0VRa0NGMS1VOWhSdG5OWUhpYXBOSGkwaEw?oc=5",
+   "score": 68,
+   "sector": "Other",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
+  {
+   "company": "Onyx Security",
+   "kind": "funding",
+   "date": "2026-12-10",
+   "title": "Onyx Security Expands in EMEA With London Headquarters and George Bonser as General Manager - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XYlVUNkdVRDIybGVxbWxUSjluejJuOUNlQUVxcUdXWVV0YzVwa1BPOTd6ZkRHT3NRdWwwWmtsZWJ5RTdrZ3puN1RkVmI2U01LaDdkUm5hN1dYZFQ5aWRUdTRFcWlXZElZS1BiRDRDSUdxWHlubGtLWldWWk4?oc=5",
+   "score": 66,
+   "sector": "Cybersecurity",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
+  {
    "company": "Park Place",
    "kind": "expansion",
    "date": "2026-12-09",
    "title": "Park Place opens new EMEA headquarters in London - IT Brief UK",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdmRZZ1RnaTdyTnJuVXlub3IwMFh2WEVsNGloLU5xem5mMkNOQk9xa1FkUk9WVFBVdks1d0NzZEhjT3NVR0N4bmo4UHZieS1HZi10U1I1cjhkdDdJbDBYRDZFOWs2TlJJenZsb082TnA0eVV0NTM0UnJnbGJnZl83Sl93?oc=5",
+   "score": 51,
+   "sector": "Other",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
+  {
+   "company": "Capital Group",
+   "kind": "leader",
+   "date": "2026-12-09",
+   "title": "Capital Group hires BlackRock director to lead ETF specialism in Europe - ETF Stream",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRUJSbXFaR3UxalRMZ2I1YVJHMEg3OXBBRkR3V2xKVnhoRnpiTGVvV3dDV3VjSXpnWnJFTXZGV3hpcVpXS2pVUkxKaFNuNFNVZHJBMDhna0FpZ3VSYjVXbkdwU1dSY0JFcmw0NEd2dEFqc05LdnFuNHdZM3lHUWY5ejZtUk5fUUZXVDRoQ2ZfeGtRWXc1Z1hlLW85QjJJZjJsRWpKRWJ3Rm82UQ?oc=5",
+   "score": 63,
+   "sector": "Dev tools",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
+  {
+   "company": "Park Place",
+   "kind": "expansion",
+   "date": "2026-12-09",
+   "title": "Park Place opens new EMEA headquarters in London - ChannelLife UK",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc3lZcWk3bjhUVTB1VDFsbzRrUWNyS214U3F0ZnEtR3pQU0Ezd1Ayb3VNZmJfalBLRzN1YWZ4emR0ZXZKY1VRbExHdjRUVkdRY0NsMGpmdVpOaHU0djhhdktRNkE3VTRFMzVGU2VaaXl3cmZIbTluNDJiTkpiZWx1OFpGcVhVMDg?oc=5",
    "score": 51,
    "sector": "Other",
    "tracked": false,
@@ -1797,9 +1914,9 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRHAwaFhFaUNyRFhFUzBfYTFOMjZQYy1RN3ZyOUF6NXEtN1E1ZUVPOHltR1pDOU1FMUdGVlhKdjNCejhfZ09jQkRmMjY1aldlSDlrTVFISk1Nb0QyU0gwMXdiYnRqLXRxamlJOWxzSXN6djJfSDEzbFI2eTlSd1d3WDVwMG42c0NLYy1FRjY5M2hiQm44enJLeWRrX08?oc=5",
    "score": 60,
    "sector": "Dev tools",
-   "tracked": false,
-   "hiring": "",
-   "board": "",
+   "tracked": true,
+   "hiring": "No UK sales roles seen",
+   "board": "https://apply.workable.com/ftv",
    "covenant": false
   },
   {

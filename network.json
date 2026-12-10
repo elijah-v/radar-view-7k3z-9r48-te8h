@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T21:27:42+00:00",
+ "generated_at": "2026-12-10T23:12:06+00:00",
  "companies": [
   {
    "key": "boltz",
@@ -57,6 +57,14 @@
      "source": "R&D World",
      "amount_usd_m": null,
      "kind": "news"
+    },
+    {
+     "date": "2026-06-18",
+     "title": "Boltz Announces Collaboration with Takeda to Deploy Frontier Biomolecular AI Models Across Takeda's Research Organization",
+     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOeC1qN2NybHRDRFBmc2haYkZvb05lTXBrTFptQnhSVjVoSGN0RXZ4V0tqRFU3Rkh3dmt0MHBHU3hEZnhZaVFIVGN0dEtDZHg3WnpkVWREQlNMOGYtNkdTQkhkUTRtbzYwRTAtVjNsNHh4UGJVSHZrVVhuLVhnNFFLcm5Yc2p3OExfeGhEbGhZN0xvVG02OXFHanoyT2RwcFRsMVVqSDh5X2w5Wl9za2dJNmtXMjBKM0c2X0UxLVJKNW90RDhGMmRKcUQyWFRhY0ZBY1BGMnY4UEZqM2xTblJTb0sybWxOVVAyUjRiRmVFY2UxNmFCRjFtNDNNbXF4V1c3cjh0c0NoOA?oc=5",
+     "source": "PR Newswire",
+     "amount_usd_m": null,
+     "kind": "partnership"
     },
     {
      "date": "2026-01-10",
@@ -153,10 +161,10 @@
     }
    ],
    "reason": {
-    "kind": "news",
-    "title": "Gates Foundation backs DaltonTx's AI push for faster tuberculosis drugs",
-    "date": "2026-10-15",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQci1EYkpaeEtNZFFOU014ZDNtMHliUnRyc2VNNVk3SzM1WWtoVWRuQkJNMXJIWTRsaUFKXzNqZzlFUzl4ZnZSY0VXd0JSN2NTdHBQel9neGthRDBaSEpYWVhGem9EaHkyLThvcU1HdWNtSTgwSjNEcktjVklNQ1FYUDQxZGlVZ1MzSV9Ub2lPYnFuT0oxdGw0YXhwdDFGSUFZcTBHTm1pV1M?oc=5"
+    "kind": "partnership",
+    "title": "Bonito Biosciences and DaltonTx Expand Collaboration to Advance AI-Driven Small Molecule Delivery Ligand Discovery",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNamNJUi1aa3JpeHYxeURqUDktdHNQSFBlVWhoajdmcm1jRElVV0RxQnVCNk5XNFlKTTRobGhOUXBjODFKUVU3b2U1OGJ6OFFxcXNPMHpjYzA5YkJkaWZYOUpSNUtOUVFiMGxkY2dRY1l4TVFPcXkxM3FiT1p2WnBfaERxQWQyY1NDTGgyRWdQZlpTVGtYQTFadl9aZnVpaWxHbWpYSVRRcVRta1pYTnVrQ1BB?oc=5"
    },
    "people_count": 4,
    "commercial_roles": [],
@@ -211,6 +219,100 @@
    "last_signal": "2026-05-28"
   },
   {
+   "key": "inherent",
+   "name": "Inherent",
+   "hq": "London",
+   "segment": "Lab automation & bio-AI tools",
+   "model": "unknown",
+   "covenant": false,
+   "score": 79,
+   "parts": {
+    "team": 25,
+    "momentum": 17,
+    "fit": 16,
+    "uk": 15,
+    "reach": 6
+   },
+   "seeded": true,
+   "signals": [
+    {
+     "date": "2026-12-10",
+     "title": "UK startups Inherent and Callosum team up on AI-led research",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOVF5ME0yQjJkR2Vxd3Z3d1k2SEVuUEJKelNmMHpLanRRV0dLOVdjYXlnT2ZhSHo1eWRMbHN1cmpLMDZtNXRKc1VaYXRmNjh0WWhLb2FaZU5JTWRMa1ZzOVhxVXFkUDYxa3NrOF9mQXl3YmJ1S2JNM0Y2aGNmSXNMbTVIN1ZlNFpwampTN015Rno?oc=5",
+     "source": "Sifted",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
+     "date": "2026-10-06",
+     "title": "Inherent Labs Introduces Faraday 27B AI Scientist",
+     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0xNWNVd21WOEJ5NFZtbEZ4YjVHWkUwQ3g4WnU1REl0M3dlNGZGaGFiXzBicTFjWjZFMVhYMUhJRV9oUQ?oc=5",
+     "source": "Digg",
+     "amount_usd_m": null,
+     "kind": "launch"
+    },
+    {
+     "date": "2026-08-26",
+     "title": "Inherent Says Its 27B 'AI Scientist' Faraday Beat Claude Opus 4.8 and GPT-5.5 at Replicating Research",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEbkNSSEQwTTF1cng4UU9qXzJ2YW1LT1BkQVk0MXZCbXR3aktjcHpPTTlWelpnRzdHOFM5MW9EWFVtTUZ6eloxQ2xTSm44YWhLYmM0?oc=5",
+     "source": "Wowtale",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
+     "date": "2026-08-14",
+     "title": "Inherent releases Faraday AI Scientist for research replication",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONm1mNFBaaklJQWRvc1VVMXhFemV0QmFmY3NZc2FtcUFjRFRzdl80RFNZQnpUZnBWaUhvUm5hVVZQTWVObDNoWnd4X2NJWkQtNERaY2lTUlBpMFdpclN4TXFDYjFXa2hvUjZxUnhVZUtZbk43LThuSjktLWZfdm15TkFObG5WUHZvTnpqM3czWmN3NFdBREQ3MEQ0TzhhUQ?oc=5",
+     "source": "Dealroom",
+     "amount_usd_m": null,
+     "kind": "launch"
+    },
+    {
+     "date": "2026-06-27",
+     "title": "Inherent emerges from stealth with $50M seed to build AI-native science",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUEJwRzg5aF9EY0FCM1djZEFiNktTVFQzVjdTdHdSbVVKS3R2ZDBsY3k4aXFIbkM4NFNjelUwVVgyd09VbXROamVTUmxRSmFVM3p0YndmOGxnQktkRUVDMkpXeHRxUG1qdy1RTTNNZDhfOFBPamVhM2NaSG1ZenFjYXh1MXRwR0hxbkRLaEZDckdValhPZzJDd0ZUX3ZheTIwOVI1U1lubw?oc=5",
+     "source": "Dealroom",
+     "amount_usd_m": 50.0,
+     "kind": "launch"
+    },
+    {
+     "date": "2026-06-01",
+     "title": "Inherent Raises $50M to Build AI-Native Science Platform",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOelQ5TWYweEJ5b2RUcGY3M3ZTQ2VfQ2dEMkNybmtNTDhWQ2hhbE9JNEY1SFcyVG5IMC01Q2Z4cDk0ZzZObkRKaEFSdW44VURNWG5OUnZWY0dUMnN0eXVxOU1xVkVRZndRNDNFaUFBV09LNjhWVUM5OUlvaC02b3VkdzAtN3VuU0XSAYcBQVVfeXFMTnpUOU1mMHhCeW9kVHBmNzN2U0NlX0NnRDJDcm5rTUw4VkNoYWxPSTRGNUhXMlRuSDAtNUNmeHA5NGc2Tm5ESmhBUnVuOFVETVhuTlJ2VmNHVDJzdHl1cTlNcVZFUWZ3UTQzRWlBQVdPSzY4VlVDOTlJb2gtNm91ZHcwLTd1blNF?oc=5",
+     "source": "Ventureburn",
+     "amount_usd_m": 50.0,
+     "kind": "funding"
+    },
+    {
+     "date": "2026-04-28",
+     "title": "Inherent Powers Must Be Used Sparingly: Rajasthan HC Refuses to Quash Orison Pharma Drug Misbranding Case",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRjZWb3FKc2RqTnJ0bnNGZk52c0RZbHFSRmFoQ1RCNFY0cWs5T0RWYWdvVHYtakRDaTNrVTNNU0wzX2hKVmlpODR2Z01yRU9nZmFyV0hEbldLM2I0OXZPeUlEekJtR05zWmVlWGwtaUFLaDdfeHBsQ1hyVlBMNlZGMEJReWQxVUJmSzFMVVI3VjJva3QzSWRMeXNQcGxUTTE1RzByZEpOQVZDT2M5bFN4MUZLWkNINzYxa2VRUmI3SFkzbXFubjBpd3pacE1YdHdTUmtTb1huNDFiX0UxTXc3dTViOW9aZ0pWYWoxSFJ5RzItQdIB9wFBVV95cUxOcVdGUkRONTNzUWVpTjBXcmxjdnpqU0dNNld0YmttcXBwTU0yM25xQ2dLRDZENmxzTllQd0RRQ1U1Y3lwcWx0VE96NXJrLWtMd1FBNFBDRFh6eXZhcFVxMFZmRmxRSGVxRWFnTG5NLWdnLWFxZEFORm9QcmRkQUlrVzhGdEpzaW5zb3JpTDFEVzRnbmNEQ19aTW9PSWp5ajRuaEtCWnlKaUF1RTVXd29zSDFBN0lNQ0s0R3hSQXdlU0VVakVYM2tEVHVJRDVxZFJUNTFTbGhIbGdOYjFlU2lKQk5rTDdqWEZnbzJzMHNzLTNLLXVFWlQw?oc=5",
+     "source": "Medical Dialogues",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
+     "date": "2025-11-07",
+     "title": "How LG H&H Will Achieve True Personalization: Visual AI to Reveal Inherent and Health-related Aging and Biomarkers",
+     "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOd0RDNWVTdlk3VHpSN2NqRUI3MkNDcEFob1d4XzAwTWlaUDVFM0hPcVdIM1ZwRzlUNHJWYzJJZkJmaU9YNDF0V2ZGenk3RFI0SWNfbUxOMF9kQmFXVExzbzlZWFFpNG9EVjdDSWVFVk5IVUNlRjhRMW9vU3VMMHBvRnk1Sm9pSExfOGpIcnRoc0Q2dEhqT0xuVjlkY00zY3U0UWFIUllFNVBKX1hHM0hRaXgteEhpbndCaGYySU1BSUhDTllhN2VOemw0bDlNUDVNU3hOVmZSUkFLaWRkdGw1d0ZrMEhZV3J1dVJXU3doWkxEWXNsUTVic2VKTUNHVWRkWDAzSFU4QWx1N1h4Rk90dVNDczk3bWxm?oc=5",
+     "source": "Cosmetics & Toiletries",
+     "amount_usd_m": null,
+     "kind": "news"
+    }
+   ],
+   "reason": {
+    "kind": "launch",
+    "title": "Inherent Labs Introduces Faraday 27B AI Scientist",
+    "date": "2026-10-06",
+    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0xNWNVd21WOEJ5NFZtbEZ4YjVHWkUwQ3g4WnU1REl0M3dlNGZGaGFiXzBicTFjWjZFMVhYMUhJRV9oUQ?oc=5"
+   },
+   "people_count": 4,
+   "commercial_roles": [],
+   "board": "https://jobs.ashbyhq.com/inherent",
+   "open_roles": 5,
+   "last_signal": "2026-12-10"
+  },
+  {
    "key": "helical",
    "name": "Helical",
    "hq": "London",
@@ -246,7 +348,7 @@
    "reason": {
     "kind": "hiring",
     "title": "Hiring commercial roles in the UK/Europe: (Senior) Account Executive, Business Development Associate",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "link": "https://apply.workable.com/helical"
    },
    "people_count": 0,
@@ -263,7 +365,7 @@
     }
    ],
    "board": "https://apply.workable.com/helical",
-   "open_roles": 14,
+   "open_roles": 12,
    "last_signal": "2026-04-14"
   },
   {
@@ -395,86 +497,8 @@
     }
    ],
    "board": "https://job-boards.greenhouse.io/isomorphiclabs",
-   "open_roles": 41,
+   "open_roles": 42,
    "last_signal": "2026-12-07"
-  },
-  {
-   "key": "inherent",
-   "name": "Inherent",
-   "hq": "London",
-   "segment": "Lab automation & bio-AI tools",
-   "model": "unknown",
-   "covenant": false,
-   "score": 75,
-   "parts": {
-    "team": 25,
-    "momentum": 13,
-    "fit": 16,
-    "uk": 15,
-    "reach": 6
-   },
-   "seeded": true,
-   "signals": [
-    {
-     "date": "2026-10-06",
-     "title": "Inherent Labs Introduces Faraday 27B AI Scientist",
-     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0xNWNVd21WOEJ5NFZtbEZ4YjVHWkUwQ3g4WnU1REl0M3dlNGZGaGFiXzBicTFjWjZFMVhYMUhJRV9oUQ?oc=5",
-     "source": "Digg",
-     "amount_usd_m": null,
-     "kind": "launch"
-    },
-    {
-     "date": "2026-08-26",
-     "title": "Inherent Says Its 27B 'AI Scientist' Faraday Beat Claude Opus 4.8 and GPT-5.5 at Replicating Research",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEbkNSSEQwTTF1cng4UU9qXzJ2YW1LT1BkQVk0MXZCbXR3aktjcHpPTTlWelpnRzdHOFM5MW9EWFVtTUZ6eloxQ2xTSm44YWhLYmM0?oc=5",
-     "source": "Wowtale",
-     "amount_usd_m": null,
-     "kind": "news"
-    },
-    {
-     "date": "2026-08-14",
-     "title": "Inherent releases Faraday AI Scientist for research replication",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONm1mNFBaaklJQWRvc1VVMXhFemV0QmFmY3NZc2FtcUFjRFRzdl80RFNZQnpUZnBWaUhvUm5hVVZQTWVObDNoWnd4X2NJWkQtNERaY2lTUlBpMFdpclN4TXFDYjFXa2hvUjZxUnhVZUtZbk43LThuSjktLWZfdm15TkFObG5WUHZvTnpqM3czWmN3NFdBREQ3MEQ0TzhhUQ?oc=5",
-     "source": "Dealroom",
-     "amount_usd_m": null,
-     "kind": "launch"
-    },
-    {
-     "date": "2026-06-01",
-     "title": "Inherent Raises $50M to Build AI-Native Science Platform",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOelQ5TWYweEJ5b2RUcGY3M3ZTQ2VfQ2dEMkNybmtNTDhWQ2hhbE9JNEY1SFcyVG5IMC01Q2Z4cDk0ZzZObkRKaEFSdW44VURNWG5OUnZWY0dUMnN0eXVxOU1xVkVRZndRNDNFaUFBV09LNjhWVUM5OUlvaC02b3VkdzAtN3VuU0XSAYcBQVVfeXFMTnpUOU1mMHhCeW9kVHBmNzN2U0NlX0NnRDJDcm5rTUw4VkNoYWxPSTRGNUhXMlRuSDAtNUNmeHA5NGc2Tm5ESmhBUnVuOFVETVhuTlJ2VmNHVDJzdHl1cTlNcVZFUWZ3UTQzRWlBQVdPSzY4VlVDOTlJb2gtNm91ZHcwLTd1blNF?oc=5",
-     "source": "Ventureburn",
-     "amount_usd_m": 50.0,
-     "kind": "funding"
-    },
-    {
-     "date": "2026-04-28",
-     "title": "Inherent Powers Must Be Used Sparingly: Rajasthan HC Refuses to Quash Orison Pharma Drug Misbranding Case",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRjZWb3FKc2RqTnJ0bnNGZk52c0RZbHFSRmFoQ1RCNFY0cWs5T0RWYWdvVHYtakRDaTNrVTNNU0wzX2hKVmlpODR2Z01yRU9nZmFyV0hEbldLM2I0OXZPeUlEekJtR05zWmVlWGwtaUFLaDdfeHBsQ1hyVlBMNlZGMEJReWQxVUJmSzFMVVI3VjJva3QzSWRMeXNQcGxUTTE1RzByZEpOQVZDT2M5bFN4MUZLWkNINzYxa2VRUmI3SFkzbXFubjBpd3pacE1YdHdTUmtTb1huNDFiX0UxTXc3dTViOW9aZ0pWYWoxSFJ5RzItQdIB9wFBVV95cUxOcVdGUkRONTNzUWVpTjBXcmxjdnpqU0dNNld0YmttcXBwTU0yM25xQ2dLRDZENmxzTllQd0RRQ1U1Y3lwcWx0VE96NXJrLWtMd1FBNFBDRFh6eXZhcFVxMFZmRmxRSGVxRWFnTG5NLWdnLWFxZEFORm9QcmRkQUlrVzhGdEpzaW5zb3JpTDFEVzRnbmNEQ19aTW9PSWp5ajRuaEtCWnlKaUF1RTVXd29zSDFBN0lNQ0s0R3hSQXdlU0VVakVYM2tEVHVJRDVxZFJUNTFTbGhIbGdOYjFlU2lKQk5rTDdqWEZnbzJzMHNzLTNLLXVFWlQw?oc=5",
-     "source": "Medical Dialogues",
-     "amount_usd_m": null,
-     "kind": "news"
-    },
-    {
-     "date": "2025-11-07",
-     "title": "How LG H&H Will Achieve True Personalization: Visual AI to Reveal Inherent and Health-related Aging and Biomarkers",
-     "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOd0RDNWVTdlk3VHpSN2NqRUI3MkNDcEFob1d4XzAwTWlaUDVFM0hPcVdIM1ZwRzlUNHJWYzJJZkJmaU9YNDF0V2ZGenk3RFI0SWNfbUxOMF9kQmFXVExzbzlZWFFpNG9EVjdDSWVFVk5IVUNlRjhRMW9vU3VMMHBvRnk1Sm9pSExfOGpIcnRoc0Q2dEhqT0xuVjlkY00zY3U0UWFIUllFNVBKX1hHM0hRaXgteEhpbndCaGYySU1BSUhDTllhN2VOemw0bDlNUDVNU3hOVmZSUkFLaWRkdGw1d0ZrMEhZV3J1dVJXU3doWkxEWXNsUTVic2VKTUNHVWRkWDAzSFU4QWx1N1h4Rk90dVNDczk3bWxm?oc=5",
-     "source": "Cosmetics & Toiletries",
-     "amount_usd_m": null,
-     "kind": "news"
-    }
-   ],
-   "reason": {
-    "kind": "launch",
-    "title": "Inherent Labs Introduces Faraday 27B AI Scientist",
-    "date": "2026-10-06",
-    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0xNWNVd21WOEJ5NFZtbEZ4YjVHWkUwQ3g4WnU1REl0M3dlNGZGaGFiXzBicTFjWjZFMVhYMUhJRV9oUQ?oc=5"
-   },
-   "people_count": 4,
-   "commercial_roles": [],
-   "board": "https://jobs.ashbyhq.com/inherent",
-   "open_roles": 5,
-   "last_signal": "2026-10-06"
   },
   {
    "key": "adaptyv",
@@ -742,6 +766,14 @@
    "seeded": true,
    "signals": [
     {
+     "date": "2026-09-07",
+     "title": "Automata wants to give scientists their lab back",
+     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE52dFphSURXN2V2Z1N4VnpLNko3dmYzQWxCYzVXVnZ3MTItS3ZCcWZmNnNsX1psWDZUSVNvT0h4OWZfdw?oc=5",
+     "source": "yespress.io",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
      "date": "2026-02-09",
      "title": "Beckman Coulter Life Sciences partners with Automata to accelerate AI-ready laboratory automation",
      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNX2hFVkJKU3JKZEpveGlMLWhaTGtkaFFjRlBmWVU2WERCRkNXd2hxZFZNSDNTZEotMVFvQ3p3WDBRTnZYSGIyTE14RW8zMVpDVldrZExnQnVtSWh0ekRlN1kyVTBBaWIxLTNaR0ptTnpyZnAxYTZFb2RscGdlUVhmVVgwLWhCc1h6elZXeVZqNHNwOGk1V2t5Zlg5N2tGTEc1emgxTnNOSlhVTjUwN0xtTm9vcFYyd2JLMFRYMl9uRTI0ckx6YjVEWlJxdkRyWlV4?oc=5",
@@ -758,16 +790,16 @@
     }
    ],
    "reason": {
-    "kind": "partnership",
-    "title": "Beckman Coulter Life Sciences partners with Automata to accelerate AI-ready laboratory automation",
-    "date": "2026-02-09",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNX2hFVkJKU3JKZEpveGlMLWhaTGtkaFFjRlBmWVU2WERCRkNXd2hxZFZNSDNTZEotMVFvQ3p3WDBRTnZYSGIyTE14RW8zMVpDVldrZExnQnVtSWh0ekRlN1kyVTBBaWIxLTNaR0ptTnpyZnAxYTZFb2RscGdlUVhmVVgwLWhCc1h6elZXeVZqNHNwOGk1V2t5Zlg5N2tGTEc1emgxTnNOSlhVTjUwN0xtTm9vcFYyd2JLMFRYMl9uRTI0ckx6YjVEWlJxdkRyWlV4?oc=5"
+    "kind": "news",
+    "title": "Automata wants to give scientists their lab back",
+    "date": "2026-09-07",
+    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE52dFphSURXN2V2Z1N4VnpLNko3dmYzQWxCYzVXVnZ3MTItS3ZCcWZmNnNsX1psWDZUSVNvT0h4OWZfdw?oc=5"
    },
    "people_count": 0,
    "commercial_roles": [],
    "board": "https://apply.workable.com/automata",
    "open_roles": 0,
-   "last_signal": "2026-02-09"
+   "last_signal": "2026-09-07"
   },
   {
    "key": "lindushealth",
@@ -855,6 +887,14 @@
    },
    "seeded": true,
    "signals": [
+    {
+     "date": "2026-12-10",
+     "title": "From AI Discovery to Drug Candidate with Enveda, Basecamp Research and True Ventures",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNEYwT0kxZnk4VFJfSHFWOFlnRVdDVUYwTFRXTHgwcGpHb2dqWEQ2NnluV0YyUGRFUlNZbWdUVnpuWFMyVUQzcmNsei1QaWwzcVlfdFRFZUJna0pvUFpoVEdNeTRnd0RqZlhTZVBZbUNvMWdHREt6ajNmQk5UaUtnX3lMZk9jYXd1OXRTbDBfUDliSjA4R1ZGU08xSEhvcUlSZVFtVHpwcGluVFphcC13d0JBcWUyY1h0cEpmSm56eG5wNENrdHZVZDA0aTE2d3Vkb2Y3N09NN0lwU2tzcGNTZXRhQWNNT1Zhd0M4?oc=5",
+     "source": "Superpower Daily",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
     {
      "date": "2026-09-25",
      "title": "Basecamp Research raises £100m+ to ‘cure incurable diseases’",
@@ -953,8 +993,8 @@
    "people_count": 0,
    "commercial_roles": [],
    "board": "https://jobs.ashbyhq.com/basecamp-research",
-   "open_roles": 8,
-   "last_signal": "2026-09-25"
+   "open_roles": 10,
+   "last_signal": "2026-12-10"
   },
   {
    "key": "bitbio",
@@ -1384,6 +1424,22 @@
    "seeded": true,
    "signals": [
     {
+     "date": "2026-12-10",
+     "title": "AbbVie and Latent Labs partner on AI-designed biologics in immunology, neuroscience and oncology",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcVE3RWJpRXhiRWNaczZ5Ni1xUnNJQlNBdGJWQmw1dlBobE0tTkY5aldhbUtqVjFPUVlIaFVJeXNGMXJWUlJMX0dZVlJUN1NEQWFnR0lISDkzYjF3Z1gwMGVkTS1qMUl2cVVhUF9XX1FYMDBLYU5fU0cwai14b2dXOHFKNTdod1BaSkhoWW5jVWRrLVhnS0dCXzJnZlNtamc2OVhVcWhGSXcxVFlLdXJILVA1VnBBN1FibFpRVGxqelNwWXhyZHpjRGZlVk9yUDVDenM2SEdNcw?oc=5",
+     "source": "The Pharma Letter",
+     "amount_usd_m": null,
+     "kind": "partnership"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "Latent Labs Introduces Latent-X3 for Zero-Shot Antibody Design",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQakFWODNmNndFWVFkRGJxSkFyYXpLYlJaVEtCNElCWGx5cE1UV3hEM0JLWElxQXBtZ1dJU0wtajFnV2ZuaWYtRU0xLVlILUNaVWVLTHRhWFB0YmNPOGZwWWhPU0NUTmNkYmRUNkJ0bXNhQ1k3ZGs4WnhMM2RwWGxVV1BYemJCZlJxTXd5dQ?oc=5",
+     "source": "Unite.AI",
+     "amount_usd_m": null,
+     "kind": "launch"
+    },
+    {
      "date": "2026-11-18",
      "title": "Dispatches from Jefferies: Latent Labs on AI, Relay’s PI3Kα ambitions and Biohaven’s protein degrader approach",
      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVGVNV081Y1dRNlVoUGdSNUI3U1hBb2xlUnRUMk1ZUnFYM2ZlU2dCdmsxYnI3SV9Sbjh2MGJfMHRxOWdhTTFpUFFUVjRheDNxSXhQSXRSM2xENnVOUnY1d1VKUExkdkg3OC1wQWNGNDVrTlBfZzlsWEtpQllQdDVic1BfcVdZaUFjTk5fOU9wVzhNZUxfM0djcVVqbE5GVlJxejIyaHNRV19kY3JBLWZJWHltVnNEMV9IYXNFakJfR09xMDRPa2RZYmdyZVdWLVM1?oc=5",
@@ -1425,7 +1481,7 @@
    "commercial_roles": [],
    "board": "https://jobs.ashbyhq.com/latentlabs",
    "open_roles": 9,
-   "last_signal": "2026-11-18"
+   "last_signal": "2026-12-10"
   },
   {
    "key": "qureight",
