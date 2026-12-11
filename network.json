@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T23:12:06+00:00",
+ "generated_at": "2026-12-11T23:48:00+00:00",
  "companies": [
   {
    "key": "boltz",
@@ -348,7 +348,7 @@
    "reason": {
     "kind": "hiring",
     "title": "Hiring commercial roles in the UK/Europe: (Senior) Account Executive, Business Development Associate",
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "link": "https://apply.workable.com/helical"
    },
    "people_count": 0,
@@ -497,7 +497,7 @@
     }
    ],
    "board": "https://job-boards.greenhouse.io/isomorphiclabs",
-   "open_roles": 42,
+   "open_roles": 41,
    "last_signal": "2026-12-07"
   },
   {
@@ -997,6 +997,99 @@
    "last_signal": "2026-12-10"
   },
   {
+   "key": "latentlabs",
+   "name": "Latent Labs",
+   "hq": "London (and San Francisco)",
+   "segment": "Lab automation & bio-AI tools",
+   "model": "unknown",
+   "covenant": false,
+   "score": 67,
+   "parts": {
+    "team": 13,
+    "momentum": 21,
+    "fit": 16,
+    "uk": 15,
+    "reach": 2
+   },
+   "seeded": true,
+   "signals": [
+    {
+     "date": "2026-12-11",
+     "title": "Latent Labs to tailor AI drug design models for AbbVie",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51eko3N0hEXzFGb0k2SWNla2JyZWFTVXNHTWM3MHlsYm5iaHI5cnlYV3VkQlZHbkFCYmJaeDdHaGFlWkJzcV8wZUswamVIcWxkbGxF?oc=5",
+     "source": "FirstWord Pharma",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
+     "date": "2026-12-11",
+     "title": "Latent Labs unveils Latent-X3, signs AbbVie antibody pact",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbWdOOWl4NDgyYWQxclVCT09fMDJucUd3NlM5VkhSUGV4WHpOVl9WdFFSNDdTUUVEOENZRFlaWlBTWHBNVlBpQ3RTelhOdTctMzFMb0FZRS00UHhTMmxNcWU3WjRwRGRZRmZVN1pMTzBwUXg1YUhaNFM4U250ZzB6NEZCZkt6VlB5eG5N?oc=5",
+     "source": "AI Weekly",
+     "amount_usd_m": null,
+     "kind": "partnership"
+    },
+    {
+     "date": "2026-12-11",
+     "title": "Latent Labs introduces Latent-X3 to solve drug design hurdles",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ2ptQ1pqcGpjel9PSG1IdnhUN01aZklqMEVwRVo4dEQ5a2MzZVFqR1Zrc0w5WlhfeUFTbWtlcGVtbm5vMlBIcHljLXJfR1RwMHh6LVJfSDdlNnhNdTB5N1BULWxpUkhUdl83eUp6YWFGZzBmYk9Ma0p6U1hydHg0eTRHY3owa1ZjNXNnU1BuMWk?oc=5",
+     "source": "Yahoo Tech",
+     "amount_usd_m": null,
+     "kind": "launch"
+    },
+    {
+     "date": "2026-12-11",
+     "title": "Latent Labs Launches Latent-X3 Antibody Design Model, Signs AbbVie Deal and Reveals $75M Raised",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQlN5cGYzX21Od1JQRlBJOWZQR3M4N0pKVHZUeFZoR1I1bERVWmJMOE0xeExmOE1aSWp2SEJXV1c1ZkVDNEVheHl6eWdwbU4yWURZM2FaNGZQcW55emZBejhjd3Vwb3dURF95NDl4bUlnWU1DYjZXbEFBVldTSnhzRXhKNjYyQzFwUktFaFdKbFowTS0yVnQ0dUpXa1FoWWZqcFRR?oc=5",
+     "source": "AI Weekly",
+     "amount_usd_m": 75.0,
+     "kind": "funding"
+    },
+    {
+     "date": "2026-11-18",
+     "title": "Dispatches from Jefferies: Latent Labs on AI, Relay’s PI3Kα ambitions and Biohaven’s protein degrader approach",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVGVNV081Y1dRNlVoUGdSNUI3U1hBb2xlUnRUMk1ZUnFYM2ZlU2dCdmsxYnI3SV9Sbjh2MGJfMHRxOWdhTTFpUFFUVjRheDNxSXhQSXRSM2xENnVOUnY1d1VKUExkdkg3OC1wQWNGNDVrTlBfZzlsWEtpQllQdDVic1BfcVdZaUFjTk5fOU9wVzhNZUxfM0djcVVqbE5GVlJxejIyaHNRV19kY3JBLWZJWHltVnNEMV9IYXNFakJfR09xMDRPa2RZYmdyZVdWLVM1?oc=5",
+     "source": "Endpoints News",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
+     "date": "2026-07-21",
+     "title": "Latent Labs Unveils Latent-Y: A Revolutionary Drug Design Tool for Researchers",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN2J0TDc3aDRHcXAwalYwazhCN3hIX0VBdTBfRThvMlk5SUVYRzlscW5VVXB6cEtwUXNCaFlyU0NoZl9rQ2V0NExHN3RRRWJqMkhPaFU1RkpXNzcyTGJVUmIybElfVUtnOHJxd3J5OTg3bkEzOVh3ZTBEOFhodTBSMWRFRzNSYmh1cGJWbnZqTk9IUl92UzZFdGlBZWgxQWd6Rk5hZkFiMDZmY05sbFE?oc=5",
+     "source": "SynBioBeta",
+     "amount_usd_m": null,
+     "kind": "launch"
+    },
+    {
+     "date": "2026-05-01",
+     "title": "Inside Latent Labs’ Autonomous Drug Design Engine",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPa2ZicVN3QU9taXRJc3dxbU9obWQyUVF6TjJ2VnVaYlpyd3BvSVhPUXFlLTQ0bE5Wa1A5ZnFpM1lTUXZCN3V1M3p3a20xZVkzdmZMN3RmT01tNUFrQ3phcVVOejVTOEZzQnVDcWdRcWdWbEdNaVlhUGp4d1BjclJWTmhBSW5LSnc?oc=5",
+     "source": "SynBioBeta",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
+     "kind": "funding",
+     "date": "2025-02-12",
+     "amount_usd_m": 50,
+     "title": "Latent Labs, founded by DeepMind alumnus Simon Kohl, launches with $50M to make biology programmable",
+     "link": "https://techcrunch.com/2025/02/12/founded-by-deepmind-alumnus-latent-labs-launches-with-50m-to-make-biology-programmable"
+    }
+   ],
+   "reason": {
+    "kind": "news",
+    "title": "Dispatches from Jefferies: Latent Labs on AI, Relay’s PI3Kα ambitions and Biohaven’s protein degrader approach",
+    "date": "2026-11-18",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVGVNV081Y1dRNlVoUGdSNUI3U1hBb2xlUnRUMk1ZUnFYM2ZlU2dCdmsxYnI3SV9Sbjh2MGJfMHRxOWdhTTFpUFFUVjRheDNxSXhQSXRSM2xENnVOUnY1d1VKUExkdkg3OC1wQWNGNDVrTlBfZzlsWEtpQllQdDVic1BfcVdZaUFjTk5fOU9wVzhNZUxfM0djcVVqbE5GVlJxejIyaHNRV19kY3JBLWZJWHltVnNEMV9IYXNFakJfR09xMDRPa2RZYmdyZVdWLVM1?oc=5"
+   },
+   "people_count": 1,
+   "commercial_roles": [],
+   "board": "https://jobs.ashbyhq.com/latentlabs",
+   "open_roles": 9,
+   "last_signal": "2026-12-11"
+  },
+  {
    "key": "bitbio",
    "name": "bit.bio",
    "hq": "Cambridge",
@@ -1407,83 +1500,6 @@
    "last_signal": "2026-08-21"
   },
   {
-   "key": "latentlabs",
-   "name": "Latent Labs",
-   "hq": "London (and San Francisco)",
-   "segment": "Lab automation & bio-AI tools",
-   "model": "unknown",
-   "covenant": false,
-   "score": 56,
-   "parts": {
-    "team": 13,
-    "momentum": 10,
-    "fit": 16,
-    "uk": 15,
-    "reach": 2
-   },
-   "seeded": true,
-   "signals": [
-    {
-     "date": "2026-12-10",
-     "title": "AbbVie and Latent Labs partner on AI-designed biologics in immunology, neuroscience and oncology",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcVE3RWJpRXhiRWNaczZ5Ni1xUnNJQlNBdGJWQmw1dlBobE0tTkY5aldhbUtqVjFPUVlIaFVJeXNGMXJWUlJMX0dZVlJUN1NEQWFnR0lISDkzYjF3Z1gwMGVkTS1qMUl2cVVhUF9XX1FYMDBLYU5fU0cwai14b2dXOHFKNTdod1BaSkhoWW5jVWRrLVhnS0dCXzJnZlNtamc2OVhVcWhGSXcxVFlLdXJILVA1VnBBN1FibFpRVGxqelNwWXhyZHpjRGZlVk9yUDVDenM2SEdNcw?oc=5",
-     "source": "The Pharma Letter",
-     "amount_usd_m": null,
-     "kind": "partnership"
-    },
-    {
-     "date": "2026-12-10",
-     "title": "Latent Labs Introduces Latent-X3 for Zero-Shot Antibody Design",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQakFWODNmNndFWVFkRGJxSkFyYXpLYlJaVEtCNElCWGx5cE1UV3hEM0JLWElxQXBtZ1dJU0wtajFnV2ZuaWYtRU0xLVlILUNaVWVLTHRhWFB0YmNPOGZwWWhPU0NUTmNkYmRUNkJ0bXNhQ1k3ZGs4WnhMM2RwWGxVV1BYemJCZlJxTXd5dQ?oc=5",
-     "source": "Unite.AI",
-     "amount_usd_m": null,
-     "kind": "launch"
-    },
-    {
-     "date": "2026-11-18",
-     "title": "Dispatches from Jefferies: Latent Labs on AI, Relay’s PI3Kα ambitions and Biohaven’s protein degrader approach",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVGVNV081Y1dRNlVoUGdSNUI3U1hBb2xlUnRUMk1ZUnFYM2ZlU2dCdmsxYnI3SV9Sbjh2MGJfMHRxOWdhTTFpUFFUVjRheDNxSXhQSXRSM2xENnVOUnY1d1VKUExkdkg3OC1wQWNGNDVrTlBfZzlsWEtpQllQdDVic1BfcVdZaUFjTk5fOU9wVzhNZUxfM0djcVVqbE5GVlJxejIyaHNRV19kY3JBLWZJWHltVnNEMV9IYXNFakJfR09xMDRPa2RZYmdyZVdWLVM1?oc=5",
-     "source": "Endpoints News",
-     "amount_usd_m": null,
-     "kind": "news"
-    },
-    {
-     "date": "2026-07-21",
-     "title": "Latent Labs Unveils Latent-Y: A Revolutionary Drug Design Tool for Researchers",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN2J0TDc3aDRHcXAwalYwazhCN3hIX0VBdTBfRThvMlk5SUVYRzlscW5VVXB6cEtwUXNCaFlyU0NoZl9rQ2V0NExHN3RRRWJqMkhPaFU1RkpXNzcyTGJVUmIybElfVUtnOHJxd3J5OTg3bkEzOVh3ZTBEOFhodTBSMWRFRzNSYmh1cGJWbnZqTk9IUl92UzZFdGlBZWgxQWd6Rk5hZkFiMDZmY05sbFE?oc=5",
-     "source": "SynBioBeta",
-     "amount_usd_m": null,
-     "kind": "launch"
-    },
-    {
-     "date": "2026-05-01",
-     "title": "Inside Latent Labs’ Autonomous Drug Design Engine",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPa2ZicVN3QU9taXRJc3dxbU9obWQyUVF6TjJ2VnVaYlpyd3BvSVhPUXFlLTQ0bE5Wa1A5ZnFpM1lTUXZCN3V1M3p3a20xZVkzdmZMN3RmT01tNUFrQ3phcVVOejVTOEZzQnVDcWdRcWdWbEdNaVlhUGp4d1BjclJWTmhBSW5LSnc?oc=5",
-     "source": "SynBioBeta",
-     "amount_usd_m": null,
-     "kind": "news"
-    },
-    {
-     "kind": "funding",
-     "date": "2025-02-12",
-     "amount_usd_m": 50,
-     "title": "Latent Labs, founded by DeepMind alumnus Simon Kohl, launches with $50M to make biology programmable",
-     "link": "https://techcrunch.com/2025/02/12/founded-by-deepmind-alumnus-latent-labs-launches-with-50m-to-make-biology-programmable"
-    }
-   ],
-   "reason": {
-    "kind": "news",
-    "title": "Dispatches from Jefferies: Latent Labs on AI, Relay’s PI3Kα ambitions and Biohaven’s protein degrader approach",
-    "date": "2026-11-18",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVGVNV081Y1dRNlVoUGdSNUI3U1hBb2xlUnRUMk1ZUnFYM2ZlU2dCdmsxYnI3SV9Sbjh2MGJfMHRxOWdhTTFpUFFUVjRheDNxSXhQSXRSM2xENnVOUnY1d1VKUExkdkg3OC1wQWNGNDVrTlBfZzlsWEtpQllQdDVic1BfcVdZaUFjTk5fOU9wVzhNZUxfM0djcVVqbE5GVlJxejIyaHNRV19kY3JBLWZJWHltVnNEMV9IYXNFakJfR09xMDRPa2RZYmdyZVdWLVM1?oc=5"
-   },
-   "people_count": 1,
-   "commercial_roles": [],
-   "board": "https://jobs.ashbyhq.com/latentlabs",
-   "open_roles": 9,
-   "last_signal": "2026-12-10"
-  },
-  {
    "key": "qureight",
    "name": "Qureight",
    "hq": "Cambridge (London office since Aug 2026)",
@@ -1533,10 +1549,10 @@
      "kind": "news"
     },
     {
-     "date": "2026-10-20",
-     "title": "Qureight appointed imaging CRO for Phase 3 SURPASS-IPF trial as partnership with Celea Therapeutics expands",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRk54bElPNVBQZnc3M3Z5RlpidnB1bE41NWM4Y0xnV3lJRmVfOXZIMEFCYkVRTDNFTmRlT1VSSTV5VmdvcFFnOUQzSjJteENsdFZ5TGgwZTdNNUJMOFQ1TWRRcDJENHBIZmR1UlFySWhIMTZuNHZHUXItMFRMZjVXcUNES25kQ05YV1NHMXFtaU1YX05ibUVaZl9odGJ5cWlFZzQxZWNYVWxkeko1akdGb3gxRjFSUk5sOWNxbm1zRXl1UjhIUEE?oc=5",
-     "source": "Cambridge Network",
+     "date": "2026-10-21",
+     "title": "Qureight appointed imaging CRO for Phase 3 SURPASS-IPF trial as partnership with Celea Therapeutics expands - News-Medical",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVG9JVnhwOFFhRGFmMllBYWV6V1FZQi1QUllSUGZBNHpPY1NmWDNfZUNiVko5YXdhdkdOUXVsM21FUHdTamJqVHZoa05CNWMwVUFkMDBlWVFjZmVFWTRWdTJnVG9JN2xJZzBqdlBlaFdmc2dyUzRTdjNYSE9oeUdmOG03ZU45cml1TnNweUp2QU8xZVFyNnBDdmw5aWJoc2RQODZ5Z0FiZ3k3NkxZZ1ZDanlmak1LbVAya052Ni1CSDdPVnd3WHJyZHdQeWNjSnE5Q1c3cjdpd2ZVaEcyRjZEYzFMcFF0UGNSb0Qw?oc=5",
+     "source": "News-Medical",
      "amount_usd_m": null,
      "kind": "partnership"
     },
@@ -2022,6 +2038,14 @@
      "kind": "news"
     },
     {
+     "date": "2026-05-12",
+     "title": "Brainomix, Boehringer expand pulmonary fibrosis imaging AI partnership",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcUFyTXFVZXdpV1R4U3dsNVJha09NZkM2ZUNNRTd3c0ZjU0EwUnJJOGZDWkVTVEhUNmtuYzZkT281SHcwaERUaHZ0X2pGME1Lc0hRN3dJVHI2YVpaS2wyOHdzZmZhMmJmMm5CWVlSZWtTZm5wUXQ5Q2pPWngxWmVRanBKaWMwY094Z29vOExEaEN6TVFFdVVmUUNLbncwYmhfZ3dMaGJKalI1cFJSZzV0LVZIRkpBbWY0VEhaOW5rLVdieGZRb2c?oc=5",
+     "source": "AuntMinnie",
+     "amount_usd_m": null,
+     "kind": "partnership"
+    },
+    {
      "date": "2026-02-24",
      "title": "Brainomix extends Series C to $25.4M for AI stroke imaging tech",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBreF81R0o5QW5fRUs2OVJxZlgza3FJRlhHUUxqQW1pTkJXYUk2MHhVQXlZZkNTMGtkOFQ2UXltVGtqeC1RRXNBbEgyWHpod0ZhWHg3YldDSllFajl0VExIcTZmeUQtNy1wcVR1c3RnTExrUQ?oc=5",
@@ -2050,14 +2074,6 @@
      "title": "Brainomix highlights success of stroke imaging study",
      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObldkdE5JRkp1N2hnR29OSVZNTDFNZFVsRjZUMWdJODJLd0d4elA1U2E5LW4tZEdQQ29hOEVNSzZzd0FmNXZfUUptUTl2NmRXT0lQcG1JdDhPY3lvM29LMS00UEhrZ1lNcEJlUU5jMGYwR2lYTE83VmdmZ1pjeVdIU3lnT2Y5c25faEpld255Y2VpeFVqUFhHbkoxZlBLZnVkV2VhTFhTMnREekxDUVFDVUtBM1BGcHpfQ2pSZmU1cjJzLTI5eGVXTU9saUZfTWtpYWtJ?oc=5",
      "source": "AuntMinnie",
-     "amount_usd_m": null,
-     "kind": "news"
-    },
-    {
-     "date": "2025-12-02",
-     "title": "Brainomix Announces New Study Published in Lancet Digital Health Demonstrating Impact of Brainomix 360 Stroke to Increase Endovascular Thrombectomy Rates",
-     "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxORUdpckd3S0VUcFZFcUtWMlU2aFNUM0IyNEdZSHVSN19kWUdUdkVyenkzRzhJYTNlR29malhtWF95R1Q1WFhNdzlua2h6V3Z6TGJXcEdXMlFsblJBVzRjb08yaFR1aHV1R3lOVmEwTmZ5VS04MGFhR1hvcTh2TXdnNnpaUlNfQkJNVFNmWGRobGlUNzdLUGVLdVN4djRvVFo4NHRxYUtEVy1Sa001N2wxcUVrUUFpOFBXZG1UNXFBS2g2N0l5d0J5a2ZEZWRobk9nOFFkMjl4VkJwQkVyR2dxb0ZZUEMtUmtqejVtWmdqa3h1cTBETkF3UW41YjZRWWNVMWFKT2pseVBQLWdXVzVQNWx0bGV3RnNKYVJkX0dnZU1RMlB3Y05wVTIwUldKVXNwY21B?oc=5",
-     "source": "PR Newswire",
      "amount_usd_m": null,
      "kind": "news"
     }
@@ -2355,6 +2371,68 @@
    "last_signal": "2026-10-20"
   },
   {
+   "key": "lucidamedical",
+   "name": "Lucida Medical",
+   "hq": "Cambridge",
+   "segment": "Imaging & diagnostics AI",
+   "model": "unknown",
+   "covenant": false,
+   "score": 42,
+   "parts": {
+    "team": 6,
+    "momentum": 10,
+    "fit": 14,
+    "uk": 12,
+    "reach": 0
+   },
+   "seeded": true,
+   "signals": [
+    {
+     "date": "2026-11-25",
+     "title": "Lucida Medical’s Prostate Intelligence (Pi) AI in use in NHS trial",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOXNuN25QakoxLThxYk5XeVpVVzNuaHFqc2VabmlZYzNaakdtYW94YklMS0ZRRkZjUENMWjBZQUwyZERPdWZZejAyQW52YTFRWkJ5RmVnNkt2Q1BhTElJT0tOTE12S3k4dHdPRXRpU09kdVo2R3ZEZ0lkVFRycjc4U2tOaHNxY2MwcmVhRWx2ZEdvWWNmSE42UDRoSEpGOGdlQzc2R2R4cEtoOWlIbmtjRXg0QmhBUQ?oc=5",
+     "source": "Cambridge Independent",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
+     "date": "2026-07-16",
+     "title": "Lucida Medical appoints Chief Operating Officer to drive global growth",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTDNlUk9kSTBPLUFBMFlvQVNlWVVBYjR0TTRUVlZtZnNNVEFiX3BWT1FFSzl5SHRreEtQUmVuMjBOZkVxWlRVUTRQM0doOFg5dmVhaVVzN3p3ZEZHaDZ4cHlFd01uMTAzR2VYZl9nd1lldDVXVXB6eE15YnVoR18xUDBFVHU2U1NVekhaZUloczZiaTJNcDBBSERQQzBEWW5kRnoyVHd2OVNBczQ?oc=5",
+     "source": "Cambridge Network",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
+     "date": "2026-05-13",
+     "title": "Mishcon de Reya advises Lucida Medical on its £8.85 million Series A investment round to advance the development of life changing cancer technology",
+     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPYndGZVBseHplQlRLdDlmRFpESlo0SGFFNWJZZS0wUXR5ZlVFa3o5M0pXYWhmTk1jN1JEbnhYc2s3UXVUNEozRDhwTkFGVHJtOEI2VlVCMEFCdUtwZDh5bzh0WFYwN3Y1S1N1d3hsWnBlSjZvN0IxYzJjOXpWM1Zna1dwR3ljM2xXbkZ1MW1fRFJST2xJakFvZVoyWFE2OE5UdklkYVZyZ1RNSDQ0Q0hTWlpHQm9wUExRMjBidEU0WHBWVG1NUFZxZ0p3WGtaMVFQd3ptOVdxVEQ2RUsxNmdHTkkycHJaREpiU19HaUFhUWdKdkwwNy1hVl9JZkQ4Ty1aU2c5Nw?oc=5",
+     "source": "Mishcon de Reya LLP",
+     "amount_usd_m": 8.85,
+     "kind": "funding"
+    },
+    {
+     "date": "2026-04-02",
+     "title": "Lucida Medical raises £8.7m to power ‘same day’ cancer diagnosis",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVU9IUUxEajd1V2hfYjRsVFNQTzFXdFdlbDNVYzRLajc5eXdxZmY3bmJ0QVRIMnBhQWRtQWdFcy1tSXJBVjI0b2dBekw4RUtpYjhzTEc0ZnV6Zjg5WF9jTGVoUUJJMzRtWGUxQWdVUHZWcXFjS19IOWhWWFd5LXY3TERVR2NPbzNEZlUxcUlVNG9wUFQwek54NXpkTVhNZWVv?oc=5",
+     "source": "Cambridge Network",
+     "amount_usd_m": 8.7,
+     "kind": "funding"
+    }
+   ],
+   "reason": {
+    "kind": "news",
+    "title": "Lucida Medical’s Prostate Intelligence (Pi) AI in use in NHS trial",
+    "date": "2026-11-25",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOXNuN25QakoxLThxYk5XeVpVVzNuaHFqc2VabmlZYzNaakdtYW94YklMS0ZRRkZjUENMWjBZQUwyZERPdWZZejAyQW52YTFRWkJ5RmVnNkt2Q1BhTElJT0tOTE12S3k4dHdPRXRpU09kdVo2R3ZEZ0lkVFRycjc4U2tOaHNxY2MwcmVhRWx2ZEdvWWNmSE42UDRoSEpGOGdlQzc2R2R4cEtoOWlIbmtjRXg0QmhBUQ?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "https://apply.workable.com/lucida",
+   "open_roles": 0,
+   "last_signal": "2026-11-25"
+  },
+  {
    "key": "charmtherapeutics",
    "name": "CHARM Therapeutics",
    "hq": "London and Cambridge",
@@ -2417,60 +2495,6 @@
    "last_signal": ""
   },
   {
-   "key": "lucidamedical",
-   "name": "Lucida Medical",
-   "hq": "Cambridge",
-   "segment": "Imaging & diagnostics AI",
-   "model": "unknown",
-   "covenant": false,
-   "score": 40,
-   "parts": {
-    "team": 6,
-    "momentum": 8,
-    "fit": 14,
-    "uk": 12,
-    "reach": 0
-   },
-   "seeded": true,
-   "signals": [
-    {
-     "date": "2026-07-16",
-     "title": "Lucida Medical appoints Chief Operating Officer to drive global growth",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTDNlUk9kSTBPLUFBMFlvQVNlWVVBYjR0TTRUVlZtZnNNVEFiX3BWT1FFSzl5SHRreEtQUmVuMjBOZkVxWlRVUTRQM0doOFg5dmVhaVVzN3p3ZEZHaDZ4cHlFd01uMTAzR2VYZl9nd1lldDVXVXB6eE15YnVoR18xUDBFVHU2U1NVekhaZUloczZiaTJNcDBBSERQQzBEWW5kRnoyVHd2OVNBczQ?oc=5",
-     "source": "Cambridge Network",
-     "amount_usd_m": null,
-     "kind": "news"
-    },
-    {
-     "date": "2026-05-13",
-     "title": "Mishcon de Reya advises Lucida Medical on its £8.85 million Series A investment round to advance the development of life changing cancer technology",
-     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPYndGZVBseHplQlRLdDlmRFpESlo0SGFFNWJZZS0wUXR5ZlVFa3o5M0pXYWhmTk1jN1JEbnhYc2s3UXVUNEozRDhwTkFGVHJtOEI2VlVCMEFCdUtwZDh5bzh0WFYwN3Y1S1N1d3hsWnBlSjZvN0IxYzJjOXpWM1Zna1dwR3ljM2xXbkZ1MW1fRFJST2xJakFvZVoyWFE2OE5UdklkYVZyZ1RNSDQ0Q0hTWlpHQm9wUExRMjBidEU0WHBWVG1NUFZxZ0p3WGtaMVFQd3ptOVdxVEQ2RUsxNmdHTkkycHJaREpiU19HaUFhUWdKdkwwNy1hVl9JZkQ4Ty1aU2c5Nw?oc=5",
-     "source": "Mishcon de Reya LLP",
-     "amount_usd_m": 8.85,
-     "kind": "funding"
-    },
-    {
-     "date": "2026-04-02",
-     "title": "Lucida Medical raises £8.7m to power ‘same day’ cancer diagnosis",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVU9IUUxEajd1V2hfYjRsVFNQTzFXdFdlbDNVYzRLajc5eXdxZmY3bmJ0QVRIMnBhQWRtQWdFcy1tSXJBVjI0b2dBekw4RUtpYjhzTEc0ZnV6Zjg5WF9jTGVoUUJJMzRtWGUxQWdVUHZWcXFjS19IOWhWWFd5LXY3TERVR2NPbzNEZlUxcUlVNG9wUFQwek54NXpkTVhNZWVv?oc=5",
-     "source": "Cambridge Network",
-     "amount_usd_m": 8.7,
-     "kind": "funding"
-    }
-   ],
-   "reason": {
-    "kind": "funding",
-    "title": "Mishcon de Reya advises Lucida Medical on its £8.85 million Series A investment round to advance the development of life changing cancer technology",
-    "date": "2026-05-13",
-    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPYndGZVBseHplQlRLdDlmRFpESlo0SGFFNWJZZS0wUXR5ZlVFa3o5M0pXYWhmTk1jN1JEbnhYc2s3UXVUNEozRDhwTkFGVHJtOEI2VlVCMEFCdUtwZDh5bzh0WFYwN3Y1S1N1d3hsWnBlSjZvN0IxYzJjOXpWM1Zna1dwR3ljM2xXbkZ1MW1fRFJST2xJakFvZVoyWFE2OE5UdklkYVZyZ1RNSDQ0Q0hTWlpHQm9wUExRMjBidEU0WHBWVG1NUFZxZ0p3WGtaMVFQd3ptOVdxVEQ2RUsxNmdHTkkycHJaREpiU19HaUFhUWdKdkwwNy1hVl9JZkQ4Ty1aU2c5Nw?oc=5"
-   },
-   "people_count": 0,
-   "commercial_roles": [],
-   "board": "https://apply.workable.com/lucida",
-   "open_roles": 0,
-   "last_signal": "2026-07-16"
-  },
-  {
    "key": "labgenius",
    "name": "LabGenius",
    "hq": "London",
@@ -2515,6 +2539,44 @@
    "board": "",
    "open_roles": 0,
    "last_signal": "2026-06-19"
+  },
+  {
+   "key": "solstice",
+   "name": "Solstice",
+   "hq": "",
+   "segment": "Pharma data & AI software",
+   "model": "unknown",
+   "covenant": false,
+   "score": 39,
+   "parts": {
+    "team": 6,
+    "momentum": 10,
+    "fit": 19,
+    "uk": 4,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "date": "2026-05-28",
+     "title": "AI-native pharma marketing startup Solstice raises $21M to cut drug campaign timelines from 3 months to 10 days",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVjk5eGNOenBOVzB1aHg1azhldlRKV3h5SmsxN2hRY09nUEJIM0VmbG1zYU9sOU42VXJHWnEtWGtIaVFfd2hhS2lBNEVQeU5UYWVLSkV4c2xPdTlKdWxOZEVBb3VRWUhGYVFCVGY2eF9WWG1CSFFvajBISThkZFFYZnhTWlV5X09NbVFSaEhVSE9vNk9oeGE4Sk9MOVAyODBDZEt2YkNsNU1NZzlnbWoxalhDSXFHVUZVbmJiYmtUSjdlc0lHT1FVTTdWdTF3X0J4aHY4Vlh3?oc=5",
+     "source": "Tech Funding News",
+     "amount_usd_m": 21.0,
+     "kind": "funding"
+    }
+   ],
+   "reason": {
+    "kind": "funding",
+    "title": "AI-native pharma marketing startup Solstice raises $21M to cut drug campaign timelines from 3 months to 10 days",
+    "date": "2026-05-28",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVjk5eGNOenBOVzB1aHg1azhldlRKV3h5SmsxN2hRY09nUEJIM0VmbG1zYU9sOU42VXJHWnEtWGtIaVFfd2hhS2lBNEVQeU5UYWVLSkV4c2xPdTlKdWxOZEVBb3VRWUhGYVFCVGY2eF9WWG1CSFFvajBISThkZFFYZnhTWlV5X09NbVFSaEhVSE9vNk9oeGE4Sk9MOVAyODBDZEt2YkNsNU1NZzlnbWoxalhDSXFHVUZVbmJiYmtUSjdlc0lHT1FVTTdWdTF3X0J4aHY4Vlh3?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-05-28"
   },
   {
    "key": "healx",

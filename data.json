@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T23:10:24+00:00",
+ "generated_at": "2026-12-11T23:46:20+00:00",
  "companies": [
   {
    "name": "CodeRabbit",
@@ -74,7 +74,7 @@
    "auto": false,
    "horizon": "now",
    "why_now": "SDR/BDR open; route to AE not stated: ask on first contact",
-   "signal_age": 120
+   "signal_age": 121
   },
   {
    "name": "Dust",
@@ -618,7 +618,7 @@
      "url": "https://jobs.ashbyhq.com/langchain/7b54b0b9-703a-49f0-b927-98c43494b23a",
      "pay": "",
      "kind": "leader",
-     "new": true,
+     "new": false,
      "flags": [],
      "first_seen": "2026-11-03",
      "route": "none",
@@ -926,9 +926,9 @@
    "jobs": [
     {
      "title": "Enterprise Business Development Representative",
-     "location": "North America / United Kingdom / United States / Portugal / Brazil / Australia / Canada / ",
+     "location": "North America / United Kingdom / United States / Portugal / Australia / Canada / Remote",
      "url": "https://jobs.ashbyhq.com/sardine/d913dd28-070b-45c9-8ebf-20f0a2233ed6",
-     "pay": "$75K – $95K • Offers Equity • Offers Commission • Multiple Ranges | $75K – $95K • Offers Equity • Offers Commission | United States | Offers Equity | Offers Commission | $75K – $95K | CA$80K – CA$115K • Offers Equity • Offers Commission | Canada | CA$80K – CA$115K | R$225K – R$280K • Offers Equity • Offers Commission | Brazil | R$225K – R$280K | MX$645K – MX$830K • Offers Equity • Offers Commission | Mexico | MX$645K – MX$830K | £50K – £60K • Offers Equity • Offers Commission | United Kingdom | £50K – £60K | €44K – €53K • Offers Equity • Offers Commission | Portugal | €44K – €53K | A$100K – A$120K • Offers Equity • Offers Commission | Australia | A$100K – A$120K",
+     "pay": "$75K – $95K • Offers Equity • Offers Commission • Multiple Ranges | $75K – $95K • Offers Equity • Offers Commission | United States | Offers Equity | Offers Commission | $75K – $95K | CA$80K – CA$115K • Offers Equity • Offers Commission | Canada | CA$80K – CA$115K | MX$645K – MX$830K • Offers Equity • Offers Commission | Mexico | MX$645K – MX$830K | £50K – £60K • Offers Equity • Offers Commission | United Kingdom | £50K – £60K | €44K – €53K • Offers Equity • Offers Commission | Portugal | €44K – €53K | A$100K – A$120K • Offers Equity • Offers Commission | Australia | A$100K – A$120K",
      "kind": "sdr",
      "new": false,
      "flags": [],
@@ -1148,8 +1148,8 @@
    "source": "",
    "auto": false,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 25 days ago",
-   "signal_age": 25
+   "why_now": "UK / EMEA sales leader hire, 26 days ago",
+   "signal_age": 26
   },
   {
    "name": "incident.io",
@@ -1175,8 +1175,8 @@
    "source": "",
    "auto": true,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 56 days ago",
-   "signal_age": 56
+   "why_now": "UK / EMEA sales leader hire, 57 days ago",
+   "signal_age": 57
   },
   {
    "name": "Geordie AI",
@@ -1218,7 +1218,63 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 196
+   "signal_age": 197
+  },
+  {
+   "name": "Conduct",
+   "sector": "Other",
+   "score": 73,
+   "status": "Engage now",
+   "hiring": "Sales leader hiring",
+   "parts": {
+    "team": 20,
+    "pay": 20,
+    "industry": 8,
+    "timing": 23,
+    "path": 2
+   },
+   "jobs": [
+    {
+     "title": "Regional Director - Enterprise",
+     "location": "London, UK",
+     "url": "https://jobs.ashbyhq.com/conduct/ad1499a5-959e-45de-bedf-d0397a9865af",
+     "pay": "",
+     "kind": "leader",
+     "new": false,
+     "flags": [],
+     "first_seen": "2026-10-19",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": false
+    },
+    {
+     "title": "Enterprise Account Executive",
+     "location": "London, UK",
+     "url": "https://jobs.ashbyhq.com/conduct/dfac19f9-5e66-42cc-a8b7-716efa53a708",
+     "pay": "",
+     "kind": "ae",
+     "new": false,
+     "flags": [],
+     "first_seen": "2026-06-16",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": false
+    }
+   ],
+   "board": "https://jobs.ashbyhq.com/conduct",
+   "board_kind": "ashby",
+   "board_verified": false,
+   "signal": "London Startup Conduct Raises $100 Million at $1.35 Billion Valuation - Wisevoter",
+   "signal_date": "2026-12-10",
+   "signal_kind": "funding",
+   "note": "",
+   "source": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd21PS0plYzV5YlFpVFJXelROUU51SzRMZ3dFVktueWx1cFFsS0lfY0QtMTVDRVRyZW54Zzl1WGZXdzhKLTkzU1ZWeHNoZUkya1U2U3Y0TEN5UDZmbzRYYllZTHZkcWlnQm52a0VRa0NGMS1VOWhSdG5OWUhpYXBOSGkwaEw?oc=5",
+   "auto": true,
+   "horizon": "now",
+   "why_now": "Sales leader hiring",
+   "signal_age": 1
   },
   {
    "name": "Hiverge",
@@ -1260,7 +1316,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 7
+   "signal_age": 8
   },
   {
    "name": "CloudBees",
@@ -1333,7 +1389,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 28
+   "signal_age": 29
   },
   {
    "name": "ClickUp",
@@ -1392,7 +1448,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "Sales leader hiring",
-   "signal_age": 7
+   "signal_age": 8
   },
   {
    "name": "Cyera",
@@ -1419,7 +1475,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 154
+   "signal_age": 155
   },
   {
    "name": "Arondite",
@@ -1446,7 +1502,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 3
+   "signal_age": 4
   },
   {
    "name": "Valarian",
@@ -1473,7 +1529,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 150
+   "signal_age": 151
   },
   {
    "name": "Arrakis",
@@ -1500,7 +1556,34 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 139
+   "signal_age": 140
+  },
+  {
+   "name": "Onyx Security",
+   "sector": "Cybersecurity",
+   "score": 66,
+   "status": "Watch",
+   "hiring": "No UK sales roles seen",
+   "parts": {
+    "team": 20,
+    "pay": 6,
+    "industry": 20,
+    "timing": 18,
+    "path": 2
+   },
+   "jobs": [],
+   "board": "https://jobs.ashbyhq.com/onyx",
+   "board_kind": "ashby",
+   "board_verified": false,
+   "signal": "Onyx Security Expands in EMEA With London Headquarters and George Bonser as General Manager - Wisevoter",
+   "signal_date": "2026-12-10",
+   "signal_kind": "funding",
+   "note": "",
+   "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XYlVUNkdVRDIybGVxbWxUSjluejJuOUNlQUVxcUdXWVV0YzVwa1BPOTd6ZkRHT3NRdWwwWmtsZWJ5RTdrZ3puN1RkVmI2U01LaDdkUm5hN1dYZFQ5aWRUdTRFcWlXZElZS1BiRDRDSUdxWHlubGtLWldWWk4?oc=5",
+   "auto": true,
+   "horizon": "pipeline",
+   "why_now": "",
+   "signal_age": 1
   },
   {
    "name": "Fractile",
@@ -1527,7 +1610,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 23
+   "signal_age": 24
   },
   {
    "name": "Agon",
@@ -1554,7 +1637,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 17
+   "signal_age": 18
   },
   {
    "name": "Datology",
@@ -1581,7 +1664,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 3
+   "signal_age": 4
   },
   {
    "name": "Ankar",
@@ -1608,7 +1691,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 358
+   "signal_age": 359
   },
   {
    "name": "Model ML",
@@ -1635,7 +1718,34 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 23
+   "signal_age": 24
+  },
+  {
+   "name": "Capital Group",
+   "sector": "Dev tools",
+   "score": 63,
+   "status": "Watch",
+   "hiring": "No UK sales roles seen",
+   "parts": {
+    "team": 8,
+    "pay": 13,
+    "industry": 17,
+    "timing": 23,
+    "path": 2
+   },
+   "jobs": [],
+   "board": "https://apply.workable.com/capitalgroup",
+   "board_kind": "workable",
+   "board_verified": false,
+   "signal": "Capital Group hires BlackRock director to lead ETF specialism in Europe - ETF Stream",
+   "signal_date": "2026-12-09",
+   "signal_kind": "leader",
+   "note": "",
+   "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRUJSbXFaR3UxalRMZ2I1YVJHMEg3OXBBRkR3V2xKVnhoRnpiTGVvV3dDV3VjSXpnWnJFTXZGV3hpcVpXS2pVUkxKaFNuNFNVZHJBMDhna0FpZ3VSYjVXbkdwU1dSY0JFcmw0NEd2dEFqc05LdnFuNHdZM3lHUWY5ejZtUk5fUUZXVDRoQ2ZfeGtRWXc1Z1hlLW85QjJJZjJsRWpKRWJ3Rm82UQ?oc=5",
+   "auto": true,
+   "horizon": "pipeline",
+   "why_now": "",
+   "signal_age": 2
   },
   {
    "name": "Arrive",
@@ -1662,7 +1772,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 22
+   "signal_age": 23
   },
   {
    "name": "FTV Capital",
@@ -1689,7 +1799,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 2
+   "signal_age": 3
   },
   {
    "name": "Mindgard",
@@ -1716,7 +1826,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 120
+   "signal_age": 121
   },
   {
    "name": "Gradient Labs",
@@ -1743,7 +1853,7 @@
    "auto": false,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 192
+   "signal_age": 193
   },
   {
    "name": "Tracebit",
@@ -1787,68 +1897,57 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 268
+   "signal_age": 269
   }
  ],
  "spotted": [
   {
-   "name": "Conduct",
-   "score": 68,
+   "name": "Tesco Whoosh Data Breach",
+   "score": 54,
    "kind": "funding",
-   "title": "London Startup Conduct Raises $100 Million at $1.35 Billion Valuation - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd21PS0plYzV5YlFpVFJXelROUU51SzRMZ3dFVktueWx1cFFsS0lfY0QtMTVDRVRyZW54Zzl1WGZXdzhKLTkzU1ZWeHNoZUkya1U2U3Y0TEN5UDZmbzRYYllZTHZkcWlnQm52a0VRa0NGMS1VOWhSdG5OWUhpYXBOSGkwaEw?oc=5",
-   "published": "2026-12-10",
-   "source": "Wisevoter",
-   "sector": "Other",
-   "covenant": false,
-   "tracked": true
-  },
-  {
-   "name": "Onyx Security",
-   "score": 66,
-   "kind": "funding",
-   "title": "Onyx Security Expands in EMEA With London Headquarters and George Bonser as General Manager - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XYlVUNkdVRDIybGVxbWxUSjluejJuOUNlQUVxcUdXWVV0YzVwa1BPOTd6ZkRHT3NRdWwwWmtsZWJ5RTdrZ3puN1RkVmI2U01LaDdkUm5hN1dYZFQ5aWRUdTRFcWlXZElZS1BiRDRDSUdxWHlubGtLWldWWk4?oc=5",
-   "published": "2026-12-10",
-   "source": "Wisevoter",
+   "title": "Tesco Whoosh Data Breach Raises Fresh Questions Over Customer Privacy and Third-Party Delivery Security - International Business Times UK",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdHEzcFQtWHhTWmZfZ2hvajJkVnEwREFVSC12ZmVQZjZkVVhsMWF5b0xEc1hnQU4tTlBvS05LT2pCWGZzWGljMDJoTWM2angzZEZodU9CdXZ2Y1BHSGJlM2RIZGROV2FadjdYUndlWWNWcFhIcVZ1aGpFZVAyNHY5b1NvbTRsQQ?oc=5",
+   "published": "2026-12-11",
+   "source": "International Business Times UK",
    "sector": "Cybersecurity",
    "covenant": false,
-   "tracked": true
+   "tracked": false
   },
   {
-   "name": "Capital Group",
-   "score": 63,
-   "kind": "leader",
-   "title": "Capital Group hires BlackRock director to lead ETF specialism in Europe - ETF Stream",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRUJSbXFaR3UxalRMZ2I1YVJHMEg3OXBBRkR3V2xKVnhoRnpiTGVvV3dDV3VjSXpnWnJFTXZGV3hpcVpXS2pVUkxKaFNuNFNVZHJBMDhna0FpZ3VSYjVXbkdwU1dSY0JFcmw0NEd2dEFqc05LdnFuNHdZM3lHUWY5ejZtUk5fUUZXVDRoQ2ZfeGtRWXc1Z1hlLW85QjJJZjJsRWpKRWJ3Rm82UQ?oc=5",
-   "published": "2026-12-09",
-   "source": "ETF Stream",
-   "sector": "Dev tools",
-   "covenant": false,
-   "tracked": true
-  },
-  {
-   "name": "Park Place",
-   "score": 51,
-   "kind": "expansion",
-   "title": "Park Place opens new EMEA headquarters in London - ChannelLife UK",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc3lZcWk3bjhUVTB1VDFsbzRrUWNyS214U3F0ZnEtR3pQU0Ezd1Ayb3VNZmJfalBLRzN1YWZ4emR0ZXZKY1VRbExHdjRUVkdRY0NsMGpmdVpOaHU0djhhdktRNkE3VTRFMzVGU2VaaXl3cmZIbTluNDJiTkpiZWx1OFpGcVhVMDg?oc=5",
-   "published": "2026-12-09",
-   "source": "ChannelLife UK",
-   "sector": "Other",
+   "name": "Passport Data Leak",
+   "score": 54,
+   "kind": "funding",
+   "title": "Passport Data Leak Raises UK Security Concerns After Immigration System Breaches - The Daily Dazzling Dawn",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVFA1alhrdGx5ZS1qU1YxSXc5eDYxbW1abmtvMy1peE13emhMbDJteHVkNTBzbWV3N1VUOThQNE9UcGE2S09mS0ZCdnh4RU94WlVMVm5TY04wd2xrTDlSZHh1M2VCWU5MblRwVW9xRENCSGxMNERyX3ZqUFRJUWVlTFVObW14cWFlaER0X1NDNzVhUWpGTnh3NVZrN2xHQXdvaXUyeDJnNGZYdGtvMkNkWjFOTUFCbHFjaXFpZUx0OXE?oc=5",
+   "published": "2026-12-11",
+   "source": "The Daily Dazzling Dawn",
+   "sector": "Cybersecurity",
    "covenant": false,
    "tracked": false
   }
  ],
  "pipeline": [
   {
-   "company": "Conduct",
+   "company": "Tesco Whoosh Data Breach",
    "kind": "funding",
-   "date": "2026-12-10",
-   "title": "London Startup Conduct Raises $100 Million at $1.35 Billion Valuation - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd21PS0plYzV5YlFpVFJXelROUU51SzRMZ3dFVktueWx1cFFsS0lfY0QtMTVDRVRyZW54Zzl1WGZXdzhKLTkzU1ZWeHNoZUkya1U2U3Y0TEN5UDZmbzRYYllZTHZkcWlnQm52a0VRa0NGMS1VOWhSdG5OWUhpYXBOSGkwaEw?oc=5",
-   "score": 68,
-   "sector": "Other",
+   "date": "2026-12-11",
+   "title": "Tesco Whoosh Data Breach Raises Fresh Questions Over Customer Privacy and Third-Party Delivery Security - International Business Times UK",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdHEzcFQtWHhTWmZfZ2hvajJkVnEwREFVSC12ZmVQZjZkVVhsMWF5b0xEc1hnQU4tTlBvS05LT2pCWGZzWGljMDJoTWM2angzZEZodU9CdXZ2Y1BHSGJlM2RIZGROV2FadjdYUndlWWNWcFhIcVZ1aGpFZVAyNHY5b1NvbTRsQQ?oc=5",
+   "score": 54,
+   "sector": "Cybersecurity",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
+  {
+   "company": "Passport Data Leak",
+   "kind": "funding",
+   "date": "2026-12-11",
+   "title": "Passport Data Leak Raises UK Security Concerns After Immigration System Breaches - The Daily Dazzling Dawn",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVFA1alhrdGx5ZS1qU1YxSXc5eDYxbW1abmtvMy1peE13emhMbDJteHVkNTBzbWV3N1VUOThQNE9UcGE2S09mS0ZCdnh4RU94WlVMVm5TY04wd2xrTDlSZHh1M2VCWU5MblRwVW9xRENCSGxMNERyX3ZqUFRJUWVlTFVObW14cWFlaER0X1NDNzVhUWpGTnh3NVZrN2xHQXdvaXUyeDJnNGZYdGtvMkNkWjFOTUFCbHFjaXFpZUx0OXE?oc=5",
+   "score": 54,
+   "sector": "Cybersecurity",
    "tracked": false,
    "hiring": "",
    "board": "",
@@ -1862,20 +1961,20 @@
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XYlVUNkdVRDIybGVxbWxUSjluejJuOUNlQUVxcUdXWVV0YzVwa1BPOTd6ZkRHT3NRdWwwWmtsZWJ5RTdrZ3puN1RkVmI2U01LaDdkUm5hN1dYZFQ5aWRUdTRFcWlXZElZS1BiRDRDSUdxWHlubGtLWldWWk4?oc=5",
    "score": 66,
    "sector": "Cybersecurity",
-   "tracked": false,
-   "hiring": "",
-   "board": "",
+   "tracked": true,
+   "hiring": "No UK sales roles seen",
+   "board": "https://jobs.ashbyhq.com/onyx",
    "covenant": false
   },
   {
-   "company": "Park Place",
-   "kind": "expansion",
-   "date": "2026-12-09",
-   "title": "Park Place opens new EMEA headquarters in London - IT Brief UK",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdmRZZ1RnaTdyTnJuVXlub3IwMFh2WEVsNGloLU5xem5mMkNOQk9xa1FkUk9WVFBVdks1d0NzZEhjT3NVR0N4bmo4UHZieS1HZi10U1I1cjhkdDdJbDBYRDZFOWs2TlJJenZsb082TnA0eVV0NTM0UnJnbGJnZl83Sl93?oc=5",
-   "score": 51,
+   "company": "Conduct",
+   "kind": "funding",
+   "date": "2026-12-10",
+   "title": "London Startup Conduct Raises $100 Million at $1.35 Billion Valuation - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd21PS0plYzV5YlFpVFJXelROUU51SzRMZ3dFVktueWx1cFFsS0lfY0QtMTVDRVRyZW54Zzl1WGZXdzhKLTkzU1ZWeHNoZUkya1U2U3Y0TEN5UDZmbzRYYllZTHZkcWlnQm52a0VRa0NGMS1VOWhSdG5OWUhpYXBOSGkwaEw?oc=5",
+   "score": 68,
    "sector": "Other",
-   "tracked": false,
+   "tracked": true,
    "hiring": "",
    "board": "",
    "covenant": false
@@ -1888,6 +1987,19 @@
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRUJSbXFaR3UxalRMZ2I1YVJHMEg3OXBBRkR3V2xKVnhoRnpiTGVvV3dDV3VjSXpnWnJFTXZGV3hpcVpXS2pVUkxKaFNuNFNVZHJBMDhna0FpZ3VSYjVXbkdwU1dSY0JFcmw0NEd2dEFqc05LdnFuNHdZM3lHUWY5ejZtUk5fUUZXVDRoQ2ZfeGtRWXc1Z1hlLW85QjJJZjJsRWpKRWJ3Rm82UQ?oc=5",
    "score": 63,
    "sector": "Dev tools",
+   "tracked": true,
+   "hiring": "No UK sales roles seen",
+   "board": "https://apply.workable.com/capitalgroup",
+   "covenant": false
+  },
+  {
+   "company": "Park Place",
+   "kind": "expansion",
+   "date": "2026-12-09",
+   "title": "Park Place opens new EMEA headquarters in London - IT Brief UK",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdmRZZ1RnaTdyTnJuVXlub3IwMFh2WEVsNGloLU5xem5mMkNOQk9xa1FkUk9WVFBVdks1d0NzZEhjT3NVR0N4bmo4UHZieS1HZi10U1I1cjhkdDdJbDBYRDZFOWs2TlJJenZsb082TnA0eVV0NTM0UnJnbGJnZl83Sl93?oc=5",
+   "score": 51,
+   "sector": "Other",
    "tracked": false,
    "hiring": "",
    "board": "",
