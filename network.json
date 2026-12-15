@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T23:48:00+00:00",
+ "generated_at": "2026-12-15T02:16:32+00:00",
  "companies": [
   {
    "key": "boltz",
@@ -143,6 +143,14 @@
      "source": "BioProcess International",
      "amount_usd_m": null,
      "kind": "news"
+    },
+    {
+     "date": "2026-06-11",
+     "title": "Sygnature Discovery partners with DaltonTx to enhance AI-driven drug discovery capabilities",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZWxrWkVDZzcyWnBKS25MdEJEUDh3d01uLUQ5enhGOHJxTTMxNnZZbEFqWUM2el9QUzFXZ1NMNHJ2SUF2QzRmVkF4Z3l6alBtV1JMNVRxeFhiLTJwd2o3NXEyU1Y2LWhyeFFMSWdWNTlvcV93enlxT3R2WFdVVDFTbnlpcGVydm01VmdTNUtDUTdzRU5nbGtRZnFHZ3NoNk9YWWt2ZUx4bThSdkZBX3JSY01EVmdwNXB1cG1iWnNuaUhDSU9yZWtMVk9SaVI2c2NEZndPb0lkZDhEMEHSAeIBQVVfeXFMTWVNaGR4YTIwT0E5NU9LaG5CdTZNbmwtckVjbjRaaHV0RDhxQnNaUXVscmdCUm82NGRwTDFQTElIclVrSG1PZDJzNG82Q3RvMF8yZTlxMF9zOFJVejg3MVFGNnI0Mmt1R2hmMUIyZEdHVnl1N2dlc1hLa3VQMTVGa0FsOW96a243V2ZyTzZ0YjFQYWRKVlFpakVqRVNPOUc4TW93Z0NIak1PaUlHWkM5X0w1a2F6d1hoR2FyMklJaFdUWWc5Q0tCRExvQlVjUHp1azhRSXdNaGM5ZUVvZTRnZFV5UQ?oc=5",
+     "source": "Indian Pharma Post",
+     "amount_usd_m": null,
+     "kind": "partnership"
     },
     {
      "date": "2026-06-04",
@@ -290,14 +298,6 @@
      "source": "Medical Dialogues",
      "amount_usd_m": null,
      "kind": "news"
-    },
-    {
-     "date": "2025-11-07",
-     "title": "How LG H&H Will Achieve True Personalization: Visual AI to Reveal Inherent and Health-related Aging and Biomarkers",
-     "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOd0RDNWVTdlk3VHpSN2NqRUI3MkNDcEFob1d4XzAwTWlaUDVFM0hPcVdIM1ZwRzlUNHJWYzJJZkJmaU9YNDF0V2ZGenk3RFI0SWNfbUxOMF9kQmFXVExzbzlZWFFpNG9EVjdDSWVFVk5IVUNlRjhRMW9vU3VMMHBvRnk1Sm9pSExfOGpIcnRoc0Q2dEhqT0xuVjlkY00zY3U0UWFIUllFNVBKX1hHM0hRaXgteEhpbndCaGYySU1BSUhDTllhN2VOemw0bDlNUDVNU3hOVmZSUkFLaWRkdGw1d0ZrMEhZV3J1dVJXU3doWkxEWXNsUTVic2VKTUNHVWRkWDAzSFU4QWx1N1h4Rk90dVNDczk3bWxm?oc=5",
-     "source": "Cosmetics & Toiletries",
-     "amount_usd_m": null,
-     "kind": "news"
     }
    ],
    "reason": {
@@ -309,7 +309,7 @@
    "people_count": 4,
    "commercial_roles": [],
    "board": "https://jobs.ashbyhq.com/inherent",
-   "open_roles": 5,
+   "open_roles": 0,
    "last_signal": "2026-12-10"
   },
   {
@@ -348,7 +348,7 @@
    "reason": {
     "kind": "hiring",
     "title": "Hiring commercial roles in the UK/Europe: (Senior) Account Executive, Business Development Associate",
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "link": "https://apply.workable.com/helical"
    },
    "people_count": 0,
@@ -497,7 +497,7 @@
     }
    ],
    "board": "https://job-boards.greenhouse.io/isomorphiclabs",
-   "open_roles": 41,
+   "open_roles": 37,
    "last_signal": "2026-12-07"
   },
   {
@@ -888,10 +888,10 @@
    "seeded": true,
    "signals": [
     {
-     "date": "2026-12-10",
-     "title": "From AI Discovery to Drug Candidate with Enveda, Basecamp Research and True Ventures",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNEYwT0kxZnk4VFJfSHFWOFlnRVdDVUYwTFRXTHgwcGpHb2dqWEQ2NnluV0YyUGRFUlNZbWdUVnpuWFMyVUQzcmNsei1QaWwzcVlfdFRFZUJna0pvUFpoVEdNeTRnd0RqZlhTZVBZbUNvMWdHREt6ajNmQk5UaUtnX3lMZk9jYXd1OXRTbDBfUDliSjA4R1ZGU08xSEhvcUlSZVFtVHpwcGluVFphcC13d0JBcWUyY1h0cEpmSm56eG5wNENrdHZVZDA0aTE2d3Vkb2Y3N09NN0lwU2tzcGNTZXRhQWNNT1Zhd0M4?oc=5",
-     "source": "Superpower Daily",
+     "date": "2026-12-14",
+     "title": "Basecamp Research Is Building the Trillion Gene Atlas with NVIDIA",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOUlGQjJ4QzMyMW9yMElvT3lVaVZXNHFpV0pwMHpIN1BJZXZ4eFVXc3RzU1liQTZtUTdLLWFpUVE5Wm1laG9zUkVwSVFKTHZvQkRTTjZTY3ZwbzNfeUstZGpjX3FVWFRkdDhXeEFNNUtmMHQ2NE10VlRSa2FSdlZsdzMyalluc2dScnVTX0lyaFc4Zl9vampHUjktMWRiT2Zhb2dVUA?oc=5",
+     "source": "Astrobiology Web",
      "amount_usd_m": null,
      "kind": "news"
     },
@@ -994,7 +994,7 @@
    "commercial_roles": [],
    "board": "https://jobs.ashbyhq.com/basecamp-research",
    "open_roles": 10,
-   "last_signal": "2026-12-10"
+   "last_signal": "2026-12-14"
   },
   {
    "key": "latentlabs",
@@ -1078,10 +1078,10 @@
     }
    ],
    "reason": {
-    "kind": "news",
-    "title": "Dispatches from Jefferies: Latent Labs on AI, Relay’s PI3Kα ambitions and Biohaven’s protein degrader approach",
-    "date": "2026-11-18",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVGVNV081Y1dRNlVoUGdSNUI3U1hBb2xlUnRUMk1ZUnFYM2ZlU2dCdmsxYnI3SV9Sbjh2MGJfMHRxOWdhTTFpUFFUVjRheDNxSXhQSXRSM2xENnVOUnY1d1VKUExkdkg3OC1wQWNGNDVrTlBfZzlsWEtpQllQdDVic1BfcVdZaUFjTk5fOU9wVzhNZUxfM0djcVVqbE5GVlJxejIyaHNRV19kY3JBLWZJWHltVnNEMV9IYXNFakJfR09xMDRPa2RZYmdyZVdWLVM1?oc=5"
+    "kind": "partnership",
+    "title": "Latent Labs unveils Latent-X3, signs AbbVie antibody pact",
+    "date": "2026-12-11",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbWdOOWl4NDgyYWQxclVCT09fMDJucUd3NlM5VkhSUGV4WHpOVl9WdFFSNDdTUUVEOENZRFlaWlBTWHBNVlBpQ3RTelhOdTctMzFMb0FZRS00UHhTMmxNcWU3WjRwRGRZRmZVN1pMTzBwUXg1YUhaNFM4U250ZzB6NEZCZkt6VlB5eG5N?oc=5"
    },
    "people_count": 1,
    "commercial_roles": [],
@@ -1286,20 +1286,20 @@
    "seeded": true,
    "signals": [
     {
+     "date": "2026-12-13",
+     "title": "Causaly and Springer Nature sign full-text licensing agreement for AI research",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMVdaMDRuMTRLQ18zZEZMV2VJb0ZXUlNYVDlqSUxLRHNlOWl3N3FieDJwOEFtSnBXM0VlRVI1UGltcEIxN2FQSFFFRFo4VlEteVJTWkV0QnpMQkJlRmlrS3NmZnVXQ2pDWEp1TzlCVzNGT0FqNlk4dnlqUXYzaFV0aEN2UHVrbmJhT05fdExR?oc=5",
+     "source": "CASRAI",
+     "amount_usd_m": null,
+     "kind": "partnership"
+    },
+    {
      "date": "2026-12-08",
      "title": "Causaly adds full text from more than 600 Springer Nature journals to its life sciences AI agents",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQckpxVXRtNXJrbnRGQTB1bnhlaHpOSHlyWEl3UEtsbHRyamxma2pxVE81c0lFSWVKaVZ2NjBNTzA0QzZINXIySW41QXNBUmxVcjBYczhJX19lYkxsa21tbnAtMkZNcm9GUUF1cVFGRUcwcXItYWR2V25iOHRFc0h0UWZGbVFBY0c2YTJvMm9tUmJDQ25xY0NBLXF5UGtrQXRQVEo4T0VtYzU2b2dfb2NHMjJ3?oc=5",
      "source": "RuntimeWire",
      "amount_usd_m": null,
      "kind": "news"
-    },
-    {
-     "date": "2026-12-08",
-     "title": "Causaly Announces Agreement with Springer Nature, Bringing World-leading Research into Its Agentic AI Platform",
-     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPOW1NWlkwMVhBdlJTQmx3d0tPWFpyYU5oY3hrNFc5OTFIcV9UV1VfZDR3bmVyZ1RIZ3VXaW1mdVFOaTFTYnFwRjUzYUFfTFgwbEcxanZvWWpiS3FoOUw1YVlPYWxDUEVYbEVweEtDNm9fZ3huREh2aEk0dnROMlpVOV9zNjBMdG1hSFpxcmlkQ3d2YlFBSXpnUnpjNGRIQjlZbFdtM2VpcHdBRlhadFFUVVQ1OU9falp5aGkyZU1LV2JFY3ZkNS00TENUa0RWazNXTkN3OW1Tb1FLYmhHRWFrUWFKTkwyQnZNcm5lWThUaEcyaW9FcjdzWUFnaw?oc=5",
-     "source": "PR Newswire UK",
-     "amount_usd_m": null,
-     "kind": "partnership"
     },
     {
      "date": "2026-11-12",
@@ -1334,6 +1334,14 @@
      "kind": "partnership"
     },
     {
+     "date": "2026-07-29",
+     "title": "Causaly and Sage Bring Full-Text Scientific Literature into AI-Powered Drug Discovery Research",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPU01OSGZxRXV4cnI1VlRIM25yN3k2dkQxOXYxREtFS25pc0ppUFlYN2VhR09kdFNZTy0zUWJPVmNSMHhvLU9Va0taUjdDQldUWlhmZzhfX1R5ZU9NS3IxZE41MWpTYWdnaXQtX1BTamhXeW5jNWFHMTd4RWItM2h1bUdsWjB2el9uUUc2OHREOHJNODR1bjB6di1TNkhKLVdiQ1FLUXlGalN5M3IxbWxyU0pCMDdWb21RRHg2amxPMkVKQzMxN3BfVFQ1U3U3VWxwM1BCVFBTQkVORWNtRlZNUG5HZG4?oc=5",
+     "source": "PR Newswire",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
      "date": "2026-06-10",
      "title": "Causaly and Microsoft target one of drug discovery's most expensive decisions: which target to pursue",
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV3RHQ0xDVXEzVDhjSXRIeFhiNGxfQWpnZXlZN0dGdFhWYWhGNVBJSmRnS1JBajFtMEFTV2hEWEpsbGYyRk51SjljbC10UUlyVnVDSkNRQlpHN003RV9xSWxQRW9BWVdwakVLRWpuUXU1Smt5Q1FEWmxFQzlMM2lmWVctUEwxT0R3UWZtWEIwZF80NmtzWFpiaS14SHVYLVN4ek1VS2VwM1hlZnNFVVZiVll2a3RPUGlpMGc0OXRIY2YtZw?oc=5",
@@ -1359,9 +1367,9 @@
    ],
    "reason": {
     "kind": "partnership",
-    "title": "Causaly Announces Agreement with Springer Nature, Bringing World-leading Research into Its Agentic AI Platform",
-    "date": "2026-12-08",
-    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPOW1NWlkwMVhBdlJTQmx3d0tPWFpyYU5oY3hrNFc5OTFIcV9UV1VfZDR3bmVyZ1RIZ3VXaW1mdVFOaTFTYnFwRjUzYUFfTFgwbEcxanZvWWpiS3FoOUw1YVlPYWxDUEVYbEVweEtDNm9fZ3huREh2aEk0dnROMlpVOV9zNjBMdG1hSFpxcmlkQ3d2YlFBSXpnUnpjNGRIQjlZbFdtM2VpcHdBRlhadFFUVVQ1OU9falp5aGkyZU1LV2JFY3ZkNS00TENUa0RWazNXTkN3OW1Tb1FLYmhHRWFrUWFKTkwyQnZNcm5lWThUaEcyaW9FcjdzWUFnaw?oc=5"
+    "title": "Causaly and Springer Nature sign full-text licensing agreement for AI research",
+    "date": "2026-12-13",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMVdaMDRuMTRLQ18zZEZMV2VJb0ZXUlNYVDlqSUxLRHNlOWl3N3FieDJwOEFtSnBXM0VlRVI1UGltcEIxN2FQSFFFRFo4VlEteVJTWkV0QnpMQkJlRmlrS3NmZnVXQ2pDWEp1TzlCVzNGT0FqNlk4dnlqUXYzaFV0aEN2UHVrbmJhT05fdExR?oc=5"
    },
    "people_count": 0,
    "commercial_roles": [
@@ -1373,7 +1381,7 @@
    ],
    "board": "https://jobs.ashbyhq.com/causaly",
    "open_roles": 12,
-   "last_signal": "2026-12-08"
+   "last_signal": "2026-12-13"
   },
   {
    "key": "relationtherapeutics",
@@ -1614,7 +1622,7 @@
    "people_count": 1,
    "commercial_roles": [],
    "board": "https://apply.workable.com/qureight",
-   "open_roles": 4,
+   "open_roles": 2,
    "last_signal": "2026-12-03"
   },
   {
@@ -1661,60 +1669,6 @@
    "board": "https://apply.workable.com/bitfount",
    "open_roles": 0,
    "last_signal": "2026-10-08"
-  },
-  {
-   "key": "perspectum",
-   "name": "Perspectum",
-   "hq": "Oxford",
-   "segment": "Imaging & diagnostics AI",
-   "model": "sells_to_pharma",
-   "covenant": true,
-   "score": 53,
-   "parts": {
-    "team": 13,
-    "momentum": 10,
-    "fit": 18,
-    "uk": 12,
-    "reach": 0
-   },
-   "seeded": true,
-   "signals": [
-    {
-     "date": "2026-09-15",
-     "title": "Perspectum Appoints Warren Cresswell CEO to Lead Precision Health Growth",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdFRZYnRuYVltUk9FYTBVczZHVmxReGtzR3NvdDVLYm8td2hHVXd2TlhLcm13WjJTVUx0YTN0aERKY1VZT3ZBWmpCZ0hUZzlSVjJqdURfc2pVcXgzSGJXUDZQbi11QU9wcmx1aEZTaUV5aXdfWGUtNlVfMW1DZmpscmNtS0RhYUQtNjdPWHJWR2FrYVQ1bFVYeTNWYzRhYXpZY0REcW01Z3o4X1N4LTJVXw?oc=5",
-     "source": "citybiz",
-     "amount_usd_m": null,
-     "kind": "hire"
-    },
-    {
-     "date": "2026-01-05",
-     "title": "Perspectum and Avant Santé Announce Strategic Partnership to Strengthen Quantitative Imaging for Metabolic and Liver Research in Mexico and Latin America",
-     "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQSWlhd1puYjRCYkhIS2t3SmRiZmZtVWhMb1M3NXdGa1lQSWhOdXdPbTM3WEJZQVlSYm1VdUJNQkxrdjJOdW9PcWpialBCbkY4dElsU0JZVlpmTlUxeW9meVFQUWRwMFVJeWltOTFWcGYwNURlWHBkSGd1bkJ1d0JJSE1fdnFZd3VKalpFaWI3NVBqZTN2XzFuZTRhemRoalRPT1RuVV9jNHBYR2lucktOOWdGeUd5eGtycERSdGdXUTlqWmNwYVl0Slh2RDM1MUVDQ2Z3UmtERENBVVFMTW9lVUptWDRVeVBwRjhyb2dPc0R0RXhkeTFiaEdpX21VMlRfb01nM0FoUmxqWDhiQWpZNUpkM0dxR05wTnVnRXZqcld5ODgzYWVCVlpCU3B4aTdTMWh3?oc=5",
-     "source": "Business Wire",
-     "amount_usd_m": null,
-     "kind": "partnership"
-    },
-    {
-     "date": "2025-12-02",
-     "title": "Perspectum and InHealth Announce National Diagnostics Partnership to Boost Oxford CDC Capacity and Widen Access to Advanced MRI Across the UK",
-     "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNbkpjNkNkWTFNZE1jZXIzU21UaGJUZnVtQTlqelJlbERkNS1kR0tkQW1XcmNMQ2k0aEVobElENk5zVURQeWJLcGFaQ3g4OUllcjJaN080cXlBSXQwUVNnaHNkU3FKYkF6UEVqZGFkdlBhUXBJcWNNRF9fWjN4R0xfakRWY05HR0R4Z0YtVFZoMTQyQmU4ek5sMkpBY0Y3a0dPYklNelBGNWx4MHozMTh1bElGcDQ5RHdQZWhKeFN4aTQ5b3Y2dXoxY01jd09VTllXVEhUUkU5T2V1ZkZBTTFaeVh5QWVPQllTM1FoMWp6dTZObHl3NE95RkdZWUg3TGFsMm1GX2lzaTI1dHIzLXdSdDRTYm9GZXpxWlRoWXNCYnB4QW5H?oc=5",
-     "source": "Business Wire",
-     "amount_usd_m": null,
-     "kind": "partnership"
-    }
-   ],
-   "reason": {
-    "kind": "hire",
-    "title": "Perspectum Appoints Warren Cresswell CEO to Lead Precision Health Growth",
-    "date": "2026-09-15",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdFRZYnRuYVltUk9FYTBVczZHVmxReGtzR3NvdDVLYm8td2hHVXd2TlhLcm13WjJTVUx0YTN0aERKY1VZT3ZBWmpCZ0hUZzlSVjJqdURfc2pVcXgzSGJXUDZQbi11QU9wcmx1aEZTaUV5aXdfWGUtNlVfMW1DZmpscmNtS0RhYUQtNjdPWHJWR2FrYVQ1bFVYeTNWYzRhYXpZY0REcW01Z3o4X1N4LTJVXw?oc=5"
-   },
-   "people_count": 0,
-   "commercial_roles": [],
-   "board": "",
-   "open_roles": 0,
-   "last_signal": "2026-09-15"
   },
   {
    "key": "cradle",
@@ -1835,6 +1789,60 @@
    "last_signal": "2026-11-19"
   },
   {
+   "key": "perspectum",
+   "name": "Perspectum",
+   "hq": "Oxford",
+   "segment": "Imaging & diagnostics AI",
+   "model": "sells_to_pharma",
+   "covenant": true,
+   "score": 51,
+   "parts": {
+    "team": 13,
+    "momentum": 8,
+    "fit": 18,
+    "uk": 12,
+    "reach": 0
+   },
+   "seeded": true,
+   "signals": [
+    {
+     "date": "2026-09-15",
+     "title": "Perspectum Appoints Warren Cresswell CEO to Lead Precision Health Growth",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdFRZYnRuYVltUk9FYTBVczZHVmxReGtzR3NvdDVLYm8td2hHVXd2TlhLcm13WjJTVUx0YTN0aERKY1VZT3ZBWmpCZ0hUZzlSVjJqdURfc2pVcXgzSGJXUDZQbi11QU9wcmx1aEZTaUV5aXdfWGUtNlVfMW1DZmpscmNtS0RhYUQtNjdPWHJWR2FrYVQ1bFVYeTNWYzRhYXpZY0REcW01Z3o4X1N4LTJVXw?oc=5",
+     "source": "citybiz",
+     "amount_usd_m": null,
+     "kind": "hire"
+    },
+    {
+     "date": "2026-01-05",
+     "title": "Perspectum and Avant Santé Announce Strategic Partnership to Strengthen Quantitative Imaging for Metabolic and Liver Research in Mexico and Latin America",
+     "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQSWlhd1puYjRCYkhIS2t3SmRiZmZtVWhMb1M3NXdGa1lQSWhOdXdPbTM3WEJZQVlSYm1VdUJNQkxrdjJOdW9PcWpialBCbkY4dElsU0JZVlpmTlUxeW9meVFQUWRwMFVJeWltOTFWcGYwNURlWHBkSGd1bkJ1d0JJSE1fdnFZd3VKalpFaWI3NVBqZTN2XzFuZTRhemRoalRPT1RuVV9jNHBYR2lucktOOWdGeUd5eGtycERSdGdXUTlqWmNwYVl0Slh2RDM1MUVDQ2Z3UmtERENBVVFMTW9lVUptWDRVeVBwRjhyb2dPc0R0RXhkeTFiaEdpX21VMlRfb01nM0FoUmxqWDhiQWpZNUpkM0dxR05wTnVnRXZqcld5ODgzYWVCVlpCU3B4aTdTMWh3?oc=5",
+     "source": "Business Wire",
+     "amount_usd_m": null,
+     "kind": "partnership"
+    },
+    {
+     "date": "2025-12-02",
+     "title": "Perspectum and InHealth Announce National Diagnostics Partnership to Boost Oxford CDC Capacity and Widen Access to Advanced MRI Across the UK",
+     "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNbkpjNkNkWTFNZE1jZXIzU21UaGJUZnVtQTlqelJlbERkNS1kR0tkQW1XcmNMQ2k0aEVobElENk5zVURQeWJLcGFaQ3g4OUllcjJaN080cXlBSXQwUVNnaHNkU3FKYkF6UEVqZGFkdlBhUXBJcWNNRF9fWjN4R0xfakRWY05HR0R4Z0YtVFZoMTQyQmU4ek5sMkpBY0Y3a0dPYklNelBGNWx4MHozMTh1bElGcDQ5RHdQZWhKeFN4aTQ5b3Y2dXoxY01jd09VTllXVEhUUkU5T2V1ZkZBTTFaeVh5QWVPQllTM1FoMWp6dTZObHl3NE95RkdZWUg3TGFsMm1GX2lzaTI1dHIzLXdSdDRTYm9GZXpxWlRoWXNCYnB4QW5H?oc=5",
+     "source": "Business Wire",
+     "amount_usd_m": null,
+     "kind": "partnership"
+    }
+   ],
+   "reason": {
+    "kind": "hire",
+    "title": "Perspectum Appoints Warren Cresswell CEO to Lead Precision Health Growth",
+    "date": "2026-09-15",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdFRZYnRuYVltUk9FYTBVczZHVmxReGtzR3NvdDVLYm8td2hHVXd2TlhLcm13WjJTVUx0YTN0aERKY1VZT3ZBWmpCZ0hUZzlSVjJqdURfc2pVcXgzSGJXUDZQbi11QU9wcmx1aEZTaUV5aXdfWGUtNlVfMW1DZmpscmNtS0RhYUQtNjdPWHJWR2FrYVQ1bFVYeTNWYzRhYXpZY0REcW01Z3o4X1N4LTJVXw?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-09-15"
+  },
+  {
    "key": "cnbio",
    "name": "CN Bio",
    "hq": "Cambridge",
@@ -1860,11 +1868,11 @@
      "kind": "news"
     },
     {
-     "date": "2026-08-16",
-     "title": "CN Bio receives £180k to develop alternative to animal pharmacokinetic studies",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVUFHTEpfUDR3amg5SkNSQTlWel93bHotX3JzQjU2WWRsX2NmUDNWNTl2X3M5M2M1T1I0dUhiZE90YVdyamYxZ1pkVnBBZDRBeEJ4VXRIOVlrSTJTQ1l2cU5GZnc5THBnc21wUDFWTHpTZkhZYm9oTkU3WVBjY1RiNFhqVnBXZmVyNGpHRkV0XzFYTzQ2T2pWU2xFQmRCZUI2Qmc?oc=5",
-     "source": "Laboratory News",
-     "amount_usd_m": 0.18,
+     "date": "2026-08-18",
+     "title": "Innovate UK grant backs CN Bio animal-free PK research",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQURkZ0MzMHBCaWpwWXdUUHdhYnREZUVoZTl5bWF2bkZvN1Fpd3JvMU80MjhJUXJlaTlhOHRMYng3NWE3MzZKYlI1c3poVVk1ZFZwLUF1cFdmaUZzcFhHUWVRMEtqU3pCOEUwUWJQT1F3WW9UZ3hiNU1UQ1NZdVlfREFlRWEySHJFTVF2TTlrSWZBTUpZdllXc1I3dnNweWo1X1UzSElubUo2SHpyRnNxdmlaR0pvd1ByaHc?oc=5",
+     "source": "SelectScience",
+     "amount_usd_m": null,
      "kind": "news"
     },
     {
@@ -2167,6 +2175,44 @@
    "last_signal": "2026-09-02"
   },
   {
+   "key": "neelabiotech",
+   "name": "Neela Biotech",
+   "hq": "",
+   "segment": "Pharma data & AI software",
+   "model": "unknown",
+   "covenant": false,
+   "score": 45,
+   "parts": {
+    "team": 13,
+    "momentum": 9,
+    "fit": 19,
+    "uk": 4,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "date": "2026-10-08",
+     "title": "Cambridge startup Neela Biotech raises £2.1M from Elbow Beach to turn waste into jet fuel with AI",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcUtUR2FJdXlEcW9BR2hHbXBUUUhZd1BlRVhBYWh0NzFDMjI4OFo3VkhHb1hST0tIc0ZoXzNOT0VjU2EwUUpNcmZXSzNuMk4tVnhvWDhEdkdCRnpGaDdOODVnY3hrVDdkOHBabWs3N2szdXFZUk9aTUw3LWpNbjdIbWx2Qjh2LW5KemtIN3lySjZ2Q28zSVBaUUJ1a2Jsbnc3cU5LYlNtdnlKY19hN3V6WTE2dTFMRXNvZlJqRWZLSVVvVm8?oc=5",
+     "source": "Tech Funding News",
+     "amount_usd_m": 2.1,
+     "kind": "funding"
+    }
+   ],
+   "reason": {
+    "kind": "funding",
+    "title": "Cambridge startup Neela Biotech raises £2.1M from Elbow Beach to turn waste into jet fuel with AI",
+    "date": "2026-10-08",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcUtUR2FJdXlEcW9BR2hHbXBUUUhZd1BlRVhBYWh0NzFDMjI4OFo3VkhHb1hST0tIc0ZoXzNOT0VjU2EwUUpNcmZXSzNuMk4tVnhvWDhEdkdCRnpGaDdOODVnY3hrVDdkOHBabWs3N2szdXFZUk9aTUw3LWpNbjdIbWx2Qjh2LW5KemtIN3lySjZ2Q28zSVBaUUJ1a2Jsbnc3cU5LYlNtdnlKY19hN3V6WTE2dTFMRXNvZlJqRWZLSVVvVm8?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-10-08"
+  },
+  {
    "key": "huma",
    "name": "Huma",
    "hq": "London",
@@ -2356,6 +2402,14 @@
      "source": "Fierce Biotech",
      "amount_usd_m": null,
      "kind": "news"
+    },
+    {
+     "date": "2026-01-29",
+     "title": "NHS launches a single end-to-end lung cancer diagnostic pathway initiative with Optellum",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdWd3VF91ZGhwZXdTOVMxZFQ3OE1mdmo2QjFUR2ZkeVRoZUdnOGNWdUt4Rl90T05ldG4xRVNNeDF4TUVONEJLRGpjdUVnQTdUeE50MjlOTjE1NzQzZFFtZkJZZVBOblFBZmlRMlJDWUxsZG1rX2FrWG5kVUUtOWdXQU90SnRPYmVzYkJGRWJsdm9XYVp0dDY4WlpZZFI5ZUZWQzBHWHp3aE5YNzZiZVpLM1VVTmRuRUxNRHRpX1pJUm1JVzhSOEM2US1IUC05SnM1bHdfM1BHS3djbkQ3?oc=5",
+     "source": "PR Newswire",
+     "amount_usd_m": null,
+     "kind": "launch"
     }
    ],
    "reason": {

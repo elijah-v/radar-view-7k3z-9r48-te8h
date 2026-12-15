@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T23:46:20+00:00",
+ "generated_at": "2026-12-15T02:14:48+00:00",
  "companies": [
   {
    "name": "CodeRabbit",
@@ -74,7 +74,7 @@
    "auto": false,
    "horizon": "now",
    "why_now": "SDR/BDR open; route to AE not stated: ask on first contact",
-   "signal_age": 121
+   "signal_age": 125
   },
   {
    "name": "Dust",
@@ -94,7 +94,7 @@
      "title": "Account Executive (Mid-Market)",
      "location": "London",
      "url": "https://jobs.ashbyhq.com/dust/4786faf6-f620-406e-b659-338b4cdabf30",
-     "pay": "£170K – £190K • Offers Equity | Offers Equity | £170K – £190K",
+     "pay": "£170K – £190K • Offers Equity • Offers Commission | OTE £170K – £190K • Offers Equity • Offers Commission | Offers Equity | OTE £170K – £190K | Offers Commission",
      "kind": "ae",
      "new": false,
      "flags": [],
@@ -108,7 +108,7 @@
      "title": "Business Development Representative",
      "location": "London",
      "url": "https://jobs.ashbyhq.com/dust/d4e75739-218e-48e7-b7c5-237a3f19716a",
-     "pay": "£55K – £80K • Offers Equity | £55K – £80K | Offers Equity",
+     "pay": "£55K – £75K • Offers Equity • Offers Commission | OTE £55K – £75K • Offers Equity • Offers Commission | Offers Equity | Offers Commission | OTE £55K – £75K",
      "kind": "sdr",
      "new": false,
      "flags": [],
@@ -563,6 +563,20 @@
      "new": false,
      "flags": [],
      "first_seen": "2026-11-14",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": false
+    },
+    {
+     "title": "Regional Director, Enterprise Sales (East)",
+     "location": "New York, NY / Cambridge, MA / Remote",
+     "url": "https://jobs.ashbyhq.com/langchain/6c5eacaf-0f0c-43c5-bac8-78c98424b979",
+     "pay": "$350K – $400K • Offers Equity • Offers Commission | OTE $350K – $400K • Offers Equity • Offers Commission | OTE $350K – $400K | Offers Equity | Offers Commission",
+     "kind": "leader",
+     "new": true,
+     "flags": [],
+     "first_seen": "2026-08-11",
      "route": "none",
      "route_quote": "",
      "inbound_led": false,
@@ -1125,6 +1139,48 @@
    "signal_age": null
   },
   {
+   "name": "Adyen",
+   "sector": "Fintech",
+   "score": 69,
+   "status": "Check first",
+   "hiring": "Job board matched by name: check it's the right company. SDR/BDR open; route to AE not stated: ask on first contact",
+   "parts": {
+    "team": 12,
+    "pay": 13,
+    "industry": 15,
+    "timing": 25,
+    "path": 4
+   },
+   "jobs": [
+    {
+     "title": "Business Development Representative",
+     "location": "London",
+     "url": "https://job-boards.greenhouse.io/adyen/jobs/8469297",
+     "pay": "",
+     "kind": "sdr",
+     "new": true,
+     "flags": [],
+     "first_seen": "2026-12-14",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": false
+    }
+   ],
+   "board": "https://job-boards.greenhouse.io/adyen",
+   "board_kind": "greenhouse",
+   "board_verified": false,
+   "signal": "",
+   "signal_date": "",
+   "signal_kind": "",
+   "note": "From the company universe",
+   "source": "",
+   "auto": true,
+   "horizon": "now",
+   "why_now": "Job board matched by name: check it's the right company. SDR/BDR open; route to AE not stated: ask on first contact",
+   "signal_age": null
+  },
+  {
    "name": "Zenity",
    "sector": "Cybersecurity",
    "score": 90,
@@ -1148,8 +1204,8 @@
    "source": "",
    "auto": false,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 26 days ago",
-   "signal_age": 26
+   "why_now": "UK / EMEA sales leader hire, 30 days ago",
+   "signal_age": 30
   },
   {
    "name": "incident.io",
@@ -1175,8 +1231,8 @@
    "source": "",
    "auto": true,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 57 days ago",
-   "signal_age": 57
+   "why_now": "UK / EMEA sales leader hire, 61 days ago",
+   "signal_age": 61
   },
   {
    "name": "Geordie AI",
@@ -1218,7 +1274,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 197
+   "signal_age": 201
   },
   {
    "name": "Conduct",
@@ -1274,7 +1330,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "Sales leader hiring",
-   "signal_age": 1
+   "signal_age": 5
   },
   {
    "name": "Hiverge",
@@ -1316,7 +1372,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 8
+   "signal_age": 12
   },
   {
    "name": "CloudBees",
@@ -1389,7 +1445,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 29
+   "signal_age": 33
   },
   {
    "name": "ClickUp",
@@ -1448,7 +1504,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "Sales leader hiring",
-   "signal_age": 8
+   "signal_age": 12
   },
   {
    "name": "Cyera",
@@ -1475,7 +1531,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 155
+   "signal_age": 159
   },
   {
    "name": "Arondite",
@@ -1502,7 +1558,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 4
+   "signal_age": 8
   },
   {
    "name": "Valarian",
@@ -1529,7 +1585,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 151
+   "signal_age": 155
   },
   {
    "name": "Arrakis",
@@ -1556,7 +1612,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 140
+   "signal_age": 144
   },
   {
    "name": "Onyx Security",
@@ -1583,7 +1639,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 1
+   "signal_age": 5
   },
   {
    "name": "Fractile",
@@ -1610,7 +1666,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 24
+   "signal_age": 28
   },
   {
    "name": "Agon",
@@ -1637,7 +1693,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 18
+   "signal_age": 22
   },
   {
    "name": "Datology",
@@ -1664,7 +1720,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 4
+   "signal_age": 8
   },
   {
    "name": "Ankar",
@@ -1691,7 +1747,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 359
+   "signal_age": 363
   },
   {
    "name": "Model ML",
@@ -1718,7 +1774,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 24
+   "signal_age": 28
   },
   {
    "name": "Capital Group",
@@ -1745,7 +1801,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 2
+   "signal_age": 6
   },
   {
    "name": "Arrive",
@@ -1772,7 +1828,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 23
+   "signal_age": 27
   },
   {
    "name": "FTV Capital",
@@ -1799,7 +1855,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 3
+   "signal_age": 7
   },
   {
    "name": "Mindgard",
@@ -1826,7 +1882,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 121
+   "signal_age": 125
   },
   {
    "name": "Gradient Labs",
@@ -1853,7 +1909,7 @@
    "auto": false,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 193
+   "signal_age": 197
   },
   {
    "name": "Tracebit",
@@ -1897,36 +1953,62 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 269
+   "signal_age": 273
   }
  ],
  "spotted": [
   {
-   "name": "Tesco Whoosh Data Breach",
+   "name": "Ericsson",
    "score": 54,
-   "kind": "funding",
-   "title": "Tesco Whoosh Data Breach Raises Fresh Questions Over Customer Privacy and Third-Party Delivery Security - International Business Times UK",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdHEzcFQtWHhTWmZfZ2hvajJkVnEwREFVSC12ZmVQZjZkVVhsMWF5b0xEc1hnQU4tTlBvS05LT2pCWGZzWGljMDJoTWM2angzZEZodU9CdXZ2Y1BHSGJlM2RIZGROV2FadjdYUndlWWNWcFhIcVZ1aGpFZVAyNHY5b1NvbTRsQQ?oc=5",
-   "published": "2026-12-11",
-   "source": "International Business Times UK",
-   "sector": "Cybersecurity",
+   "kind": "leader",
+   "title": "Ericsson appoints Sean Cryan as new head of EMEA - www.marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcW0waUYydy14OGV3MGhaeXVOTzFpb1FmeDdOTngwejBHUnNLbFo5WVhJenJFOHBYTmRpaHBISzIzX3BvUWdJc3hjMEcxYVV1ZmpJZ2tXMm1XUVZ0TWctU3c0eHFWeFlaQndlYl9CaF9jZl9pci1aaXpkVk5GMlY1SjB5aHdLSHJmY3RHQnVRZGpjZTFxaFM2VWMta3pvZ1VPbFcw?oc=5",
+   "published": "2026-12-14",
+   "source": "www.marketscreener.com",
+   "sector": "Other",
    "covenant": false,
    "tracked": false
   },
   {
-   "name": "Passport Data Leak",
-   "score": 54,
+   "name": "TG0",
+   "score": 52,
    "kind": "funding",
-   "title": "Passport Data Leak Raises UK Security Concerns After Immigration System Breaches - The Daily Dazzling Dawn",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVFA1alhrdGx5ZS1qU1YxSXc5eDYxbW1abmtvMy1peE13emhMbDJteHVkNTBzbWV3N1VUOThQNE9UcGE2S09mS0ZCdnh4RU94WlVMVm5TY04wd2xrTDlSZHh1M2VCWU5MblRwVW9xRENCSGxMNERyX3ZqUFRJUWVlTFVObW14cWFlaER0X1NDNzVhUWpGTnh3NVZrN2xHQXdvaXUyeDJnNGZYdGtvMkNkWjFOTUFCbHFjaXFpZUx0OXE?oc=5",
-   "published": "2026-12-11",
-   "source": "The Daily Dazzling Dawn",
-   "sector": "Cybersecurity",
+   "title": "Tangi0 Ltd (t/a TG0) secures £1.25 million Series B Follow On investment from Roca Group Ventures - UK Tech Investment News",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOV2VCVFVRZ3dRUlk1S2pBOTNUdHlXNzdLTDJSRjJ2SzQ2QnViTkY3dmdMdEdTTWRPdHJrLUk2TjhXWFRrTTY1eHg2ZVQ3YVUybHVZd29rVzktZGUya0k0Q0ljZlJTLWVZVkRBWW1MLU0tcHg1UXQ2TU9RRXFwQUpSSEExZkZDbE14Z1FpRjBYdDhpLXkxRnpDdzVhVnhvQXN5X1hLeGVZMVdJYzJoN1QyWENKa2F5YlUtX0luN1g3Wk1FREkzMURtMmxhSDFFU3c?oc=5",
+   "published": "2026-12-14",
+   "source": "UK Tech Investment News",
+   "sector": "Other",
    "covenant": false,
    "tracked": false
   }
  ],
  "pipeline": [
+  {
+   "company": "Ericsson",
+   "kind": "leader",
+   "date": "2026-12-14",
+   "title": "Ericsson appoints Sean Cryan as new head of EMEA - www.marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcW0waUYydy14OGV3MGhaeXVOTzFpb1FmeDdOTngwejBHUnNLbFo5WVhJenJFOHBYTmRpaHBISzIzX3BvUWdJc3hjMEcxYVV1ZmpJZ2tXMm1XUVZ0TWctU3c0eHFWeFlaQndlYl9CaF9jZl9pci1aaXpkVk5GMlY1SjB5aHdLSHJmY3RHQnVRZGpjZTFxaFM2VWMta3pvZ1VPbFcw?oc=5",
+   "score": 54,
+   "sector": "Other",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
+  {
+   "company": "TG0",
+   "kind": "funding",
+   "date": "2026-12-14",
+   "title": "Tangi0 Ltd (t/a TG0) secures £1.25 million Series B Follow On investment from Roca Group Ventures - UK Tech Investment News",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOV2VCVFVRZ3dRUlk1S2pBOTNUdHlXNzdLTDJSRjJ2SzQ2QnViTkY3dmdMdEdTTWRPdHJrLUk2TjhXWFRrTTY1eHg2ZVQ3YVUybHVZd29rVzktZGUya0k0Q0ljZlJTLWVZVkRBWW1MLU0tcHg1UXQ2TU9RRXFwQUpSSEExZkZDbE14Z1FpRjBYdDhpLXkxRnpDdzVhVnhvQXN5X1hLeGVZMVdJYzJoN1QyWENKa2F5YlUtX0luN1g3Wk1FREkzMURtMmxhSDFFU3c?oc=5",
+   "score": 52,
+   "sector": "Other",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
   {
    "company": "Tesco Whoosh Data Breach",
    "kind": "funding",
