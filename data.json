@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T02:14:48+00:00",
+ "generated_at": "2026-12-16T02:29:58+00:00",
  "companies": [
   {
    "name": "CodeRabbit",
@@ -74,7 +74,7 @@
    "auto": false,
    "horizon": "now",
    "why_now": "SDR/BDR open; route to AE not stated: ask on first contact",
-   "signal_age": 125
+   "signal_age": 126
   },
   {
    "name": "Dust",
@@ -182,48 +182,6 @@
    "signal_date": "",
    "signal_kind": "",
    "note": "Tracker: application status unconfirmed. Check before applying",
-   "source": "",
-   "auto": true,
-   "horizon": "now",
-   "why_now": "SDR/BDR open, route to AE stated",
-   "signal_age": null
-  },
-  {
-   "name": "Paddle",
-   "sector": "Fintech",
-   "score": 75,
-   "status": "Apply now",
-   "hiring": "SDR/BDR open, route to AE stated",
-   "parts": {
-    "team": 12,
-    "pay": 13,
-    "industry": 15,
-    "timing": 25,
-    "path": 10
-   },
-   "jobs": [
-    {
-     "title": "Business Development Representative",
-     "location": "UK / Remote",
-     "url": "https://jobs.ashbyhq.com/paddle/008fabd1-7f7a-41f0-a8e2-7111e20c5ee4",
-     "pay": "",
-     "kind": "sdr",
-     "new": false,
-     "flags": [],
-     "first_seen": "2026-11-25",
-     "route": "stated",
-     "route_quote": "…you consistently hit quota and master the craft, you’ll have a clear pathway to grow into an Account Executive role at Paddle. What you'll do: - Quickly develop a deep understandin…",
-     "inbound_led": false,
-     "spanish": false
-    }
-   ],
-   "board": "https://jobs.ashbyhq.com/paddle",
-   "board_kind": "ashby",
-   "board_verified": true,
-   "signal": "",
-   "signal_date": "",
-   "signal_kind": "",
-   "note": "From the company universe",
    "source": "",
    "auto": true,
    "horizon": "now",
@@ -525,6 +483,20 @@
      "route_quote": "",
      "inbound_led": false,
      "spanish": true
+    },
+    {
+     "title": "Senior Account Executive - Financial Services, UK&I",
+     "location": "United Kingdom / London / Remote",
+     "url": "https://jobs.ashbyhq.com/cohere/c0451e94-7b7b-453b-846a-53dbc29bb133",
+     "pay": "",
+     "kind": "ae",
+     "new": true,
+     "flags": [],
+     "first_seen": "2026-12-15",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": false
     }
    ],
    "board": "https://jobs.ashbyhq.com/cohere",
@@ -574,7 +546,7 @@
      "url": "https://jobs.ashbyhq.com/langchain/6c5eacaf-0f0c-43c5-bac8-78c98424b979",
      "pay": "$350K – $400K • Offers Equity • Offers Commission | OTE $350K – $400K • Offers Equity • Offers Commission | OTE $350K – $400K | Offers Equity | Offers Commission",
      "kind": "leader",
-     "new": true,
+     "new": false,
      "flags": [],
      "first_seen": "2026-08-11",
      "route": "none",
@@ -925,6 +897,48 @@
    "signal_age": null
   },
   {
+   "name": "Netskope",
+   "sector": "Cybersecurity",
+   "score": 74,
+   "status": "Check first",
+   "hiring": "Job board matched by name: check it's the right company. SDR/BDR open; route to AE not stated: ask on first contact",
+   "parts": {
+    "team": 12,
+    "pay": 13,
+    "industry": 20,
+    "timing": 25,
+    "path": 4
+   },
+   "jobs": [
+    {
+     "title": "Sales Development Representative",
+     "location": "London, England, United Kingdom",
+     "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8442198",
+     "pay": "",
+     "kind": "sdr",
+     "new": true,
+     "flags": [],
+     "first_seen": "2026-12-15",
+     "route": "vague",
+     "route_quote": "…ompetitive pursuit Genuine pull toward sales as a craft, not just the career path or the income Active AI fluency - you are using AI in your personal w…",
+     "inbound_led": false,
+     "spanish": false
+    }
+   ],
+   "board": "https://job-boards.greenhouse.io/netskope",
+   "board_kind": "greenhouse",
+   "board_verified": false,
+   "signal": "",
+   "signal_date": "",
+   "signal_kind": "",
+   "note": "From the company universe",
+   "source": "",
+   "auto": true,
+   "horizon": "now",
+   "why_now": "Job board matched by name: check it's the right company. SDR/BDR open; route to AE not stated: ask on first contact",
+   "signal_age": null
+  },
+  {
    "name": "Sardine",
    "sector": "Cybersecurity",
    "score": 74,
@@ -1153,12 +1167,12 @@
    },
    "jobs": [
     {
-     "title": "Business Development Representative",
+     "title": "Enterprise Business Development Representative",
      "location": "London",
      "url": "https://job-boards.greenhouse.io/adyen/jobs/8469297",
      "pay": "",
      "kind": "sdr",
-     "new": true,
+     "new": false,
      "flags": [],
      "first_seen": "2026-12-14",
      "route": "none",
@@ -1204,8 +1218,8 @@
    "source": "",
    "auto": false,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 30 days ago",
-   "signal_age": 30
+   "why_now": "UK / EMEA sales leader hire, 31 days ago",
+   "signal_age": 31
   },
   {
    "name": "incident.io",
@@ -1231,8 +1245,8 @@
    "source": "",
    "auto": true,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 61 days ago",
-   "signal_age": 61
+   "why_now": "UK / EMEA sales leader hire, 62 days ago",
+   "signal_age": 62
   },
   {
    "name": "Geordie AI",
@@ -1274,7 +1288,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 201
+   "signal_age": 202
   },
   {
    "name": "Conduct",
@@ -1330,7 +1344,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "Sales leader hiring",
-   "signal_age": 5
+   "signal_age": 6
   },
   {
    "name": "Hiverge",
@@ -1372,7 +1386,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 12
+   "signal_age": 13
   },
   {
    "name": "CloudBees",
@@ -1445,7 +1459,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 33
+   "signal_age": 34
   },
   {
    "name": "ClickUp",
@@ -1504,7 +1518,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "Sales leader hiring",
-   "signal_age": 12
+   "signal_age": 13
   },
   {
    "name": "Cyera",
@@ -1531,7 +1545,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 159
+   "signal_age": 160
   },
   {
    "name": "Arondite",
@@ -1558,7 +1572,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 8
+   "signal_age": 9
   },
   {
    "name": "Valarian",
@@ -1585,7 +1599,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 155
+   "signal_age": 156
   },
   {
    "name": "Arrakis",
@@ -1612,7 +1626,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 144
+   "signal_age": 145
   },
   {
    "name": "Onyx Security",
@@ -1639,7 +1653,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 5
+   "signal_age": 6
   },
   {
    "name": "Fractile",
@@ -1666,7 +1680,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 28
+   "signal_age": 29
   },
   {
    "name": "Agon",
@@ -1693,7 +1707,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 22
+   "signal_age": 23
   },
   {
    "name": "Datology",
@@ -1720,7 +1734,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 8
+   "signal_age": 9
   },
   {
    "name": "Ankar",
@@ -1747,7 +1761,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 363
+   "signal_age": 364
   },
   {
    "name": "Model ML",
@@ -1774,7 +1788,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 28
+   "signal_age": 29
   },
   {
    "name": "Capital Group",
@@ -1801,7 +1815,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 6
+   "signal_age": 7
   },
   {
    "name": "Arrive",
@@ -1828,7 +1842,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 27
+   "signal_age": 28
   },
   {
    "name": "FTV Capital",
@@ -1855,7 +1869,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 7
+   "signal_age": 8
   },
   {
    "name": "Mindgard",
@@ -1882,7 +1896,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 125
+   "signal_age": 126
   },
   {
    "name": "Gradient Labs",
@@ -1909,14 +1923,14 @@
    "auto": false,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 197
+   "signal_age": 198
   },
   {
    "name": "Tracebit",
    "sector": "Cybersecurity",
    "score": 53,
    "status": "Watch",
-   "hiring": "SDR open, but posted pay is below your bar",
+   "hiring": "No UK sales roles seen",
    "parts": {
     "team": 12,
     "pay": 13,
@@ -1924,24 +1938,7 @@
     "timing": 6,
     "path": 2
    },
-   "jobs": [
-    {
-     "title": "Founding SDR",
-     "location": "London",
-     "url": "https://jobs.ashbyhq.com/tracebit/46f46623-ba24-45f7-8684-20407f3eac1e",
-     "pay": "£50K – £60K • Offers Equity | OTE £50K – £60K • Offers Equity | Offers Equity | OTE £50K – £60K",
-     "kind": "sdr",
-     "new": false,
-     "flags": [
-      "posted pay is OTE only, base likely under £55k"
-     ],
-     "first_seen": "2026-11-19",
-     "route": "vague",
-     "route_quote": "…rive - Someone with high aspirations, a competitive nature, and rapid career progression goals. - Attention to Detail - We care about producing high-quality w…",
-     "inbound_led": false,
-     "spanish": false
-    }
-   ],
+   "jobs": [],
    "board": "https://jobs.ashbyhq.com/tracebit",
    "board_kind": "ashby",
    "board_verified": false,
@@ -1953,36 +1950,124 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 273
+   "signal_age": 274
   }
  ],
  "spotted": [
   {
-   "name": "Ericsson",
+   "name": "VC Plural",
+   "score": 75,
+   "kind": "funding",
+   "title": "London VC Plural Raises €1B for Energy Tech - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVTZmQjBoa2Z3WERmNDdPUWhyajYyTUllOEllMHdyRGxRQ2lIU21yeENETWgxQWdYb0VjdzA2Y1FxTXcwN1dlX1RvU2JjcC1zVEZRZzNOSkpPa0Etc09vV1JqYkxQY0pMZkdjWWhvMjQwWlZUVUk4Nko5OW9uWDN3SGRhb19aU1lsTWdjNktzeXFwZw?oc=5",
+   "published": "2026-12-12",
+   "source": "Briefs Finance",
+   "sector": "Fintech",
+   "covenant": false,
+   "tracked": true
+  },
+  {
+   "name": "Zinco",
+   "score": 58,
+   "kind": "funding",
+   "title": "Madrid’s Zinco raises €23.28 million in Series A funding to expand AI-powered professional services for European SMEs - EU-Startups",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNmVsNk9IUU03akhWbVNmZk03MnZoZm9lTkduTlhuVTRNNFhCb01QWlE0anB6djdQQ2tBSDJFWnFGY1Z3aG45c0ZtSGdjMVdSWXEzRnkxdDJNb1BVQ1Q0RXhFalo3ZjVYaDFMdC1QX0czbi1EVXdKX1FTVndHQ282V2hZWTVrcC15a0dGYnFFd0l3RUlxcmMyWW85NFdEb1EtZUJvM2VFdllCdHFlTVhsUGd5US0yM0tsc3FfWWtaTjQ3WS1KOVdUTlRfUVF6aDk4V1FCMmRJREt2SHNvZkFBZnBBaE5uVy0t?oc=5",
+   "published": "2026-12-15",
+   "source": "EU-Startups",
+   "sector": "Enterprise AI & data",
+   "covenant": false,
+   "tracked": false
+  },
+  {
+   "name": "Metari Technologies",
    "score": 54,
-   "kind": "leader",
-   "title": "Ericsson appoints Sean Cryan as new head of EMEA - www.marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcW0waUYydy14OGV3MGhaeXVOTzFpb1FmeDdOTngwejBHUnNLbFo5WVhJenJFOHBYTmRpaHBISzIzX3BvUWdJc3hjMEcxYVV1ZmpJZ2tXMm1XUVZ0TWctU3c0eHFWeFlaQndlYl9CaF9jZl9pci1aaXpkVk5GMlY1SjB5aHdLSHJmY3RHQnVRZGpjZTFxaFM2VWMta3pvZ1VPbFcw?oc=5",
-   "published": "2026-12-14",
-   "source": "www.marketscreener.com",
+   "kind": "funding",
+   "title": "London-based Metari Technologies raises €1.9 million to tackle global e-waste - EU-Startups",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON01VUG5vQ3JGQnNvWGE5d1dEanNnR3pVSDV1TDMtdmttb1NxTnp3cXJWUUkxVGF4djR2X2xtaV9zTWVMcXdaOTNDYy1mV1JxYzNYMjh6VXdOVW9jZUJ1SEhYS2NNWGl1eDdpTmJrMV9GUHRwZW9VLTlXc2RwVE1BSXlRalZfYWdLdlZMV3RtYW1GLUhJd25iRTdwZ2ZEOTJEbDg3Mzc2RVN5N0VpZjZKbUxLYnc?oc=5",
+   "published": "2026-12-15",
+   "source": "EU-Startups",
    "sector": "Other",
    "covenant": false,
    "tracked": false
   },
   {
-   "name": "TG0",
-   "score": 52,
-   "kind": "funding",
-   "title": "Tangi0 Ltd (t/a TG0) secures £1.25 million Series B Follow On investment from Roca Group Ventures - UK Tech Investment News",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOV2VCVFVRZ3dRUlk1S2pBOTNUdHlXNzdLTDJSRjJ2SzQ2QnViTkY3dmdMdEdTTWRPdHJrLUk2TjhXWFRrTTY1eHg2ZVQ3YVUybHVZd29rVzktZGUya0k0Q0ljZlJTLWVZVkRBWW1MLU0tcHg1UXQ2TU9RRXFwQUpSSEExZkZDbE14Z1FpRjBYdDhpLXkxRnpDdzVhVnhvQXN5X1hLeGVZMVdJYzJoN1QyWENKa2F5YlUtX0luN1g3Wk1FREkzMURtMmxhSDFFU3c?oc=5",
-   "published": "2026-12-14",
-   "source": "UK Tech Investment News",
+   "name": "Ericsson",
+   "score": 54,
+   "kind": "leader",
+   "title": "Ericsson Appoints Sean Cryan as Head of EMEA Market Area - TechAfrica News",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVkNmQ1BBd0s5YXVmemR5cnRLdGtENEZyZ3RKcVFYVnJpTVJldmhYaEhOTGNWZURtRXgxZDdjSUFQR2ZBaFcyWll1WUdpRTU2eGJ6aXFwNzVPN0lsTnR1V045eTlCaVNSTzVhNExfSWd1RTFULUxwSzV3b3JLUk9saEZlcjRQVnVMMUNBQzN5V2JwaVk?oc=5",
+   "published": "2026-12-15",
+   "source": "TechAfrica News",
+   "sector": "Other",
+   "covenant": false,
+   "tracked": false
+  },
+  {
+   "name": "Spark",
+   "score": 51,
+   "kind": "expansion",
+   "title": "U.S. Tech Specialist Spark Opens London Office - Provoke Media",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObXlLTVNfaTgxaTlGMHdaSnBSeWRwbS1QdXUtUmlqbDU1bUxsRUhYVDVCTS1XM2xrT2REb3kwQ05iMzlNUFR1amdKWjliV0dCT3FOOWZ4bWQ0Z0JDU2NSWkFiV3hvXzNiNF9hcG0zQTYzM29GLWQ4NHpsWXJMaDhNRzNwWUlkT0lDTXc?oc=5",
+   "published": "2026-12-15",
+   "source": "Provoke Media",
    "sector": "Other",
    "covenant": false,
    "tracked": false
   }
  ],
  "pipeline": [
+  {
+   "company": "Zinco",
+   "kind": "funding",
+   "date": "2026-12-15",
+   "title": "Madrid’s Zinco raises €23.28 million in Series A funding to expand AI-powered professional services for European SMEs - EU-Startups",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNmVsNk9IUU03akhWbVNmZk03MnZoZm9lTkduTlhuVTRNNFhCb01QWlE0anB6djdQQ2tBSDJFWnFGY1Z3aG45c0ZtSGdjMVdSWXEzRnkxdDJNb1BVQ1Q0RXhFalo3ZjVYaDFMdC1QX0czbi1EVXdKX1FTVndHQ282V2hZWTVrcC15a0dGYnFFd0l3RUlxcmMyWW85NFdEb1EtZUJvM2VFdllCdHFlTVhsUGd5US0yM0tsc3FfWWtaTjQ3WS1KOVdUTlRfUVF6aDk4V1FCMmRJREt2SHNvZkFBZnBBaE5uVy0t?oc=5",
+   "score": 58,
+   "sector": "Enterprise AI & data",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
+  {
+   "company": "Metari Technologies",
+   "kind": "funding",
+   "date": "2026-12-15",
+   "title": "London-based Metari Technologies raises €1.9 million to tackle global e-waste - EU-Startups",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON01VUG5vQ3JGQnNvWGE5d1dEanNnR3pVSDV1TDMtdmttb1NxTnp3cXJWUUkxVGF4djR2X2xtaV9zTWVMcXdaOTNDYy1mV1JxYzNYMjh6VXdOVW9jZUJ1SEhYS2NNWGl1eDdpTmJrMV9GUHRwZW9VLTlXc2RwVE1BSXlRalZfYWdLdlZMV3RtYW1GLUhJd25iRTdwZ2ZEOTJEbDg3Mzc2RVN5N0VpZjZKbUxLYnc?oc=5",
+   "score": 54,
+   "sector": "Other",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
+  {
+   "company": "Ericsson",
+   "kind": "leader",
+   "date": "2026-12-15",
+   "title": "Ericsson Appoints Sean Cryan as Head of EMEA Market Area - TechAfrica News",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVkNmQ1BBd0s5YXVmemR5cnRLdGtENEZyZ3RKcVFYVnJpTVJldmhYaEhOTGNWZURtRXgxZDdjSUFQR2ZBaFcyWll1WUdpRTU2eGJ6aXFwNzVPN0lsTnR1V045eTlCaVNSTzVhNExfSWd1RTFULUxwSzV3b3JLUk9saEZlcjRQVnVMMUNBQzN5V2JwaVk?oc=5",
+   "score": 54,
+   "sector": "Other",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
+  {
+   "company": "Spark",
+   "kind": "expansion",
+   "date": "2026-12-15",
+   "title": "U.S. Tech Specialist Spark Opens London Office - Provoke Media",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObXlLTVNfaTgxaTlGMHdaSnBSeWRwbS1QdXUtUmlqbDU1bUxsRUhYVDVCTS1XM2xrT2REb3kwQ05iMzlNUFR1amdKWjliV0dCT3FOOWZ4bWQ0Z0JDU2NSWkFiV3hvXzNiNF9hcG0zQTYzM29GLWQ4NHpsWXJMaDhNRzNwWUlkT0lDTXc?oc=5",
+   "score": 51,
+   "sector": "Other",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
   {
    "company": "Ericsson",
    "kind": "leader",
@@ -2004,6 +2089,19 @@
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOV2VCVFVRZ3dRUlk1S2pBOTNUdHlXNzdLTDJSRjJ2SzQ2QnViTkY3dmdMdEdTTWRPdHJrLUk2TjhXWFRrTTY1eHg2ZVQ3YVUybHVZd29rVzktZGUya0k0Q0ljZlJTLWVZVkRBWW1MLU0tcHg1UXQ2TU9RRXFwQUpSSEExZkZDbE14Z1FpRjBYdDhpLXkxRnpDdzVhVnhvQXN5X1hLeGVZMVdJYzJoN1QyWENKa2F5YlUtX0luN1g3Wk1FREkzMURtMmxhSDFFU3c?oc=5",
    "score": 52,
    "sector": "Other",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
+  {
+   "company": "VC Plural",
+   "kind": "funding",
+   "date": "2026-12-12",
+   "title": "London VC Plural Raises €1B for Energy Tech - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVTZmQjBoa2Z3WERmNDdPUWhyajYyTUllOEllMHdyRGxRQ2lIU21yeENETWgxQWdYb0VjdzA2Y1FxTXcwN1dlX1RvU2JjcC1zVEZRZzNOSkpPa0Etc09vV1JqYkxQY0pMZkdjWWhvMjQwWlZUVUk4Nko5OW9uWDN3SGRhb19aU1lsTWdjNktzeXFwZw?oc=5",
+   "score": 75,
+   "sector": "Fintech",
    "tracked": false,
    "hiring": "",
    "board": "",
@@ -2564,7 +2662,7 @@
    "score": 53,
    "sector": "Cybersecurity",
    "tracked": true,
-   "hiring": "SDR open, but posted pay is below your bar",
+   "hiring": "No UK sales roles seen",
    "board": "https://jobs.ashbyhq.com/tracebit",
    "covenant": false
   },
@@ -2583,5 +2681,10 @@
   }
  ],
  "now_window_days": 120,
- "roundups": []
+ "roundups": [
+  {
+   "title": "How Software Turned Prop Trading Into a $3.5 Billion Industry - UKTN",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOczg0ZzctbmlaRkNkOEd1bURzOFBpU3dhb2RhX1R0YzNHTzA4TWVfMEUwTkF4ZVNzMWhGRTF4UG1YaW5mc0xkQy1UaVV2NGo0SmliN0RGejZvR3pzTWNYV3pFM0pZMG1SQnZGODJtd1Z1dGZ2ZlF6QVEzSjJQcXh3UExHNzR4RTRmaFZ6SzRqTlRsWDBxT1FEREFJaw?oc=5"
+  }
+ ]
 }

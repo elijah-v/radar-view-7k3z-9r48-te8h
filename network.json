@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T02:16:32+00:00",
+ "generated_at": "2026-12-16T02:31:38+00:00",
  "companies": [
   {
    "key": "boltz",
@@ -100,7 +100,7 @@
    "people_count": 0,
    "commercial_roles": [],
    "board": "https://jobs.ashbyhq.com/boltz",
-   "open_roles": 11,
+   "open_roles": 12,
    "last_signal": "2026-11-20"
   },
   {
@@ -348,7 +348,7 @@
    "reason": {
     "kind": "hiring",
     "title": "Hiring commercial roles in the UK/Europe: (Senior) Account Executive, Business Development Associate",
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "link": "https://apply.workable.com/helical"
    },
    "people_count": 0,
@@ -497,7 +497,7 @@
     }
    ],
    "board": "https://job-boards.greenhouse.io/isomorphiclabs",
-   "open_roles": 37,
+   "open_roles": 38,
    "last_signal": "2026-12-07"
   },
   {
@@ -566,19 +566,19 @@
    "people_count": 0,
    "commercial_roles": [
     {
-     "title": "Scientific Account Executive",
-     "location": "London / Remote",
-     "url": "https://jobs.ashbyhq.com/adaptyv/aeed97e7-941f-4e6b-ad64-cf85b018f09b"
-    },
-    {
      "title": "Head of Partnerships (AI & Biotech)",
      "location": "London / San Francisco",
-     "url": "https://jobs.ashbyhq.com/adaptyv/77084f0d-2ac2-46da-bc3a-8cb0bd37da9f"
+     "url": "https://jobs.ashbyhq.com/adaptyv/15a5a280-7fc9-4800-8a09-48184eb41da9"
     },
     {
      "title": "Partnerships Manager, AI & Frontier Labs",
      "location": "London / San Francisco",
-     "url": "https://jobs.ashbyhq.com/adaptyv/833f6c93-dbb9-4d84-84cc-425c1654cf47"
+     "url": "https://jobs.ashbyhq.com/adaptyv/a95097a3-8f00-433c-812e-9b646165d4a6"
+    },
+    {
+     "title": "Scientific Account Executive",
+     "location": "London / Remote",
+     "url": "https://jobs.ashbyhq.com/adaptyv/558ada04-914f-493f-a2ef-9aad547b3def"
     }
    ],
    "board": "https://jobs.ashbyhq.com/adaptyv",
@@ -993,7 +993,7 @@
    "people_count": 0,
    "commercial_roles": [],
    "board": "https://jobs.ashbyhq.com/basecamp-research",
-   "open_roles": 10,
+   "open_roles": 11,
    "last_signal": "2026-12-14"
   },
   {
@@ -2769,6 +2769,44 @@
    "board": "",
    "open_roles": 0,
    "last_signal": "2026-02-11"
+  },
+  {
+   "key": "bytedance",
+   "name": "ByteDance",
+   "hq": "",
+   "segment": "Other life sciences tech",
+   "model": "unknown",
+   "covenant": false,
+   "score": 26,
+   "parts": {
+    "team": 6,
+    "momentum": 7,
+    "fit": 9,
+    "uk": 4,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "date": "2026-09-16",
+     "title": "TikTok parent ByteDance raises cash for drug AI spinout Anew",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS0NlWTNDc3NQWEx0b1g2eVU0clpGS2FKYnZkU0tBalpEYXJQU2pFYWl2eG9EVkE1eWNXWUNMQ2loSDFtSkZuYlloMjZzVWNUdUdqdlU2Uk9IbE51SGFEVENXel8taVJnc2dwQ2dVdE9DR3pzS2JNam5McEozSS16Mk53Z19xT3VUb3AxSjZyVQ?oc=5",
+     "source": "pharmaphorum",
+     "amount_usd_m": null,
+     "kind": "funding"
+    }
+   ],
+   "reason": {
+    "kind": "funding",
+    "title": "TikTok parent ByteDance raises cash for drug AI spinout Anew",
+    "date": "2026-09-16",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS0NlWTNDc3NQWEx0b1g2eVU0clpGS2FKYnZkU0tBalpEYXJQU2pFYWl2eG9EVkE1eWNXWUNMQ2loSDFtSkZuYlloMjZzVWNUdUdqdlU2Uk9IbE51SGFEVENXel8taVJnc2dwQ2dVdE9DR3pzS2JNam5McEozSS16Mk53Z19xT3VUb3AxSjZyVQ?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-09-16"
   }
  ],
  "segments": [
