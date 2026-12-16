@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T02:31:38+00:00",
+ "generated_at": "2026-12-16T17:28:05+00:00",
  "companies": [
   {
    "key": "boltz",
@@ -497,7 +497,7 @@
     }
    ],
    "board": "https://job-boards.greenhouse.io/isomorphiclabs",
-   "open_roles": 38,
+   "open_roles": 39,
    "last_signal": "2026-12-07"
   },
   {
@@ -993,7 +993,7 @@
    "people_count": 0,
    "commercial_roles": [],
    "board": "https://jobs.ashbyhq.com/basecamp-research",
-   "open_roles": 11,
+   "open_roles": 10,
    "last_signal": "2026-12-14"
   },
   {
@@ -1597,10 +1597,18 @@
      "kind": "funding"
     },
     {
-     "date": "2026-05-13",
-     "title": "Qureight to support Mediar Therapeutics' Phase 2 trial of MTX-474 in diffuse cutaneous Systemic Sclerosis - News-Medical",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWWNSbjU4QlBJOWtYMTF3Wkh3YlhTclREOVRjY3pocldoRm83WEFfNTl2UjI1MXN4ZGNiOXlGc1JXbnpMZlQ0bHV0UFNGSENTa3kxeTBnblNuWFlUejhpc1g2M2stREJlMXAxTEhhNDFMQUNFZXpUUU9WNm41WnR0QnZObjJWOGs5YWtFWm9ZZDkwb2QyWTlBcWU0dlNBOXU3cDM5STFVTXNsRFhtQThaQVRBVkZIREpGcUV2WUNOZ3ZLNThFaWJRa0FtMWN5T19zVG5FNmRabTktWjFmXzA2TGFCZ25SNXM?oc=5",
-     "source": "News-Medical",
+     "date": "2026-05-18",
+     "title": "Qureight imaging used in SSc clinical trial",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBka2NhZTcybWJiUW11b0xSamZ5bnVJV0M0LWs0Z3ZPSEpTUUpoWEFtSjg3MjlnVkNZMlM0MGpUU3hxMC1XUHM4U2hPeGo3WkJYd0ZXNlNUNEtJZjdTR3dCeEZhUTJjdmFZaFo3VlpwQW5uT083ZGNkZ2dzb01GYzQ?oc=5",
+     "source": "Scientist Live",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
+     "date": "2026-05-07",
+     "title": "Qureight establishes Scientific Advisory Board focused on pulmonary hypertension - the-scientist.com",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRkt6dFBrcG04NnNVT0VTTVZXb1lYbFJKZFpGRDJva0ZNLVhGT2pfOEdBcnRITEh4ZzZhTFVvbWxOQThiLUU0SHIwM2VmMTBpdGVwcXZhNTFMRFJoMjY0VEw2RUlLLWJsaVJLbjJ5bTI0b1IxdTR6R0NkNHNMSWt3cGZocVNMMnRYUDNFa2Q2MkN0RE14bUNrZ0J0Z0YtQzUyRXp6Q3ZWNmw4dlZuSGNmN19GaVdVUjA?oc=5",
+     "source": "the-scientist.com",
      "amount_usd_m": null,
      "kind": "news"
     },
@@ -1622,7 +1630,7 @@
    "people_count": 1,
    "commercial_roles": [],
    "board": "https://apply.workable.com/qureight",
-   "open_roles": 2,
+   "open_roles": 0,
    "last_signal": "2026-12-03"
   },
   {
@@ -2022,6 +2030,14 @@
      "kind": "news"
     },
     {
+     "date": "2026-10-14",
+     "title": "Brainomix and Pulmonary Fibrosis Foundation Partner to Bring Patient Perspectives to AI-Powered Pulmonary Fibrosis Care",
+     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNNE90WWJZenJ0eVo4WUpxQjNTZmc2bEhaQVRCM2JFVDN5UmRGaHRLbW9sX2lJajJJdFA2ZXVPM09RZ0NybmVnaTJGNERpZTJVbGFreHY4TUN6TWNHaFRBM2FhWGtsOUhSZWZWWnlxRDJCb3JjVlROSXhBZE1SakxRbkNwOU5RWXA2MndTXy1hc3hhUGIyZ2N6dk5ETUY1dnFzYVVrM1ZVb1BuVFdteUJ0ZElXZHRxekN4bVZRMkxObVVxNnFNYk00WW1qSjVlVlpsWEZ6T25BZlU5d3BPTWhIQmMzdllfSVVBWk5LTGlyalM0ejdKeW9KLWdxNmNRU05LdUdNNFNB?oc=5",
+     "source": "PR Newswire",
+     "amount_usd_m": null,
+     "kind": "partnership"
+    },
+    {
      "date": "2026-10-02",
      "title": "Brainomix’s e-Lung shows progression and treatment response in Phase III trial",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZVFpbjdJVG40eXRqTHJ4Vy1YQ0dSMzJtM0lLNm1EZ29DQTY0Sm9WMURWWXh2aWpXQU0xRmhMcUcyUC11T25ZN2VEaHdyc0ZnbTl6Q1haWG9fdlNBQUFyektseHBkR2hsbWlYSl9wdDluU0NLT1d1SUpKcjZ6dExEVDdYcGw1Y09BNmducVdBSnVpQkxpZUxfaWI4bnBKWW5ZQ2RsZEtpVWVxMnlUdkZUTXpmWQ?oc=5",
@@ -2074,14 +2090,6 @@
      "title": "Brainomix AI Imaging Technology to Serve as Co-Primary Endpoint in Boehringer Ingelheim's Phase 3 Lung Fibrosis Trial",
      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNGkxQzg3R0kzaXRJTjBYbXI5TDFQVVpJcDQ0dHdGdE9BcGxoN09BaUxDdVNBajk3cFJLeVJvRnJiN0pLclIxemxDUmZYQmI0cF8yUjBDN3FpQW1xbU1xUEVDZEVSZjJ0cDBlNXBTZ1dCWUh2TFV6Ty1iRGFTWk8wVVhiWkpPSTFtdlNKdV9UUnB2RGdhNEpHV3h4NXJyRE16bVREMHlHdTRvOUVzWXVXUmEzeHg1dkh4a0RWNkdBYWs2eWhBWXFycVE0SmFJMFNhVk42ZFdBdThPMGFqUzliRThjeUJqMUp2M1Zn?oc=5",
      "source": "Applied Radiology",
-     "amount_usd_m": null,
-     "kind": "news"
-    },
-    {
-     "date": "2025-12-18",
-     "title": "Brainomix highlights success of stroke imaging study",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObldkdE5JRkp1N2hnR29OSVZNTDFNZFVsRjZUMWdJODJLd0d4elA1U2E5LW4tZEdQQ29hOEVNSzZzd0FmNXZfUUptUTl2NmRXT0lQcG1JdDhPY3lvM29LMS00UEhrZ1lNcEJlUU5jMGYwR2lYTE83VmdmZ1pjeVdIU3lnT2Y5c25faEpld255Y2VpeFVqUFhHbkoxZlBLZnVkV2VhTFhTMnREekxDUVFDVUtBM1BGcHpfQ2pSZmU1cjJzLTI5eGVXTU9saUZfTWtpYWtJ?oc=5",
-     "source": "AuntMinnie",
      "amount_usd_m": null,
      "kind": "news"
     }
@@ -2504,6 +2512,14 @@
    "seeded": true,
    "signals": [
     {
+     "date": "2026-12-15",
+     "title": "CHARM Therapeutics Announces Positive Preclinical Data Presented at ASH 2026 Showing Its Next-Generation Menin Inhibitor Series Addresses Clinical Resistance Mutations",
+     "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQV29zdHREQ3pFMXBpejVqTXBLdjFraF9TRFg2cGl5bG95SGYtR3VGLUdSSHhlRjFHNkE1eEk3Ty1VYXloUG9ab000bG13c1QzTlRkQ2VlT0xYelQ2anZfbzQzNk1kNmIxUUN2eWZ5ZWtQZUZIWUxmNFNGQV9JZXBaTGpfOUJEM3lfMllHY3FCS1RfcFlJcFp6Zlo2V2JlQkZqcGQzRG45UkhSZU90cFpjdXVfa0Q0ZmZtOTVDMDk1UHpPOVJCWFR4dzZReVNMRTJvcEV6VEItZmtndW95ZUs1dEp2czdXV2VhRnpSbGIzZEg2cFBWYkZFYjRMNUtCdHZxc09rNVQ3RDRYREo5dGNPbjU1ZzJnb28yQnNTc2kzX29KSjZTR1RFQjFlOEZyQzRENXd6VnRnRjYtZlYxMHp0RHJIOWJWMUxnaXZPSmlVT0dLOHJrQkFmbl9SeVFfZ9IB4wJBVV95cUxPUkZ4RXIwcFdjUFMzT0VsM29ua0NvWXRuanpMNE1NQmFMay1fdGFQVlRsaUY1Z3FtVmRFV3JLMFJzZWk0aXdNRjh5R1RXQUE4YjU3N0Y4YXVhZk5qWmV4X0dnQjFmSU1sWkVGUkdUZnNUV3U1X284bk1pX3VqN19sd0NKVEl2LUxXaTRsQmN3TTRzUzIzM1dNX3c2eS1rblJ3NXJIa2lORkF0WUVRUzE3SGtYMmw0dGdWbzF1NnlrcnBLTUpKbnIxMEhtSnRCQUM3VGpnNE5jM2RWUGVteG1fLXgtS1ZNVnZIRUhDbW5rRDg2YXRZWjdjSjdxR0VETkdfM19TdzNublp1VDlHN0l2TUJpR3hwb1hORjdUNDlKSFU3eUlMRUpGOGdmczR5RXNGcnN0QUNyYk9KcmpsVTEtOFFuOHotVFlnQ1FSeUQzcEFVMDZvdlpXMXBwa2JDWG9UblYw?oc=5",
+     "source": "The Manila Times",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
      "date": "2026-11-11",
      "title": "CHARM Therapeutics and Collaborator Dr. Florian Perner to Present Compelling Data Showing the Potential of Next-Generation Menin Inhibitors to Deliver More Durable Responses for AML at the 8th ASH Annual Meeting",
      "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxQaERjZlQ1NlFCbDRQaV8tNzlNRzMyczdyb0hLZWdONk5zSEZ4ZXBGZ2ZsMVJYdmhKZDQ2SEVHcFV6VHQ0T3loTGZtM2lNYUxuQUdyUm5hQmxfUmFmMFJXT2RmWER1ZWdIa2xjZEVrck5qdEpYaWhmWmlSaG1GMHQ2TGZnOUNidE1rS1RWOGpPa3BYcjlQRUhTRWJlY20yRmhTMDB4TjJhNlBBdlhwal82bWRtXzZpb0FIR0d4M2RDQm9SbjhMYkZPVnJrSzFZUXlYV3BpWTJiZ3NNeEo0S3dOQ0JqWThmbkpHTkhsRmtuR1Q0QTl6MjZEVG9tUVNCVmVIcWI5YV8yTjFYc0pEMk5yMHRGQ3YyeTAxeGx3bnZsWWRaa3lnTHYybVdjVG1lT0U4VHZxcW1vREp2VHVlcEg2cmxaU1pfNzFPd3FWOV9pTTFnMDVkNjF2enBiR2czd0RPZTIwLWI3T0hjOEU5ejNLSEQyRTJGZHBfRnF6Y3VVSXdNM0pmOXpsN181SEtHZnJLclFBRG1sWdIBnANBVV95cUxNYTJ3dmdzOFhGYzN1Tlp5WEZZeUJEOWg1SUdtT3dXQWxtb3ZmVVhnakQ4MjFTTE1xbUc3UFZxZjFIcTlXdVV1bzJaRG9SZmMwa1pQY3RhX090YnFoa0VLZVdBbW9xaDAxVWQ5TkZ5NHliTXJ5X2ZTWkxUNzZIRjdtWFQ3ODFfYllKYU1wMHdtQlgzOGNwWlZ2UzNyeHkwZzhYZGVXTTdDa2JXRlI5SEx4TEhXeHFGQ0d2V25ya2Z5ZmkxWkUwRXBkZzRTUFlsRDBSV2h0bHIwMUt6alRZeFhObXJJRkxzX2haaWd2aWtWMGptQ3dxMGpKcjZPZjQtUThmb1FPM2NnWHpFckFHTHNtLUptVEpmb1VHMFlaZzV2amZIQXlXN3NHR1E1c3ZBV0ZBNHBWYmJKWkI3TFhzX0JlOEVlb2VJZ3NlZG1qUzZ5Q2Y5LUlCbkdDdm9jQnlxZUZ3czk1VUdiWjhWV1UtZDJBcjJCZF9ab3l2T0hCNUVZb2RlOGRzRnhqYnpiZTZFOUFrNmRYTUxrT0swM3lX?oc=5",
@@ -2522,7 +2538,7 @@
    "commercial_roles": [],
    "board": "",
    "open_roles": 0,
-   "last_signal": "2026-11-11"
+   "last_signal": "2026-12-15"
   },
   {
    "key": "sanogenetics",

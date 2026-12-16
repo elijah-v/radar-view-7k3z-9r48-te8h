@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T02:29:58+00:00",
+ "generated_at": "2026-12-16T17:26:24+00:00",
  "companies": [
   {
    "name": "CodeRabbit",
@@ -490,7 +490,7 @@
      "url": "https://jobs.ashbyhq.com/cohere/c0451e94-7b7b-453b-846a-53dbc29bb133",
      "pay": "",
      "kind": "ae",
-     "new": true,
+     "new": false,
      "flags": [],
      "first_seen": "2026-12-15",
      "route": "none",
@@ -629,6 +629,48 @@
    ],
    "board": "https://jobs.ashbyhq.com/langchain",
    "board_kind": "ashby",
+   "board_verified": true,
+   "signal": "",
+   "signal_date": "",
+   "signal_kind": "",
+   "note": "From the company universe",
+   "source": "",
+   "auto": true,
+   "horizon": "now",
+   "why_now": "SDR/BDR open; route to AE not stated: ask on first contact",
+   "signal_age": null
+  },
+  {
+   "name": "Grafana Labs",
+   "sector": "Dev tools",
+   "score": 71,
+   "status": "Apply now",
+   "hiring": "SDR/BDR open; route to AE not stated: ask on first contact",
+   "parts": {
+    "team": 12,
+    "pay": 13,
+    "industry": 17,
+    "timing": 25,
+    "path": 4
+   },
+   "jobs": [
+    {
+     "title": "Sales Development Representative | UK | Remote",
+     "location": "United Kingdom (Remote)",
+     "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6295546004",
+     "pay": "",
+     "kind": "sdr",
+     "new": true,
+     "flags": [],
+     "first_seen": "2026-12-16",
+     "route": "vague",
+     "route_quote": "…Teams – High trust, low ego culture that values outcomes over optics. Career Growth Pathways – Defined opportunities to grow and develop your career. App…",
+     "inbound_led": false,
+     "spanish": false
+    }
+   ],
+   "board": "https://job-boards.greenhouse.io/grafanalabs",
+   "board_kind": "greenhouse",
    "board_verified": true,
    "signal": "",
    "signal_date": "",
@@ -881,6 +923,20 @@
      "route_quote": "…GitLab’s policies and practices relating to recruitment, employment, career development and advancement, promotion, and retirement are based solely on merit,…",
      "inbound_led": false,
      "spanish": false
+    },
+    {
+     "title": "Strategic Account Executive - Spain",
+     "location": "Remote, France; Remote, Spain; Remote, United Kingdom",
+     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8986627002",
+     "pay": "",
+     "kind": "ae",
+     "new": true,
+     "flags": [],
+     "first_seen": "2026-12-15",
+     "route": "vague",
+     "route_quote": "…GitLab’s policies and practices relating to recruitment, employment, career development and advancement, promotion, and retirement are based solely on merit,…",
+     "inbound_led": false,
+     "spanish": false
     }
    ],
    "board": "https://job-boards.greenhouse.io/gitlab",
@@ -894,48 +950,6 @@
    "auto": true,
    "horizon": "now",
    "why_now": "Job board matched by name: check it's the right company. SDR/BDR open, route to AE stated",
-   "signal_age": null
-  },
-  {
-   "name": "Netskope",
-   "sector": "Cybersecurity",
-   "score": 74,
-   "status": "Check first",
-   "hiring": "Job board matched by name: check it's the right company. SDR/BDR open; route to AE not stated: ask on first contact",
-   "parts": {
-    "team": 12,
-    "pay": 13,
-    "industry": 20,
-    "timing": 25,
-    "path": 4
-   },
-   "jobs": [
-    {
-     "title": "Sales Development Representative",
-     "location": "London, England, United Kingdom",
-     "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8442198",
-     "pay": "",
-     "kind": "sdr",
-     "new": true,
-     "flags": [],
-     "first_seen": "2026-12-15",
-     "route": "vague",
-     "route_quote": "…ompetitive pursuit Genuine pull toward sales as a craft, not just the career path or the income Active AI fluency - you are using AI in your personal w…",
-     "inbound_led": false,
-     "spanish": false
-    }
-   ],
-   "board": "https://job-boards.greenhouse.io/netskope",
-   "board_kind": "greenhouse",
-   "board_verified": false,
-   "signal": "",
-   "signal_date": "",
-   "signal_kind": "",
-   "note": "From the company universe",
-   "source": "",
-   "auto": true,
-   "horizon": "now",
-   "why_now": "Job board matched by name: check it's the right company. SDR/BDR open; route to AE not stated: ask on first contact",
    "signal_age": null
   },
   {
@@ -1575,6 +1589,33 @@
    "signal_age": 9
   },
   {
+   "name": "VC Plural",
+   "sector": "Fintech",
+   "score": 75,
+   "status": "Watch",
+   "hiring": "No UK sales roles seen",
+   "parts": {
+    "team": 20,
+    "pay": 20,
+    "industry": 15,
+    "timing": 18,
+    "path": 2
+   },
+   "jobs": [],
+   "board": "https://apply.workable.com/vc",
+   "board_kind": "workable",
+   "board_verified": false,
+   "signal": "London VC Plural Raises €1B for Energy Tech - Briefs Finance",
+   "signal_date": "2026-12-12",
+   "signal_kind": "funding",
+   "note": "",
+   "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVTZmQjBoa2Z3WERmNDdPUWhyajYyTUllOEllMHdyRGxRQ2lIU21yeENETWgxQWdYb0VjdzA2Y1FxTXcwN1dlX1RvU2JjcC1zVEZRZzNOSkpPa0Etc09vV1JqYkxQY0pMZkdjWWhvMjQwWlZUVUk4Nko5OW9uWDN3SGRhb19aU1lsTWdjNktzeXFwZw?oc=5",
+   "auto": true,
+   "horizon": "pipeline",
+   "why_now": "",
+   "signal_age": 4
+  },
+  {
    "name": "Valarian",
    "sector": "Enterprise AI & data",
    "score": 72,
@@ -1955,67 +1996,82 @@
  ],
  "spotted": [
   {
-   "name": "VC Plural",
-   "score": 75,
+   "name": "Across 385 GitHub Repositories",
+   "score": 54,
    "kind": "funding",
-   "title": "London VC Plural Raises €1B for Energy Tech - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVTZmQjBoa2Z3WERmNDdPUWhyajYyTUllOEllMHdyRGxRQ2lIU21yeENETWgxQWdYb0VjdzA2Y1FxTXcwN1dlX1RvU2JjcC1zVEZRZzNOSkpPa0Etc09vV1JqYkxQY0pMZkdjWWhvMjQwWlZUVUk4Nko5OW9uWDN3SGRhb19aU1lsTWdjNktzeXFwZw?oc=5",
-   "published": "2026-12-12",
-   "source": "Briefs Finance",
-   "sector": "Fintech",
-   "covenant": false,
-   "tracked": true
-  },
-  {
-   "name": "Zinco",
-   "score": 58,
-   "kind": "funding",
-   "title": "Madrid’s Zinco raises €23.28 million in Series A funding to expand AI-powered professional services for European SMEs - EU-Startups",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNmVsNk9IUU03akhWbVNmZk03MnZoZm9lTkduTlhuVTRNNFhCb01QWlE0anB6djdQQ2tBSDJFWnFGY1Z3aG45c0ZtSGdjMVdSWXEzRnkxdDJNb1BVQ1Q0RXhFalo3ZjVYaDFMdC1QX0czbi1EVXdKX1FTVndHQ282V2hZWTVrcC15a0dGYnFFd0l3RUlxcmMyWW85NFdEb1EtZUJvM2VFdllCdHFlTVhsUGd5US0yM0tsc3FfWWtaTjQ3WS1KOVdUTlRfUVF6aDk4V1FCMmRJREt2SHNvZkFBZnBBaE5uVy0t?oc=5",
-   "published": "2026-12-15",
-   "source": "EU-Startups",
-   "sector": "Enterprise AI & data",
+   "title": "Malware Found Across 385 GitHub Repositories Raises Security Concerns for AI-Assisted Software Development - www.techtimes.co.uk",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT2lDV2V6R0ZCMllYZ2szQjRSUFo1Ykt3aHRsVFZDR0t6Z183b3h5Q1QzcDkxMFZnRW5PV3o1cGI3Y0Vyak1KUXZzeGlBTWlwQ2VRWjhSd19WcUlqTXh3VzU2Q29iYUI0OTlieE1hczF2TTd4S0VOOHdXeThTNHJPeQ?oc=5",
+   "published": "2026-12-16",
+   "source": "www.techtimes.co.uk",
+   "sector": "Cybersecurity",
    "covenant": false,
    "tracked": false
   },
   {
-   "name": "Metari Technologies",
-   "score": 54,
+   "name": "Yonder",
+   "score": 52,
    "kind": "funding",
-   "title": "London-based Metari Technologies raises €1.9 million to tackle global e-waste - EU-Startups",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON01VUG5vQ3JGQnNvWGE5d1dEanNnR3pVSDV1TDMtdmttb1NxTnp3cXJWUUkxVGF4djR2X2xtaV9zTWVMcXdaOTNDYy1mV1JxYzNYMjh6VXdOVW9jZUJ1SEhYS2NNWGl1eDdpTmJrMV9GUHRwZW9VLTlXc2RwVE1BSXlRalZfYWdLdlZMV3RtYW1GLUhJd25iRTdwZ2ZEOTJEbDg3Mzc2RVN5N0VpZjZKbUxLYnc?oc=5",
-   "published": "2026-12-15",
-   "source": "EU-Startups",
+   "title": "Yonder raises $50M in equity and debt to fuel European expansion - Tech.eu",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQVNlT1RHZVdGMTNjcmU4MHplSmxELVAtU3hPd2o5ZTI1aXd4VUNHS3daWXcyaEJMYXE1NFpraG5xODdfeVhST1NUWTQ4SEJLb21NSzVnVEw0QktuSUxnb1ZJMTJuZWpNSDB0NDZ2dXdNSEJwaGZaYUR3VTR3bDJGWkFCT3ZoSVFaUWVSTGE2QTQ2TF93X0E?oc=5",
+   "published": "2026-12-16",
+   "source": "Tech.eu",
    "sector": "Other",
    "covenant": false,
    "tracked": false
   },
   {
-   "name": "Ericsson",
-   "score": 54,
-   "kind": "leader",
-   "title": "Ericsson Appoints Sean Cryan as Head of EMEA Market Area - TechAfrica News",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVkNmQ1BBd0s5YXVmemR5cnRLdGtENEZyZ3RKcVFYVnJpTVJldmhYaEhOTGNWZURtRXgxZDdjSUFQR2ZBaFcyWll1WUdpRTU2eGJ6aXFwNzVPN0lsTnR1V045eTlCaVNSTzVhNExfSWd1RTFULUxwSzV3b3JLUk9saEZlcjRQVnVMMUNBQzN5V2JwaVk?oc=5",
-   "published": "2026-12-15",
-   "source": "TechAfrica News",
-   "sector": "Other",
-   "covenant": false,
-   "tracked": false
-  },
-  {
-   "name": "Spark",
+   "name": "EY",
    "score": 51,
-   "kind": "expansion",
-   "title": "U.S. Tech Specialist Spark Opens London Office - Provoke Media",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObXlLTVNfaTgxaTlGMHdaSnBSeWRwbS1QdXUtUmlqbDU1bUxsRUhYVDVCTS1XM2xrT2REb3kwQ05iMzlNUFR1amdKWjliV0dCT3FOOWZ4bWQ0Z0JDU2NSWkFiV3hvXzNiNF9hcG0zQTYzM29GLWQ4NHpsWXJMaDhNRzNwWUlkT0lDTXc?oc=5",
-   "published": "2026-12-15",
-   "source": "Provoke Media",
-   "sector": "Other",
+   "kind": "funding",
+   "title": "EY raises UK growth forecast on AI investment boost - ChannelLife UK",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSS1XazZYeURRZTNRNVJhemd4Y25iM3JsS0pnLXJJZ3lmNmVPTDBfby0ta18wZllaWnV6TTFyLXFSVnFJTEpqVGJOUjhCaXdxWkJic3dSc25RSGY5TnlJb1NEMzJfclNwdmlMSEh0ZFZqTXdEcXFuM3V6ZkNTb2VyY19BT04zU2Y2YXM0?oc=5",
+   "published": "2026-12-16",
+   "source": "ChannelLife UK",
+   "sector": "Enterprise AI & data",
    "covenant": false,
    "tracked": false
   }
  ],
  "pipeline": [
+  {
+   "company": "Across 385 GitHub Repositories",
+   "kind": "funding",
+   "date": "2026-12-16",
+   "title": "Malware Found Across 385 GitHub Repositories Raises Security Concerns for AI-Assisted Software Development - www.techtimes.co.uk",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT2lDV2V6R0ZCMllYZ2szQjRSUFo1Ykt3aHRsVFZDR0t6Z183b3h5Q1QzcDkxMFZnRW5PV3o1cGI3Y0Vyak1KUXZzeGlBTWlwQ2VRWjhSd19WcUlqTXh3VzU2Q29iYUI0OTlieE1hczF2TTd4S0VOOHdXeThTNHJPeQ?oc=5",
+   "score": 54,
+   "sector": "Cybersecurity",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
+  {
+   "company": "Yonder",
+   "kind": "funding",
+   "date": "2026-12-16",
+   "title": "Yonder raises $50M in equity and debt to fuel European expansion - Tech.eu",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQVNlT1RHZVdGMTNjcmU4MHplSmxELVAtU3hPd2o5ZTI1aXd4VUNHS3daWXcyaEJMYXE1NFpraG5xODdfeVhST1NUWTQ4SEJLb21NSzVnVEw0QktuSUxnb1ZJMTJuZWpNSDB0NDZ2dXdNSEJwaGZaYUR3VTR3bDJGWkFCT3ZoSVFaUWVSTGE2QTQ2TF93X0E?oc=5",
+   "score": 52,
+   "sector": "Other",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
+  {
+   "company": "EY",
+   "kind": "funding",
+   "date": "2026-12-16",
+   "title": "EY raises UK growth forecast on AI investment boost - ChannelLife UK",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSS1XazZYeURRZTNRNVJhemd4Y25iM3JsS0pnLXJJZ3lmNmVPTDBfby0ta18wZllaWnV6TTFyLXFSVnFJTEpqVGJOUjhCaXdxWkJic3dSc25RSGY5TnlJb1NEMzJfclNwdmlMSEh0ZFZqTXdEcXFuM3V6ZkNTb2VyY19BT04zU2Y2YXM0?oc=5",
+   "score": 51,
+   "sector": "Enterprise AI & data",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
   {
    "company": "Zinco",
    "kind": "funding",
@@ -2102,9 +2158,9 @@
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVTZmQjBoa2Z3WERmNDdPUWhyajYyTUllOEllMHdyRGxRQ2lIU21yeENETWgxQWdYb0VjdzA2Y1FxTXcwN1dlX1RvU2JjcC1zVEZRZzNOSkpPa0Etc09vV1JqYkxQY0pMZkdjWWhvMjQwWlZUVUk4Nko5OW9uWDN3SGRhb19aU1lsTWdjNktzeXFwZw?oc=5",
    "score": 75,
    "sector": "Fintech",
-   "tracked": false,
-   "hiring": "",
-   "board": "",
+   "tracked": true,
+   "hiring": "No UK sales roles seen",
+   "board": "https://apply.workable.com/vc",
    "covenant": false
   },
   {
