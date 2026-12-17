@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T17:26:24+00:00",
+ "generated_at": "2026-12-17T13:31:31+00:00",
  "companies": [
   {
    "name": "CodeRabbit",
@@ -74,7 +74,7 @@
    "auto": false,
    "horizon": "now",
    "why_now": "SDR/BDR open; route to AE not stated: ask on first contact",
-   "signal_age": 126
+   "signal_age": 127
   },
   {
    "name": "Dust",
@@ -186,6 +186,48 @@
    "auto": true,
    "horizon": "now",
    "why_now": "SDR/BDR open, route to AE stated",
+   "signal_age": null
+  },
+  {
+   "name": "Huntress",
+   "sector": "Cybersecurity",
+   "score": 74,
+   "status": "Apply now",
+   "hiring": "SDR/BDR open; route to AE not stated: ask on first contact",
+   "parts": {
+    "team": 12,
+    "pay": 13,
+    "industry": 20,
+    "timing": 25,
+    "path": 4
+   },
+   "jobs": [
+    {
+     "title": "Sales Development Representative",
+     "location": "Remote UK",
+     "url": "https://job-boards.greenhouse.io/huntress/jobs/7753671003",
+     "pay": "",
+     "kind": "sdr",
+     "new": true,
+     "flags": [],
+     "first_seen": "2026-05-29",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": false
+    }
+   ],
+   "board": "https://job-boards.greenhouse.io/huntress",
+   "board_kind": "greenhouse",
+   "board_verified": true,
+   "signal": "",
+   "signal_date": "",
+   "signal_kind": "",
+   "note": "From the company universe",
+   "source": "",
+   "auto": true,
+   "horizon": "now",
+   "why_now": "SDR/BDR open; route to AE not stated: ask on first contact",
    "signal_age": null
   },
   {
@@ -329,37 +371,9 @@
    },
    "jobs": [
     {
-     "title": "Sales development representative (UK)",
-     "location": "London, UK / Remote",
-     "url": "https://jobs.ashbyhq.com/WRITER/2b9e7799-be5d-49e9-8edf-b1a3881c2ce9",
-     "pay": "",
-     "kind": "sdr",
-     "new": false,
-     "flags": [],
-     "first_seen": "2026-12-03",
-     "route": "none",
-     "route_quote": "",
-     "inbound_led": false,
-     "spanish": false
-    },
-    {
      "title": "Enterprise account executive (UK)",
      "location": "London, UK / Remote",
      "url": "https://jobs.ashbyhq.com/WRITER/3c14f1fa-56e3-401a-b078-f3495b40a63a",
-     "pay": "",
-     "kind": "ae",
-     "new": false,
-     "flags": [],
-     "first_seen": "2026-11-03",
-     "route": "none",
-     "route_quote": "",
-     "inbound_led": false,
-     "spanish": false
-    },
-    {
-     "title": "Strategic account executive, financial services (UK)",
-     "location": "London, UK / Remote",
-     "url": "https://jobs.ashbyhq.com/WRITER/69e802c4-28c8-45e9-93ee-a848f5fc8705",
      "pay": "",
      "kind": "ae",
      "new": false,
@@ -393,6 +407,34 @@
      "new": false,
      "flags": [],
      "first_seen": "2026-11-17",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": false
+    },
+    {
+     "title": "Sales development representative (UK)",
+     "location": "London, UK / Remote",
+     "url": "https://jobs.ashbyhq.com/WRITER/0662a8e7-2726-4196-bce7-0a3e93ef1c5b",
+     "pay": "",
+     "kind": "sdr",
+     "new": true,
+     "flags": [],
+     "first_seen": "2026-12-16",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": false
+    },
+    {
+     "title": "Strategic account executive, financial services (UK)",
+     "location": "London, UK / Remote",
+     "url": "https://jobs.ashbyhq.com/WRITER/0d3ff836-8a63-463b-9b3a-52c4f77283a3",
+     "pay": "",
+     "kind": "ae",
+     "new": true,
+     "flags": [],
+     "first_seen": "2026-12-16",
      "route": "none",
      "route_quote": "",
      "inbound_led": false,
@@ -586,7 +628,7 @@
      "title": "Enterprise Account Executive (UK)",
      "location": "London",
      "url": "https://jobs.ashbyhq.com/langchain/df3a645d-5c08-4ea2-8823-7e40a5cbf9a6",
-     "pay": "$225K – $350K • Offers Equity • Offers Commission | OTE $225K – $350K • Offers Equity • Offers Commission | Offers Commission | OTE $225K – $350K | Offers Equity",
+     "pay": "",
      "kind": "ae",
      "new": false,
      "flags": [
@@ -660,7 +702,7 @@
      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6295546004",
      "pay": "",
      "kind": "sdr",
-     "new": true,
+     "new": false,
      "flags": [],
      "first_seen": "2026-12-16",
      "route": "vague",
@@ -930,7 +972,7 @@
      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8986627002",
      "pay": "",
      "kind": "ae",
-     "new": true,
+     "new": false,
      "flags": [],
      "first_seen": "2026-12-15",
      "route": "vague",
@@ -1232,8 +1274,8 @@
    "source": "",
    "auto": false,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 31 days ago",
-   "signal_age": 31
+   "why_now": "UK / EMEA sales leader hire, 32 days ago",
+   "signal_age": 32
   },
   {
    "name": "incident.io",
@@ -1259,8 +1301,8 @@
    "source": "",
    "auto": true,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 62 days ago",
-   "signal_age": 62
+   "why_now": "UK / EMEA sales leader hire, 63 days ago",
+   "signal_age": 63
   },
   {
    "name": "Geordie AI",
@@ -1302,7 +1344,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 202
+   "signal_age": 203
   },
   {
    "name": "Conduct",
@@ -1358,7 +1400,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "Sales leader hiring",
-   "signal_age": 6
+   "signal_age": 7
   },
   {
    "name": "Hiverge",
@@ -1400,80 +1442,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 13
-  },
-  {
-   "name": "CloudBees",
-   "sector": "Dev tools",
-   "score": 63,
-   "status": "Engage now",
-   "hiring": "AE hiring, no SDR",
-   "parts": {
-    "team": 8,
-    "pay": 13,
-    "industry": 17,
-    "timing": 23,
-    "path": 2
-   },
-   "jobs": [
-    {
-     "title": "Account Executive - German Speaking",
-     "location": "United Kingdom / Remote",
-     "url": "https://jobs.ashbyhq.com/cloudbees/8fc22c4e-5599-4e0a-851a-5d571cb106c4",
-     "pay": "",
-     "kind": "ae",
-     "new": false,
-     "flags": [
-      "needs German?",
-      "needs German"
-     ],
-     "first_seen": "2026-11-24",
-     "route": "none",
-     "route_quote": "",
-     "inbound_led": false,
-     "spanish": false
-    },
-    {
-     "title": "Sr Account Executive",
-     "location": "London / Remote",
-     "url": "https://jobs.ashbyhq.com/cloudbees/8c87381b-a008-4ba9-91bc-e210eb82d7d4",
-     "pay": "",
-     "kind": "ae",
-     "new": false,
-     "flags": [],
-     "first_seen": "2026-12-01",
-     "route": "none",
-     "route_quote": "",
-     "inbound_led": false,
-     "spanish": false
-    },
-    {
-     "title": "Account Executive - UK & Ireland Territories",
-     "location": "London / Remote",
-     "url": "https://jobs.ashbyhq.com/cloudbees/dd5d9c94-c6ff-41f9-b633-620999ea364f",
-     "pay": "",
-     "kind": "ae",
-     "new": false,
-     "flags": [],
-     "first_seen": "2026-11-25",
-     "route": "none",
-     "route_quote": "",
-     "inbound_led": false,
-     "spanish": false
-    }
-   ],
-   "board": "https://jobs.ashbyhq.com/cloudbees",
-   "board_kind": "ashby",
-   "board_verified": false,
-   "signal": "CloudBees opens London office as European enterprises embrace agentic coding - The Manila Times",
-   "signal_date": "2026-11-12",
-   "signal_kind": "expansion",
-   "note": "",
-   "source": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbS1GVl9vOGM1MEJSU29QU0ZvX2lMM0NQbEQwZnF4cDZWMDVQYkdaRXo3SUlnS2pSczd5VW5qVkxiQ3hHRWhRdE5OMlV0QmlZUFFNQlFRRlBvLXBHZzFmOE9RMmtQSGIzQmNNdEJpRGVFRWQ2MEdoSmQ4NWFBX3JFb3dVNFZlcFBxVkNZRGl2MDQxc3RjSGdNeTJjanM1VER3S1FEdUctejhnRDM1UDluS0NfYk1Tc2I0VU92WFU5eng0MnYwOHVYdERwSjNKSTU3QXNLcWV1SkxtVmZNV3NpUFEzOHDSAeoBQVVfeXFMT0xSNWFubFhONjN2ZHY3N0ZwdmFUeUs3OS1FWHBMSkU4WHJSZkRzLXc1WXNkcVAxX2htZW5LLXh3M2Z0WDVBOFdOSUZraVhkNG5aZHJ1UXczS09HYWhtdkk3VEZpdjBIdjF6TWQ1SktEMkFKejg2M2hOOGpXQjlJa2d1QzBvLTFjRk1DYlpseVpwYVVlY1ljTzhuV01SOHBncmZTc2xpMTc5dEtraDNzbTIyb2V3OE44V0xQbDkwN3hjS3RZdHI0Vk5GU0x5dGZHeExKSWswSldBb05pc0xKRHFVeUlNUmk2YTJn?oc=5",
-   "auto": true,
-   "horizon": "now",
-   "why_now": "AE hiring, no SDR",
-   "signal_age": 34
+   "signal_age": 14
   },
   {
    "name": "ClickUp",
@@ -1532,7 +1501,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "Sales leader hiring",
-   "signal_age": 13
+   "signal_age": 14
   },
   {
    "name": "Cyera",
@@ -1559,7 +1528,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 160
+   "signal_age": 161
   },
   {
    "name": "Arondite",
@@ -1586,7 +1555,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 9
+   "signal_age": 10
   },
   {
    "name": "VC Plural",
@@ -1613,7 +1582,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 4
+   "signal_age": 5
   },
   {
    "name": "Valarian",
@@ -1640,7 +1609,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 156
+   "signal_age": 157
   },
   {
    "name": "Arrakis",
@@ -1667,7 +1636,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 145
+   "signal_age": 146
   },
   {
    "name": "Onyx Security",
@@ -1694,7 +1663,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 6
+   "signal_age": 7
   },
   {
    "name": "Fractile",
@@ -1721,7 +1690,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 29
+   "signal_age": 30
   },
   {
    "name": "Agon",
@@ -1748,7 +1717,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 23
+   "signal_age": 24
   },
   {
    "name": "Datology",
@@ -1775,7 +1744,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 9
+   "signal_age": 10
   },
   {
    "name": "Ankar",
@@ -1802,7 +1771,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 364
+   "signal_age": 365
   },
   {
    "name": "Model ML",
@@ -1829,7 +1798,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 29
+   "signal_age": 30
   },
   {
    "name": "Capital Group",
@@ -1856,7 +1825,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 7
+   "signal_age": 8
   },
   {
    "name": "Arrive",
@@ -1883,7 +1852,34 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 28
+   "signal_age": 29
+  },
+  {
+   "name": "CloudBees",
+   "sector": "Dev tools",
+   "score": 60,
+   "status": "Watch",
+   "hiring": "No UK sales roles seen",
+   "parts": {
+    "team": 8,
+    "pay": 13,
+    "industry": 17,
+    "timing": 20,
+    "path": 2
+   },
+   "jobs": [],
+   "board": "https://jobs.ashbyhq.com/cloudbees",
+   "board_kind": "ashby",
+   "board_verified": false,
+   "signal": "CloudBees opens London office as European enterprises embrace agentic coding - The Manila Times",
+   "signal_date": "2026-11-12",
+   "signal_kind": "expansion",
+   "note": "",
+   "source": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbS1GVl9vOGM1MEJSU29QU0ZvX2lMM0NQbEQwZnF4cDZWMDVQYkdaRXo3SUlnS2pSczd5VW5qVkxiQ3hHRWhRdE5OMlV0QmlZUFFNQlFRRlBvLXBHZzFmOE9RMmtQSGIzQmNNdEJpRGVFRWQ2MEdoSmQ4NWFBX3JFb3dVNFZlcFBxVkNZRGl2MDQxc3RjSGdNeTJjanM1VER3S1FEdUctejhnRDM1UDluS0NfYk1Tc2I0VU92WFU5eng0MnYwOHVYdERwSjNKSTU3QXNLcWV1SkxtVmZNV3NpUFEzOHDSAeoBQVVfeXFMT0xSNWFubFhONjN2ZHY3N0ZwdmFUeUs3OS1FWHBMSkU4WHJSZkRzLXc1WXNkcVAxX2htZW5LLXh3M2Z0WDVBOFdOSUZraVhkNG5aZHJ1UXczS09HYWhtdkk3VEZpdjBIdjF6TWQ1SktEMkFKejg2M2hOOGpXQjlJa2d1QzBvLTFjRk1DYlpseVpwYVVlY1ljTzhuV01SOHBncmZTc2xpMTc5dEtraDNzbTIyb2V3OE44V0xQbDkwN3hjS3RZdHI0Vk5GU0x5dGZHeExKSWswSldBb05pc0xKRHFVeUlNUmk2YTJn?oc=5",
+   "auto": true,
+   "horizon": "pipeline",
+   "why_now": "",
+   "signal_age": 35
   },
   {
    "name": "FTV Capital",
@@ -1910,7 +1906,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 8
+   "signal_age": 9
   },
   {
    "name": "Mindgard",
@@ -1937,7 +1933,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 126
+   "signal_age": 127
   },
   {
    "name": "Gradient Labs",
@@ -1964,7 +1960,7 @@
    "auto": false,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 198
+   "signal_age": 199
   },
   {
    "name": "Tracebit",
@@ -1991,48 +1987,62 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 274
+   "signal_age": 275
   }
  ],
  "spotted": [
   {
-   "name": "Across 385 GitHub Repositories",
-   "score": 54,
+   "name": "ORCA Computing",
+   "score": 61,
    "kind": "funding",
-   "title": "Malware Found Across 385 GitHub Repositories Raises Security Concerns for AI-Assisted Software Development - www.techtimes.co.uk",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT2lDV2V6R0ZCMllYZ2szQjRSUFo1Ykt3aHRsVFZDR0t6Z183b3h5Q1QzcDkxMFZnRW5PV3o1cGI3Y0Vyak1KUXZzeGlBTWlwQ2VRWjhSd19WcUlqTXh3VzU2Q29iYUI0OTlieE1hczF2TTd4S0VOOHdXeThTNHJPeQ?oc=5",
-   "published": "2026-12-16",
-   "source": "www.techtimes.co.uk",
-   "sector": "Cybersecurity",
+   "title": "London-based ORCA Computing raises €38.22 million to bring quantum accelerators to more data centres - EU-Startups",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPakhIcDBqcmlMRkdNR1k2VklPUkl5Y1NYbHZkT25RMTMwOUswN3BKRmVBclJaaWU3MTJ1NmNHQnFBS3BxRTRpdTI4UnFtUG1EUHUyWWUzWmYwbGdSY2J3c2hDaGliZnVtaDB4NXNEb0phYl9Jd2Zlbm1ib0cyTzltbzVDLWtSdjh4emNlbXJEeDhrZ1NYNnphb2pYd1JfUWxMaFBGY0xFN0FzU0VOcF9yQ0Y3VDRWMzExYlUzRGVHOGRmdUM5VVJWRjRBQ21TM0lyakxJ?oc=5",
+   "published": "2026-12-17",
+   "source": "EU-Startups",
+   "sector": "Other",
    "covenant": false,
-   "tracked": false
+   "tracked": true
   },
   {
    "name": "Yonder",
-   "score": 52,
+   "score": 56,
    "kind": "funding",
-   "title": "Yonder raises $50M in equity and debt to fuel European expansion - Tech.eu",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQVNlT1RHZVdGMTNjcmU4MHplSmxELVAtU3hPd2o5ZTI1aXd4VUNHS3daWXcyaEJMYXE1NFpraG5xODdfeVhST1NUWTQ4SEJLb21NSzVnVEw0QktuSUxnb1ZJMTJuZWpNSDB0NDZ2dXdNSEJwaGZaYUR3VTR3bDJGWkFCT3ZoSVFaUWVSTGE2QTQ2TF93X0E?oc=5",
-   "published": "2026-12-16",
-   "source": "Tech.eu",
-   "sector": "Other",
-   "covenant": false,
-   "tracked": false
-  },
-  {
-   "name": "EY",
-   "score": 51,
-   "kind": "funding",
-   "title": "EY raises UK growth forecast on AI investment boost - ChannelLife UK",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSS1XazZYeURRZTNRNVJhemd4Y25iM3JsS0pnLXJJZ3lmNmVPTDBfby0ta18wZllaWnV6TTFyLXFSVnFJTEpqVGJOUjhCaXdxWkJic3dSc25RSGY5TnlJb1NEMzJfclNwdmlMSEh0ZFZqTXdEcXFuM3V6ZkNTb2VyY19BT04zU2Y2YXM0?oc=5",
-   "published": "2026-12-16",
-   "source": "ChannelLife UK",
-   "sector": "Enterprise AI & data",
+   "title": "UK fintech Yonder raises £38.6 mn to expand its rewards cards across Europe - Beinsure",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5GRTZCeGxxXzlPX1JNYkZsUmZ3ajlub2ptUzBOQkx1ajVpVE90RVIwSnFPUVZOZ2lfbVhXSGlCV1A4b3VMNWdoNUU4TUZUVVFXc3hIYjQ3VGpqMWc1MjBGd29RUDgxMTg1NGUyUFBhN0wyNXN1WDJva0NFdk4?oc=5",
+   "published": "2026-12-17",
+   "source": "Beinsure",
+   "sector": "Fintech",
    "covenant": false,
    "tracked": false
   }
  ],
  "pipeline": [
+  {
+   "company": "ORCA Computing",
+   "kind": "funding",
+   "date": "2026-12-17",
+   "title": "London-based ORCA Computing raises €38.22 million to bring quantum accelerators to more data centres - EU-Startups",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPakhIcDBqcmlMRkdNR1k2VklPUkl5Y1NYbHZkT25RMTMwOUswN3BKRmVBclJaaWU3MTJ1NmNHQnFBS3BxRTRpdTI4UnFtUG1EUHUyWWUzWmYwbGdSY2J3c2hDaGliZnVtaDB4NXNEb0phYl9Jd2Zlbm1ib0cyTzltbzVDLWtSdjh4emNlbXJEeDhrZ1NYNnphb2pYd1JfUWxMaFBGY0xFN0FzU0VOcF9yQ0Y3VDRWMzExYlUzRGVHOGRmdUM5VVJWRjRBQ21TM0lyakxJ?oc=5",
+   "score": 61,
+   "sector": "Other",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
+  {
+   "company": "Yonder",
+   "kind": "funding",
+   "date": "2026-12-17",
+   "title": "UK fintech Yonder raises £38.6 mn to expand its rewards cards across Europe - Beinsure",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5GRTZCeGxxXzlPX1JNYkZsUmZ3ajlub2ptUzBOQkx1ajVpVE90RVIwSnFPUVZOZ2lfbVhXSGlCV1A4b3VMNWdoNUU4TUZUVVFXc3hIYjQ3VGpqMWc1MjBGd29RUDgxMTg1NGUyUFBhN0wyNXN1WDJva0NFdk4?oc=5",
+   "score": 56,
+   "sector": "Fintech",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
   {
    "company": "Across 385 GitHub Repositories",
    "kind": "funding",
@@ -2629,6 +2639,19 @@
    "tracked": true,
    "hiring": "No UK sales roles seen",
    "board": "https://apply.workable.com/model-ml",
+   "covenant": false
+  },
+  {
+   "company": "CloudBees",
+   "kind": "expansion",
+   "date": "2026-11-12",
+   "title": "CloudBees opens London office as European enterprises embrace agentic coding - The Manila Times",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbS1GVl9vOGM1MEJSU29QU0ZvX2lMM0NQbEQwZnF4cDZWMDVQYkdaRXo3SUlnS2pSczd5VW5qVkxiQ3hHRWhRdE5OMlV0QmlZUFFNQlFRRlBvLXBHZzFmOE9RMmtQSGIzQmNNdEJpRGVFRWQ2MEdoSmQ4NWFBX3JFb3dVNFZlcFBxVkNZRGl2MDQxc3RjSGdNeTJjanM1VER3S1FEdUctejhnRDM1UDluS0NfYk1Tc2I0VU92WFU5eng0MnYwOHVYdERwSjNKSTU3QXNLcWV1SkxtVmZNV3NpUFEzOHDSAeoBQVVfeXFMT0xSNWFubFhONjN2ZHY3N0ZwdmFUeUs3OS1FWHBMSkU4WHJSZkRzLXc1WXNkcVAxX2htZW5LLXh3M2Z0WDVBOFdOSUZraVhkNG5aZHJ1UXczS09HYWhtdkk3VEZpdjBIdjF6TWQ1SktEMkFKejg2M2hOOGpXQjlJa2d1QzBvLTFjRk1DYlpseVpwYVVlY1ljTzhuV01SOHBncmZTc2xpMTc5dEtraDNzbTIyb2V3OE44V0xQbDkwN3hjS3RZdHI0Vk5GU0x5dGZHeExKSWswSldBb05pc0xKRHFVeUlNUmk2YTJn?oc=5",
+   "score": 60,
+   "sector": "Dev tools",
+   "tracked": true,
+   "hiring": "No UK sales roles seen",
+   "board": "https://jobs.ashbyhq.com/cloudbees",
    "covenant": false
   },
   {

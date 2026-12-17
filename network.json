@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T17:28:05+00:00",
+ "generated_at": "2026-12-17T13:33:09+00:00",
  "companies": [
   {
    "key": "boltz",
@@ -348,7 +348,7 @@
    "reason": {
     "kind": "hiring",
     "title": "Hiring commercial roles in the UK/Europe: (Senior) Account Executive, Business Development Associate",
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "link": "https://apply.workable.com/helical"
    },
    "people_count": 0,
@@ -867,7 +867,7 @@
    "people_count": 3,
    "commercial_roles": [],
    "board": "https://jobs.ashbyhq.com/lindus",
-   "open_roles": 1,
+   "open_roles": 0,
    "last_signal": "2026-04-13"
   },
   {
@@ -1086,7 +1086,7 @@
    "people_count": 1,
    "commercial_roles": [],
    "board": "https://jobs.ashbyhq.com/latentlabs",
-   "open_roles": 9,
+   "open_roles": 6,
    "last_signal": "2026-12-11"
   },
   {
@@ -1187,20 +1187,20 @@
      "kind": "launch"
     },
     {
+     "date": "2026-06-16",
+     "title": "‘Outstanding’ Dr Emma Pepperell is appointed CEO at bit.bio",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX3ZSemxvOVI5bzdpUXBxREQ0dmxxWmZldUtaaURFN2Npc2RRd2Jfc01fU010UlBwZTAzRHQxa1dCYzNXeFA1a0xub2JkX29wMDFITURNWHVMbE5hajdlZDlYSW1EWDFyY1A4X2VsNDZXQzd1bm4ySFRKRkd4bVUtcEc3dWh5MEtEdjZfbk5oMXhBMktYeVN0Tkk5SGpZN01ybHdsMGc1UmhzcW9zUnZtcWdHeUs?oc=5",
+     "source": "Cambridge Independent",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
      "date": "2026-06-14",
      "title": "New CEO unveiled at Cambridge-based bit.bio",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc0stdW90XzNYeWVLVE5QM003RU9pR2c0MW00V0RDd1NoaXpYUlhnN3ZkcXNKOGx2TnQxT2x4VzZkdTVKUFpWSEVlTy1GcHFPWElPLVZfUGRVM2NFUmRMNk1YaTdfV1FidnpxTmI3WWZVbjgta0xBWjRxRkdZVU83NHZIQTA2SlIy?oc=5",
      "source": "Business Weekly",
      "amount_usd_m": null,
      "kind": "launch"
-    },
-    {
-     "date": "2026-06-09",
-     "title": "bit.bio sets out vision to power 'radical change in drug discovery' at Human Cell Forum",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRjZmRm5oQkhBcG9JTnFvNFlGS3dQbElHeXpXamV3RDRhWnNxS1A2MHFYYWxLeDVKY0FwNWRrbVdLVUtzR2RvZjlVdC16c0VKTXRHRnR0Y1VsNEJibVZ6VUNhc1d2WUg0MUVEZFJnMHZKRnZYeFBVbG1uOUJPNDh1bzZ6R2lGcnZXRlF0TnNJZGNxcmNaOEhSVUY1c3ZJZkRMNWZabE1mYTJxNi0xVnJISW1wNDU1RzVrUFp0QV82R3o?oc=5",
-     "source": "Business Weekly",
-     "amount_usd_m": null,
-     "kind": "news"
     }
    ],
    "reason": {
@@ -2565,52 +2565,6 @@
    "last_signal": ""
   },
   {
-   "key": "labgenius",
-   "name": "LabGenius",
-   "hq": "London",
-   "segment": "AI drug discovery & development",
-   "model": "own_pipeline",
-   "covenant": false,
-   "score": 40,
-   "parts": {
-    "team": 6,
-    "momentum": 8,
-    "fit": 11,
-    "uk": 15,
-    "reach": 0
-   },
-   "seeded": true,
-   "signals": [
-    {
-     "date": "2026-06-19",
-     "title": "LabGenius and LG Chem partner on AI-driven cancer antibodies",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYV9GeENISDNzV3g1NHdIcEd3VUxpSFVMZzI3S1lUbDJFV3hRMHVmaVNab29xc252cDZ1ZWVnMEZsZFlXSjVEc0tzb3dOV0Fmd0h0S1pRX2dFVlJVRE0zd25oTHZCWnc4TkF0cWFPcU85NFNIbFhMaDA5aGplelJjTTIwOXB6WlExYlkwQ3FyNFJsekNwQlZaTDg5blpQZmRPT3J3cTJRSkdpZEhydXc?oc=5",
-     "source": "Drug Target Review",
-     "amount_usd_m": null,
-     "kind": "partnership"
-    },
-    {
-     "date": "2025-12-04",
-     "title": "LabGenius Therapeutics Announces New Collaboration with Sanofi for Multiple AI/ML-driven Antibody Optimisation Programmes",
-     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPT0cyQzlmWDFBSWZJeEltNmlUX3prQ3U2aFpfN09hRktjdTBuZ05QdjlzRlhrTFZJLTRsb0c4MG9mbFNVTVFoV2Y4MEd2WVVzckhwczdVeXZ4RzFWZXN4Z2wyUlRGTWRkcXhBVzRiTUhIWWlhN1Z3b2h6SDI3NC1GT3R0cGZuM2ljNkUwczU4ZFhVTkxiay1KcVp5dS1JTURyQmJNU0ZtLWFPaHhrRldyZ2xpOUp5TXpMcUktVl9xeWVjNGxsTEF1bkJjTFVkX0xISjRya3NfYVRndGEySEpFdm5Ic3oxQkRzV25scmwtbGR3RXlNeHRZZ0xhUENuWkp6MXdjUHdOZno?oc=5",
-     "source": "Business Wire",
-     "amount_usd_m": null,
-     "kind": "partnership"
-    }
-   ],
-   "reason": {
-    "kind": "partnership",
-    "title": "LabGenius and LG Chem partner on AI-driven cancer antibodies",
-    "date": "2026-06-19",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYV9GeENISDNzV3g1NHdIcEd3VUxpSFVMZzI3S1lUbDJFV3hRMHVmaVNab29xc252cDZ1ZWVnMEZsZFlXSjVEc0tzb3dOV0Fmd0h0S1pRX2dFVlJVRE0zd25oTHZCWnc4TkF0cWFPcU85NFNIbFhMaDA5aGplelJjTTIwOXB6WlExYlkwQ3FyNFJsekNwQlZaTDg5blpQZmRPT3J3cTJRSkdpZEhydXc?oc=5"
-   },
-   "people_count": 0,
-   "commercial_roles": [],
-   "board": "",
-   "open_roles": 0,
-   "last_signal": "2026-06-19"
-  },
-  {
    "key": "solstice",
    "name": "Solstice",
    "hq": "",
@@ -2647,6 +2601,90 @@
    "board": "",
    "open_roles": 0,
    "last_signal": "2026-05-28"
+  },
+  {
+   "key": "oxfordbraindiagnostics",
+   "name": "Oxford Brain Diagnostics",
+   "hq": "",
+   "segment": "Imaging & diagnostics AI",
+   "model": "unknown",
+   "covenant": false,
+   "score": 39,
+   "parts": {
+    "team": 13,
+    "momentum": 8,
+    "fit": 14,
+    "uk": 4,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "date": "2026-09-15",
+     "title": "Oxford Brain Diagnostics Appoints Healthcare AI Executive Jieun Choe as Chief Executive Officer and Board Director",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWlZXUnRRSFBiUlZYeHBEQ2xVQWJ0ZmNIRFpLTXU2ODNuTlJJenl5ak1DanZLcGMxVExBcmJBeHlxY1F3UXRNWjJUMHBxUWlWM1VZNU1tYVd6WWhQU0NKZktHTF83RjIwblBGMGJnUVdLanZwYThPOFZsdFZsaFRQNzBFSHRhalFkQU4zRzRuWTM5UzMxZjVkU0FnNTVPcHIwMGxZYklVTFFuVEVDZmZfWm9lZEJKcTlycWlWdVF3ZG5OX2xQUkMyakZXTDRfa1hYWTR6dFYtNFZlY2tiRDRaaEhLOTY2QkIyeVE?oc=5",
+     "source": "BioSpace",
+     "amount_usd_m": null,
+     "kind": "news"
+    }
+   ],
+   "reason": {
+    "kind": "news",
+    "title": "Oxford Brain Diagnostics Appoints Healthcare AI Executive Jieun Choe as Chief Executive Officer and Board Director",
+    "date": "2026-09-15",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWlZXUnRRSFBiUlZYeHBEQ2xVQWJ0ZmNIRFpLTXU2ODNuTlJJenl5ak1DanZLcGMxVExBcmJBeHlxY1F3UXRNWjJUMHBxUWlWM1VZNU1tYVd6WWhQU0NKZktHTF83RjIwblBGMGJnUVdLanZwYThPOFZsdFZsaFRQNzBFSHRhalFkQU4zRzRuWTM5UzMxZjVkU0FnNTVPcHIwMGxZYklVTFFuVEVDZmZfWm9lZEJKcTlycWlWdVF3ZG5OX2xQUkMyakZXTDRfa1hYWTR6dFYtNFZlY2tiRDRaaEhLOTY2QkIyeVE?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-09-15"
+  },
+  {
+   "key": "labgenius",
+   "name": "LabGenius",
+   "hq": "London",
+   "segment": "AI drug discovery & development",
+   "model": "own_pipeline",
+   "covenant": false,
+   "score": 38,
+   "parts": {
+    "team": 6,
+    "momentum": 6,
+    "fit": 11,
+    "uk": 15,
+    "reach": 0
+   },
+   "seeded": true,
+   "signals": [
+    {
+     "date": "2026-06-19",
+     "title": "LabGenius and LG Chem partner on AI-driven cancer antibodies",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYV9GeENISDNzV3g1NHdIcEd3VUxpSFVMZzI3S1lUbDJFV3hRMHVmaVNab29xc252cDZ1ZWVnMEZsZFlXSjVEc0tzb3dOV0Fmd0h0S1pRX2dFVlJVRE0zd25oTHZCWnc4TkF0cWFPcU85NFNIbFhMaDA5aGplelJjTTIwOXB6WlExYlkwQ3FyNFJsekNwQlZaTDg5blpQZmRPT3J3cTJRSkdpZEhydXc?oc=5",
+     "source": "Drug Target Review",
+     "amount_usd_m": null,
+     "kind": "partnership"
+    },
+    {
+     "date": "2025-12-04",
+     "title": "LabGenius Therapeutics Announces New Collaboration with Sanofi for Multiple AI/ML-driven Antibody Optimisation Programmes",
+     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPT0cyQzlmWDFBSWZJeEltNmlUX3prQ3U2aFpfN09hRktjdTBuZ05QdjlzRlhrTFZJLTRsb0c4MG9mbFNVTVFoV2Y4MEd2WVVzckhwczdVeXZ4RzFWZXN4Z2wyUlRGTWRkcXhBVzRiTUhIWWlhN1Z3b2h6SDI3NC1GT3R0cGZuM2ljNkUwczU4ZFhVTkxiay1KcVp5dS1JTURyQmJNU0ZtLWFPaHhrRldyZ2xpOUp5TXpMcUktVl9xeWVjNGxsTEF1bkJjTFVkX0xISjRya3NfYVRndGEySEpFdm5Ic3oxQkRzV25scmwtbGR3RXlNeHRZZ0xhUENuWkp6MXdjUHdOZno?oc=5",
+     "source": "Business Wire",
+     "amount_usd_m": null,
+     "kind": "partnership"
+    }
+   ],
+   "reason": {
+    "kind": "partnership",
+    "title": "LabGenius and LG Chem partner on AI-driven cancer antibodies",
+    "date": "2026-06-19",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYV9GeENISDNzV3g1NHdIcEd3VUxpSFVMZzI3S1lUbDJFV3hRMHVmaVNab29xc252cDZ1ZWVnMEZsZFlXSjVEc0tzb3dOV0Fmd0h0S1pRX2dFVlJVRE0zd25oTHZCWnc4TkF0cWFPcU85NFNIbFhMaDA5aGplelJjTTIwOXB6WlExYlkwQ3FyNFJsekNwQlZaTDg5blpQZmRPT3J3cTJRSkdpZEhydXc?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-06-19"
   },
   {
    "key": "healx",
