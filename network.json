@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T13:05:51+00:00",
+ "generated_at": "2026-12-18T22:39:30+00:00",
  "companies": [
   {
    "key": "boltz",
@@ -309,7 +309,7 @@
    "people_count": 4,
    "commercial_roles": [],
    "board": "https://jobs.ashbyhq.com/inherent",
-   "open_roles": 0,
+   "open_roles": 1,
    "last_signal": "2026-12-10"
   },
   {
@@ -708,7 +708,7 @@
    "people_count": 0,
    "commercial_roles": [],
    "board": "https://jobs.ashbyhq.com/owkin",
-   "open_roles": 7,
+   "open_roles": 8,
    "last_signal": "2026-10-07"
   },
   {

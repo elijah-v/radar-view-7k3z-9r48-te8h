@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T13:04:14+00:00",
+ "generated_at": "2026-12-18T22:37:41+00:00",
  "companies": [
   {
    "name": "CodeRabbit",
@@ -260,6 +260,62 @@
     }
    ],
    "board": "https://job-boards.greenhouse.io/tenableinc",
+   "board_kind": "greenhouse",
+   "board_verified": true,
+   "signal": "",
+   "signal_date": "",
+   "signal_kind": "",
+   "note": "From the company universe",
+   "source": "",
+   "auto": true,
+   "horizon": "now",
+   "why_now": "SDR/BDR open; route to AE not stated: ask on first contact",
+   "signal_age": null
+  },
+  {
+   "name": "Endor Labs",
+   "sector": "Cybersecurity",
+   "score": 74,
+   "status": "Apply now",
+   "hiring": "SDR/BDR open; route to AE not stated: ask on first contact",
+   "parts": {
+    "team": 12,
+    "pay": 13,
+    "industry": 20,
+    "timing": 25,
+    "path": 4
+   },
+   "jobs": [
+    {
+     "title": "Enterprise Account Executive - UK",
+     "location": "London, UK",
+     "url": "https://job-boards.greenhouse.io/endorlabs/jobs/4719796005",
+     "pay": "",
+     "kind": "ae",
+     "new": false,
+     "flags": [],
+     "first_seen": "2026-09-22",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": false
+    },
+    {
+     "title": "Sales Development Representative",
+     "location": "London",
+     "url": "https://job-boards.greenhouse.io/endorlabs/jobs/4765801005",
+     "pay": "",
+     "kind": "sdr",
+     "new": true,
+     "flags": [],
+     "first_seen": "2026-12-18",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": false
+    }
+   ],
+   "board": "https://job-boards.greenhouse.io/endorlabs",
    "board_kind": "greenhouse",
    "board_verified": true,
    "signal": "",
@@ -758,7 +814,7 @@
      "url": "https://job-boards.greenhouse.io/vercel/jobs/5752958004",
      "pay": "",
      "kind": "ae",
-     "new": true,
+     "new": false,
      "flags": [],
      "first_seen": "2026-12-17",
      "route": "none",
@@ -1123,6 +1179,22 @@
    },
    "jobs": [
     {
+     "title": "Sales Development Representative - German Speaking",
+     "location": "Berlin / Lisbon / London / Madrid / Remote",
+     "url": "https://jobs.ashbyhq.com/pleo/79d5b549-0f5a-4c90-abec-e17130c0d961",
+     "pay": "",
+     "kind": "sdr",
+     "new": true,
+     "flags": [
+      "needs German?"
+     ],
+     "first_seen": "2026-12-18",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": false
+    },
+    {
      "title": "Sales Development Representative - Dutch Speaking",
      "location": "Amsterdam / Lisbon / London / Madrid / Remote",
      "url": "https://jobs.ashbyhq.com/pleo/9434403c-8559-4240-8b39-f5dbcb965092",
@@ -1453,7 +1525,7 @@
      "url": "https://jobs.ashbyhq.com/clickup/a8385e78-0d0f-45d7-94ec-b6ee4ed408d1",
      "pay": "",
      "kind": "ae",
-     "new": true,
+     "new": false,
      "flags": [
       "needs Dach?",
       "needs German"
@@ -1994,61 +2066,25 @@
  ],
  "spotted": [
   {
-   "name": "Yonder",
-   "score": 56,
+   "name": "Monzo",
+   "score": 68,
    "kind": "funding",
-   "title": "Yonder raises £38.6m to fund European expansion - FinTech Futures",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81cUgtUFN6NE9LNEZCNEQ5RDgwNlFBeTkzY1FPMmdlcERMcnRTcmVUOGZ6SDU2eUZQWkM2d2dpVmxaUW9PYkY2aVFYaWlsT0U5WlFIOGtHdElPcW9hYVhFNUFhSTRKZGdOS0RaZ0JSRnNZRTdwLW45c3hzYTJlaFU?oc=5",
+   "title": "Monzo bags $500M, 1KOMMA5° takes EU to court, and meet Europe's new startup-led lobbying group - Tech.eu",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdXlqQ1doSkc3djhYbkxKWm0wczl4NUFzY1daSHBUNERVbkJ4NGJ2TC0xYnlUYmlOODJyMzRfWEZOUG9BX2NiQzBNSWFPODRHaXU2UGdqelNiZEJwTnpwdU5pRUhnMFdDV0JLbjZDdkh4aVptbC1MeW5nVlY2NTh0bUZSOGR1a2pqUXo0RzhXbTFSblFfcnRMX2FzRTY4RWJCR0JxbHZVcFJ6SXpZOXdxZDROcDkyM2d5VGc?oc=5",
    "published": "2026-12-18",
-   "source": "FinTech Futures",
-   "sector": "Fintech",
-   "covenant": false,
-   "tracked": false
-  },
-  {
-   "name": "Sablefell",
-   "score": 54,
-   "kind": "funding",
-   "title": "Breaking Europe’s dependence on US cybertech: Sablefell secures €6.5 million for sovereign AI defences - EU-Startups",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMHBRalpNLUtWVVZZanZBMFRTU043ZV9LTjBBeXNON3haYnNQVU5seW1LQ3ZxbWt2Y3B3dnZsOUVwWjM4NV9nUXAyeTU0NmthSUZpcXdlMWhzUGplRll2MDZkZU5hNkhKU3UwTm1NdW81NlBPLVRBR2Jid0hBNU5TMGpDNzJNR2Nrc21VSjBpREdld3FOc0pBNHc1ZFFZXzNBT2Z1eS1XMVU3aWxrUTZTY0JmZGgtUFZQZ2NfZ1BYYi1JYW5JbFdiTzY4Ulo1aTRac1IyRFpJejh4U0Rt?oc=5",
-   "published": "2026-12-18",
-   "source": "EU-Startups",
-   "sector": "Cybersecurity",
-   "covenant": false,
-   "tracked": false
-  },
-  {
-   "name": "Orlen",
-   "score": 54,
-   "kind": "funding",
-   "title": "Cyberattack Hits Poland's Orlen, Raises Concerns Over European Energy Security - Analytics Insight",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV0hfN09KMFVSRlNodmNwZFlVYnRZXzI1UFluOUxHZ1BEcEo4bGJiWnlHMHRNRDE5NW11SzRyTzFYMV9jRndGUDVoZ2I4UnRoa25vMG93RjlEajRSeHhOSGZlQ3lFMEdvWXpFTHQ0TWZDNDlNZjY4dHVoRlNRUkhqMmQ1amU0NDdrLUhfcDRFUlV1OFFHWEtQb2pNLXcwX1AzWnloRFRwcllnQ2hiZUQ0UW42VEjSAcIBQVVfeXFMT21zYUcwd05pNGF5c0gtNVBCeEtRVHplSUZLNThtbEwzT2tzVEl3SnlvX1J1TlNyMDZQZHpZV3J4ZG42TnlOWFZ4MDRFNm9WMWlqWDlHQUV4bExDTUQzaXdPb1pReGI4UW9CNjRmSFJBeU9vV3A4dHZHZlliRUZVem9TV001ZUZRaVZEV0tFRWlGcDl3ZXp2ZWROSzdWd1RrdHJqT2JpZ1JQaVBjTGpLaVJIY1dIMUJhclJWNUg1TlpiSFE?oc=5",
-   "published": "2026-12-17",
-   "source": "Analytics Insight",
-   "sector": "Cybersecurity",
-   "covenant": false,
-   "tracked": false
-  },
-  {
-   "name": "Revolut",
-   "score": 54,
-   "kind": "funding",
-   "title": "Revolut launches credit cards for UK customers - BusinessCloud",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQblVBcC1wa1JCVnMwam92Wk5oQVcwaGFzamtPLWxyRHNTTUhOZk5zbGFGMkluM25KMXNEQVc5OWpFZTZxb19zeGRUUXlIVDh3aHE3T2JORG91c1M2S1dmY0dub2Z5empfNThGWmNMUjBGdnlzYjZHRktmS2hZc08tTHNXQXJRTGM?oc=5",
-   "published": "2026-12-18",
-   "source": "BusinessCloud",
+   "source": "Tech.eu",
    "sector": "Other",
    "covenant": false,
-   "tracked": false
+   "tracked": true
   },
   {
-   "name": "Yield Lab Europe",
-   "score": 52,
-   "kind": "funding",
-   "title": "Irish investor Yield Lab Europe raises €50 million to back the next generation of AgriFoodTech startups - EU-Startups",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSVBvTmZfS0ZvdEtqbEtpeUwzeURxSjlycEVJTEVxd2gwQkZuZV9DZkF1dDRvcDF4MWdELWh1MmNMWS0xRHRDZi02ZU0xTndvajktMklBUnd1UUhiQ0VsaFJkNzM3X1dTSWpUUVJQZVhpT2R6bkhyQ0VlNER6dmliVFlxdDNIVzRVcFVDRDBYcXBlZWhENzhXa1EydlVXRnBtZXRrNjJuSmlGaFU0VzhUOUNoNDE5cEpqVlhLSDhVLURIRTFkZkVOb3Q5WUJkRUdCVHVGaml6bw?oc=5",
-   "published": "2026-12-17",
-   "source": "EU-Startups",
+   "name": "Park Place Technologies",
+   "score": 51,
+   "kind": "expansion",
+   "title": "Park Place Technologies opens new EMEA headquarters in London - Data Centre Solutions",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWk1fQkZJSmQ3WWJPa1g5V3dBOWtXUW51SlJHRFhuNXVrNzJzNXdKTnFxeFFvX2ozSkJydHZNcTNpWmJQU2k3OHJyX3VWUFl3X1p1cWVlakxFei1RWkVUXzY1R3ZMbVZ6MUd2NlBObDQ3eks3bi0zM1k4TFpNV1I5N2xyd2JhdWxBUVNVNmN5cGFza1hERGRTaURXRlFpSGdPWkpZ?oc=5",
+   "published": "2026-12-09",
+   "source": "Data Centre Solutions",
    "sector": "Other",
    "covenant": false,
    "tracked": false
@@ -2088,6 +2124,19 @@
    "title": "Revolut launches credit cards for UK customers - BusinessCloud",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQblVBcC1wa1JCVnMwam92Wk5oQVcwaGFzamtPLWxyRHNTTUhOZk5zbGFGMkluM25KMXNEQVc5OWpFZTZxb19zeGRUUXlIVDh3aHE3T2JORG91c1M2S1dmY0dub2Z5empfNThGWmNMUjBGdnlzYjZHRktmS2hZc08tTHNXQXJRTGM?oc=5",
    "score": 54,
+   "sector": "Other",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
+  {
+   "company": "Monzo",
+   "kind": "funding",
+   "date": "2026-12-18",
+   "title": "Monzo bags $500M, 1KOMMA5° takes EU to court, and meet Europe's new startup-led lobbying group - Tech.eu",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdXlqQ1doSkc3djhYbkxKWm0wczl4NUFzY1daSHBUNERVbkJ4NGJ2TC0xYnlUYmlOODJyMzRfWEZOUG9BX2NiQzBNSWFPODRHaXU2UGdqelNiZEJwTnpwdU5pRUhnMFdDV0JLbjZDdkh4aVptbC1MeW5nVlY2NTh0bUZSOGR1a2pqUXo0RzhXbTFSblFfcnRMX2FzRTY4RWJCR0JxbHZVcFJ6SXpZOXdxZDROcDkyM2d5VGc?oc=5",
+   "score": 68,
    "sector": "Other",
    "tracked": false,
    "hiring": "",
@@ -2360,6 +2409,19 @@
    "date": "2026-12-09",
    "title": "Park Place opens new EMEA headquarters in London - ChannelLife UK",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc3lZcWk3bjhUVTB1VDFsbzRrUWNyS214U3F0ZnEtR3pQU0Ezd1Ayb3VNZmJfalBLRzN1YWZ4emR0ZXZKY1VRbExHdjRUVkdRY0NsMGpmdVpOaHU0djhhdktRNkE3VTRFMzVGU2VaaXl3cmZIbTluNDJiTkpiZWx1OFpGcVhVMDg?oc=5",
+   "score": 51,
+   "sector": "Other",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
+  {
+   "company": "Park Place Technologies",
+   "kind": "expansion",
+   "date": "2026-12-09",
+   "title": "Park Place Technologies opens new EMEA headquarters in London - Data Centre Solutions",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWk1fQkZJSmQ3WWJPa1g5V3dBOWtXUW51SlJHRFhuNXVrNzJzNXdKTnFxeFFvX2ozSkJydHZNcTNpWmJQU2k3OHJyX3VWUFl3X1p1cWVlakxFei1RWkVUXzY1R3ZMbVZ6MUd2NlBObDQ3eks3bi0zM1k4TFpNV1I5N2xyd2JhdWxBUVNVNmN5cGFza1hERGRTaURXRlFpSGdPWkpZ?oc=5",
    "score": 51,
    "sector": "Other",
    "tracked": false,
@@ -2867,6 +2929,10 @@
   {
    "title": "How Software Turned Prop Trading Into a $3.5 Billion Industry - UKTN",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOczg0ZzctbmlaRkNkOEd1bURzOFBpU3dhb2RhX1R0YzNHTzA4TWVfMEUwTkF4ZVNzMWhGRTF4UG1YaW5mc0xkQy1UaVV2NGo0SmliN0RGejZvR3pzTWNYV3pFM0pZMG1SQnZGODJtd1Z1dGZ2ZlF6QVEzSjJQcXh3UExHNzR4RTRmaFZ6SzRqTlRsWDBxT1FEREFJaw?oc=5"
+  },
+  {
+   "title": "UK Startup Funding Report: £1349.7m raised across Healthtech, Fintech and AI (14–18 Dec 2026). - Startupmag",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uM2FoTDQ5cnozZndBaFlQX1RxTjNGN21nVUh0UHo0ejgzdGp2YWMzajItdEs2R2RpbTByUHBBQkxIaFdpcGtsbGkycjdlU2Uyb0xXdWtOa0U3OVI0UjVrdF91QmZsR3RZZkU3VjJBZ0tGdjFEd3BRTGhncWRoMTg?oc=5"
   }
  ]
 }
