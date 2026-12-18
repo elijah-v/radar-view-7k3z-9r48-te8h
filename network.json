@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T13:33:09+00:00",
+ "generated_at": "2026-12-18T13:05:51+00:00",
  "companies": [
   {
    "key": "boltz",
@@ -100,7 +100,7 @@
    "people_count": 0,
    "commercial_roles": [],
    "board": "https://jobs.ashbyhq.com/boltz",
-   "open_roles": 12,
+   "open_roles": 11,
    "last_signal": "2026-11-20"
   },
   {
@@ -348,7 +348,7 @@
    "reason": {
     "kind": "hiring",
     "title": "Hiring commercial roles in the UK/Europe: (Senior) Account Executive, Business Development Associate",
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "link": "https://apply.workable.com/helical"
    },
    "people_count": 0,
@@ -385,6 +385,14 @@
    },
    "seeded": true,
    "signals": [
+    {
+     "date": "2026-12-18",
+     "title": "Isomorphic Labs and AI drug trials: what the evidence says",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObkJjbmZldWQ2VjZtOFpPdkZPT2pobHpja0FaNmZPSWo2MFV2NUw5R3RUeV8welpyMTV1aXFaeDBsSkY5b1BFN0RNaUlHd3ZKdUFIV3A2eFlKU29NM3FCS21Pd1lveU0tLXZBbUp5Z2pMYUl2NVpDQ2JFWFBwZGZlVkY0aWtYUzV2UVRj?oc=5",
+     "source": "NeoTeo",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
     {
      "date": "2026-12-07",
      "title": "Isomorphic Labs first clinical cancer trial begins by...?",
@@ -472,14 +480,6 @@
      "source": "Isomorphic Labs",
      "amount_usd_m": 2100.0,
      "kind": "funding"
-    },
-    {
-     "date": "2026-05-15",
-     "title": "Isomorphic Labs Raises $2.1 Billion To Scale AI Drug Discovery",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWmhxWWY0STlSU3BRT1VkRjVYWWwwRFhQYUg4VWpIemxiRHdodEdCdVJJM2JNX0x2X2x3R0hpSXRoM2w2Vi1tTTJHS2duTGl6UFBYb0ZUNVhFNHVrd1hPemlwM0pzMjBwRDRSWDJpTjZTMFJRZk10LWg3bUhqWHNTSmJEamk?oc=5",
-     "source": "YourStory.com",
-     "amount_usd_m": 2100.0,
-     "kind": "funding"
     }
    ],
    "reason": {
@@ -498,7 +498,7 @@
    ],
    "board": "https://job-boards.greenhouse.io/isomorphiclabs",
    "open_roles": 39,
-   "last_signal": "2026-12-07"
+   "last_signal": "2026-12-18"
   },
   {
    "key": "adaptyv",
@@ -708,7 +708,7 @@
    "people_count": 0,
    "commercial_roles": [],
    "board": "https://jobs.ashbyhq.com/owkin",
-   "open_roles": 6,
+   "open_roles": 7,
    "last_signal": "2026-10-07"
   },
   {
@@ -2755,10 +2755,10 @@
    "segment": "Other life sciences tech",
    "model": "unknown",
    "covenant": false,
-   "score": 31,
+   "score": 29,
    "parts": {
     "team": 6,
-    "momentum": 9,
+    "momentum": 7,
     "fit": 9,
     "uk": 7,
     "reach": 0

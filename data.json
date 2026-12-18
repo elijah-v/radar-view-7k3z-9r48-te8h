@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T13:31:31+00:00",
+ "generated_at": "2026-12-18T13:04:14+00:00",
  "companies": [
   {
    "name": "CodeRabbit",
@@ -74,7 +74,7 @@
    "auto": false,
    "horizon": "now",
    "why_now": "SDR/BDR open; route to AE not stated: ask on first contact",
-   "signal_age": 127
+   "signal_age": 128
   },
   {
    "name": "Dust",
@@ -208,7 +208,7 @@
      "url": "https://job-boards.greenhouse.io/huntress/jobs/7753671003",
      "pay": "",
      "kind": "sdr",
-     "new": true,
+     "new": false,
      "flags": [],
      "first_seen": "2026-05-29",
      "route": "none",
@@ -418,7 +418,7 @@
      "url": "https://jobs.ashbyhq.com/WRITER/0662a8e7-2726-4196-bce7-0a3e93ef1c5b",
      "pay": "",
      "kind": "sdr",
-     "new": true,
+     "new": false,
      "flags": [],
      "first_seen": "2026-12-16",
      "route": "none",
@@ -432,7 +432,7 @@
      "url": "https://jobs.ashbyhq.com/WRITER/0d3ff836-8a63-463b-9b3a-52c4f77283a3",
      "pay": "",
      "kind": "ae",
-     "new": true,
+     "new": false,
      "flags": [],
      "first_seen": "2026-12-16",
      "route": "none",
@@ -597,7 +597,7 @@
      "spanish": false
     },
     {
-     "title": "Commercial Account Executive (UK)",
+     "title": "Commercial Account Executive, UK&I (London)",
      "location": "London",
      "url": "https://jobs.ashbyhq.com/langchain/65dbb419-ca80-4fda-b1b7-b81c08878992",
      "pay": "",
@@ -625,7 +625,7 @@
      "spanish": false
     },
     {
-     "title": "Enterprise Account Executive (UK)",
+     "title": "Enterprise Account Executive, Southern EMEA (London)",
      "location": "London",
      "url": "https://jobs.ashbyhq.com/langchain/df3a645d-5c08-4ea2-8823-7e40a5cbf9a6",
      "pay": "",
@@ -747,6 +747,20 @@
      "new": false,
      "flags": [],
      "first_seen": "2026-05-21",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": false
+    },
+    {
+     "title": "Account Executive, Startups, Activations",
+     "location": "Hybrid - London",
+     "url": "https://job-boards.greenhouse.io/vercel/jobs/5752958004",
+     "pay": "",
+     "kind": "ae",
+     "new": true,
+     "flags": [],
+     "first_seen": "2026-12-17",
      "route": "none",
      "route_quote": "",
      "inbound_led": false,
@@ -961,20 +975,6 @@
      "new": false,
      "flags": [],
      "first_seen": "2026-10-16",
-     "route": "vague",
-     "route_quote": "…GitLab’s policies and practices relating to recruitment, employment, career development and advancement, promotion, and retirement are based solely on merit,…",
-     "inbound_led": false,
-     "spanish": false
-    },
-    {
-     "title": "Strategic Account Executive - Spain",
-     "location": "Remote, France; Remote, Spain; Remote, United Kingdom",
-     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8986627002",
-     "pay": "",
-     "kind": "ae",
-     "new": false,
-     "flags": [],
-     "first_seen": "2026-12-15",
      "route": "vague",
      "route_quote": "…GitLab’s policies and practices relating to recruitment, employment, career development and advancement, promotion, and retirement are based solely on merit,…",
      "inbound_led": false,
@@ -1209,48 +1209,6 @@
    "signal_age": null
   },
   {
-   "name": "Adyen",
-   "sector": "Fintech",
-   "score": 69,
-   "status": "Check first",
-   "hiring": "Job board matched by name: check it's the right company. SDR/BDR open; route to AE not stated: ask on first contact",
-   "parts": {
-    "team": 12,
-    "pay": 13,
-    "industry": 15,
-    "timing": 25,
-    "path": 4
-   },
-   "jobs": [
-    {
-     "title": "Enterprise Business Development Representative",
-     "location": "London",
-     "url": "https://job-boards.greenhouse.io/adyen/jobs/8469297",
-     "pay": "",
-     "kind": "sdr",
-     "new": false,
-     "flags": [],
-     "first_seen": "2026-12-14",
-     "route": "none",
-     "route_quote": "",
-     "inbound_led": false,
-     "spanish": false
-    }
-   ],
-   "board": "https://job-boards.greenhouse.io/adyen",
-   "board_kind": "greenhouse",
-   "board_verified": false,
-   "signal": "",
-   "signal_date": "",
-   "signal_kind": "",
-   "note": "From the company universe",
-   "source": "",
-   "auto": true,
-   "horizon": "now",
-   "why_now": "Job board matched by name: check it's the right company. SDR/BDR open; route to AE not stated: ask on first contact",
-   "signal_age": null
-  },
-  {
    "name": "Zenity",
    "sector": "Cybersecurity",
    "score": 90,
@@ -1274,8 +1232,8 @@
    "source": "",
    "auto": false,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 32 days ago",
-   "signal_age": 32
+   "why_now": "UK / EMEA sales leader hire, 33 days ago",
+   "signal_age": 33
   },
   {
    "name": "incident.io",
@@ -1301,8 +1259,8 @@
    "source": "",
    "auto": true,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 63 days ago",
-   "signal_age": 63
+   "why_now": "UK / EMEA sales leader hire, 64 days ago",
+   "signal_age": 64
   },
   {
    "name": "Geordie AI",
@@ -1344,7 +1302,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 203
+   "signal_age": 204
   },
   {
    "name": "Conduct",
@@ -1400,7 +1358,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "Sales leader hiring",
-   "signal_age": 7
+   "signal_age": 8
   },
   {
    "name": "Hiverge",
@@ -1442,7 +1400,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 14
+   "signal_age": 15
   },
   {
    "name": "ClickUp",
@@ -1488,6 +1446,23 @@
      "route_quote": "",
      "inbound_led": false,
      "spanish": false
+    },
+    {
+     "title": "Enterprise Account Executive - DACH",
+     "location": "Remote / United Kingdom / Ireland / Remote",
+     "url": "https://jobs.ashbyhq.com/clickup/a8385e78-0d0f-45d7-94ec-b6ee4ed408d1",
+     "pay": "",
+     "kind": "ae",
+     "new": true,
+     "flags": [
+      "needs Dach?",
+      "needs German"
+     ],
+     "first_seen": "2026-12-18",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": false
     }
    ],
    "board": "https://jobs.ashbyhq.com/clickup",
@@ -1501,7 +1476,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "Sales leader hiring",
-   "signal_age": 14
+   "signal_age": 15
   },
   {
    "name": "Cyera",
@@ -1528,7 +1503,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 161
+   "signal_age": 162
   },
   {
    "name": "Arondite",
@@ -1555,7 +1530,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 10
+   "signal_age": 11
   },
   {
    "name": "VC Plural",
@@ -1582,7 +1557,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 5
+   "signal_age": 6
   },
   {
    "name": "Valarian",
@@ -1609,7 +1584,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 157
+   "signal_age": 158
   },
   {
    "name": "Arrakis",
@@ -1636,7 +1611,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 146
+   "signal_age": 147
   },
   {
    "name": "Onyx Security",
@@ -1663,7 +1638,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 7
+   "signal_age": 8
   },
   {
    "name": "Fractile",
@@ -1690,7 +1665,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 30
+   "signal_age": 31
   },
   {
    "name": "Agon",
@@ -1717,7 +1692,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 24
+   "signal_age": 25
   },
   {
    "name": "Datology",
@@ -1744,7 +1719,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 10
+   "signal_age": 11
   },
   {
    "name": "Ankar",
@@ -1771,7 +1746,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 365
+   "signal_age": 366
   },
   {
    "name": "Model ML",
@@ -1798,7 +1773,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 30
+   "signal_age": 31
   },
   {
    "name": "Capital Group",
@@ -1825,7 +1800,34 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 8
+   "signal_age": 9
+  },
+  {
+   "name": "ORCA Computing",
+   "sector": "Other",
+   "score": 61,
+   "status": "Watch",
+   "hiring": "No UK sales roles seen",
+   "parts": {
+    "team": 20,
+    "pay": 13,
+    "industry": 8,
+    "timing": 18,
+    "path": 2
+   },
+   "jobs": [],
+   "board": "https://jobs.ashbyhq.com/orca",
+   "board_kind": "ashby",
+   "board_verified": false,
+   "signal": "London-based ORCA Computing raises €38.22 million to bring quantum accelerators to more data centres - EU-Startups",
+   "signal_date": "2026-12-17",
+   "signal_kind": "funding",
+   "note": "",
+   "source": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPakhIcDBqcmlMRkdNR1k2VklPUkl5Y1NYbHZkT25RMTMwOUswN3BKRmVBclJaaWU3MTJ1NmNHQnFBS3BxRTRpdTI4UnFtUG1EUHUyWWUzWmYwbGdSY2J3c2hDaGliZnVtaDB4NXNEb0phYl9Jd2Zlbm1ib0cyTzltbzVDLWtSdjh4emNlbXJEeDhrZ1NYNnphb2pYd1JfUWxMaFBGY0xFN0FzU0VOcF9yQ0Y3VDRWMzExYlUzRGVHOGRmdUM5VVJWRjRBQ21TM0lyakxJ?oc=5",
+   "auto": true,
+   "horizon": "pipeline",
+   "why_now": "",
+   "signal_age": 1
   },
   {
    "name": "Arrive",
@@ -1852,7 +1854,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 29
+   "signal_age": 30
   },
   {
    "name": "CloudBees",
@@ -1879,7 +1881,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 35
+   "signal_age": 36
   },
   {
    "name": "FTV Capital",
@@ -1906,7 +1908,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 9
+   "signal_age": 10
   },
   {
    "name": "Mindgard",
@@ -1933,7 +1935,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 127
+   "signal_age": 128
   },
   {
    "name": "Gradient Labs",
@@ -1960,7 +1962,7 @@
    "auto": false,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 199
+   "signal_age": 200
   },
   {
    "name": "Tracebit",
@@ -1987,36 +1989,111 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 275
+   "signal_age": 276
   }
  ],
  "spotted": [
   {
-   "name": "ORCA Computing",
-   "score": 61,
-   "kind": "funding",
-   "title": "London-based ORCA Computing raises €38.22 million to bring quantum accelerators to more data centres - EU-Startups",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPakhIcDBqcmlMRkdNR1k2VklPUkl5Y1NYbHZkT25RMTMwOUswN3BKRmVBclJaaWU3MTJ1NmNHQnFBS3BxRTRpdTI4UnFtUG1EUHUyWWUzWmYwbGdSY2J3c2hDaGliZnVtaDB4NXNEb0phYl9Jd2Zlbm1ib0cyTzltbzVDLWtSdjh4emNlbXJEeDhrZ1NYNnphb2pYd1JfUWxMaFBGY0xFN0FzU0VOcF9yQ0Y3VDRWMzExYlUzRGVHOGRmdUM5VVJWRjRBQ21TM0lyakxJ?oc=5",
-   "published": "2026-12-17",
-   "source": "EU-Startups",
-   "sector": "Other",
-   "covenant": false,
-   "tracked": true
-  },
-  {
    "name": "Yonder",
    "score": 56,
    "kind": "funding",
-   "title": "UK fintech Yonder raises £38.6 mn to expand its rewards cards across Europe - Beinsure",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5GRTZCeGxxXzlPX1JNYkZsUmZ3ajlub2ptUzBOQkx1ajVpVE90RVIwSnFPUVZOZ2lfbVhXSGlCV1A4b3VMNWdoNUU4TUZUVVFXc3hIYjQ3VGpqMWc1MjBGd29RUDgxMTg1NGUyUFBhN0wyNXN1WDJva0NFdk4?oc=5",
-   "published": "2026-12-17",
-   "source": "Beinsure",
+   "title": "Yonder raises £38.6m to fund European expansion - FinTech Futures",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81cUgtUFN6NE9LNEZCNEQ5RDgwNlFBeTkzY1FPMmdlcERMcnRTcmVUOGZ6SDU2eUZQWkM2d2dpVmxaUW9PYkY2aVFYaWlsT0U5WlFIOGtHdElPcW9hYVhFNUFhSTRKZGdOS0RaZ0JSRnNZRTdwLW45c3hzYTJlaFU?oc=5",
+   "published": "2026-12-18",
+   "source": "FinTech Futures",
    "sector": "Fintech",
+   "covenant": false,
+   "tracked": false
+  },
+  {
+   "name": "Sablefell",
+   "score": 54,
+   "kind": "funding",
+   "title": "Breaking Europe’s dependence on US cybertech: Sablefell secures €6.5 million for sovereign AI defences - EU-Startups",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMHBRalpNLUtWVVZZanZBMFRTU043ZV9LTjBBeXNON3haYnNQVU5seW1LQ3ZxbWt2Y3B3dnZsOUVwWjM4NV9nUXAyeTU0NmthSUZpcXdlMWhzUGplRll2MDZkZU5hNkhKU3UwTm1NdW81NlBPLVRBR2Jid0hBNU5TMGpDNzJNR2Nrc21VSjBpREdld3FOc0pBNHc1ZFFZXzNBT2Z1eS1XMVU3aWxrUTZTY0JmZGgtUFZQZ2NfZ1BYYi1JYW5JbFdiTzY4Ulo1aTRac1IyRFpJejh4U0Rt?oc=5",
+   "published": "2026-12-18",
+   "source": "EU-Startups",
+   "sector": "Cybersecurity",
+   "covenant": false,
+   "tracked": false
+  },
+  {
+   "name": "Orlen",
+   "score": 54,
+   "kind": "funding",
+   "title": "Cyberattack Hits Poland's Orlen, Raises Concerns Over European Energy Security - Analytics Insight",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV0hfN09KMFVSRlNodmNwZFlVYnRZXzI1UFluOUxHZ1BEcEo4bGJiWnlHMHRNRDE5NW11SzRyTzFYMV9jRndGUDVoZ2I4UnRoa25vMG93RjlEajRSeHhOSGZlQ3lFMEdvWXpFTHQ0TWZDNDlNZjY4dHVoRlNRUkhqMmQ1amU0NDdrLUhfcDRFUlV1OFFHWEtQb2pNLXcwX1AzWnloRFRwcllnQ2hiZUQ0UW42VEjSAcIBQVVfeXFMT21zYUcwd05pNGF5c0gtNVBCeEtRVHplSUZLNThtbEwzT2tzVEl3SnlvX1J1TlNyMDZQZHpZV3J4ZG42TnlOWFZ4MDRFNm9WMWlqWDlHQUV4bExDTUQzaXdPb1pReGI4UW9CNjRmSFJBeU9vV3A4dHZHZlliRUZVem9TV001ZUZRaVZEV0tFRWlGcDl3ZXp2ZWROSzdWd1RrdHJqT2JpZ1JQaVBjTGpLaVJIY1dIMUJhclJWNUg1TlpiSFE?oc=5",
+   "published": "2026-12-17",
+   "source": "Analytics Insight",
+   "sector": "Cybersecurity",
+   "covenant": false,
+   "tracked": false
+  },
+  {
+   "name": "Revolut",
+   "score": 54,
+   "kind": "funding",
+   "title": "Revolut launches credit cards for UK customers - BusinessCloud",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQblVBcC1wa1JCVnMwam92Wk5oQVcwaGFzamtPLWxyRHNTTUhOZk5zbGFGMkluM25KMXNEQVc5OWpFZTZxb19zeGRUUXlIVDh3aHE3T2JORG91c1M2S1dmY0dub2Z5empfNThGWmNMUjBGdnlzYjZHRktmS2hZc08tTHNXQXJRTGM?oc=5",
+   "published": "2026-12-18",
+   "source": "BusinessCloud",
+   "sector": "Other",
+   "covenant": false,
+   "tracked": false
+  },
+  {
+   "name": "Yield Lab Europe",
+   "score": 52,
+   "kind": "funding",
+   "title": "Irish investor Yield Lab Europe raises €50 million to back the next generation of AgriFoodTech startups - EU-Startups",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSVBvTmZfS0ZvdEtqbEtpeUwzeURxSjlycEVJTEVxd2gwQkZuZV9DZkF1dDRvcDF4MWdELWh1MmNMWS0xRHRDZi02ZU0xTndvajktMklBUnd1UUhiQ0VsaFJkNzM3X1dTSWpUUVJQZVhpT2R6bkhyQ0VlNER6dmliVFlxdDNIVzRVcFVDRDBYcXBlZWhENzhXa1EydlVXRnBtZXRrNjJuSmlGaFU0VzhUOUNoNDE5cEpqVlhLSDhVLURIRTFkZkVOb3Q5WUJkRUdCVHVGaml6bw?oc=5",
+   "published": "2026-12-17",
+   "source": "EU-Startups",
+   "sector": "Other",
    "covenant": false,
    "tracked": false
   }
  ],
  "pipeline": [
+  {
+   "company": "Yonder",
+   "kind": "funding",
+   "date": "2026-12-18",
+   "title": "Yonder raises £38.6m to fund European expansion - FinTech Futures",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81cUgtUFN6NE9LNEZCNEQ5RDgwNlFBeTkzY1FPMmdlcERMcnRTcmVUOGZ6SDU2eUZQWkM2d2dpVmxaUW9PYkY2aVFYaWlsT0U5WlFIOGtHdElPcW9hYVhFNUFhSTRKZGdOS0RaZ0JSRnNZRTdwLW45c3hzYTJlaFU?oc=5",
+   "score": 56,
+   "sector": "Fintech",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
+  {
+   "company": "Sablefell",
+   "kind": "funding",
+   "date": "2026-12-18",
+   "title": "Breaking Europe’s dependence on US cybertech: Sablefell secures €6.5 million for sovereign AI defences - EU-Startups",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMHBRalpNLUtWVVZZanZBMFRTU043ZV9LTjBBeXNON3haYnNQVU5seW1LQ3ZxbWt2Y3B3dnZsOUVwWjM4NV9nUXAyeTU0NmthSUZpcXdlMWhzUGplRll2MDZkZU5hNkhKU3UwTm1NdW81NlBPLVRBR2Jid0hBNU5TMGpDNzJNR2Nrc21VSjBpREdld3FOc0pBNHc1ZFFZXzNBT2Z1eS1XMVU3aWxrUTZTY0JmZGgtUFZQZ2NfZ1BYYi1JYW5JbFdiTzY4Ulo1aTRac1IyRFpJejh4U0Rt?oc=5",
+   "score": 54,
+   "sector": "Cybersecurity",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
+  {
+   "company": "Revolut",
+   "kind": "funding",
+   "date": "2026-12-18",
+   "title": "Revolut launches credit cards for UK customers - BusinessCloud",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQblVBcC1wa1JCVnMwam92Wk5oQVcwaGFzamtPLWxyRHNTTUhOZk5zbGFGMkluM25KMXNEQVc5OWpFZTZxb19zeGRUUXlIVDh3aHE3T2JORG91c1M2S1dmY0dub2Z5empfNThGWmNMUjBGdnlzYjZHRktmS2hZc08tTHNXQXJRTGM?oc=5",
+   "score": 54,
+   "sector": "Other",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
   {
    "company": "ORCA Computing",
    "kind": "funding",
@@ -2025,9 +2102,9 @@
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPakhIcDBqcmlMRkdNR1k2VklPUkl5Y1NYbHZkT25RMTMwOUswN3BKRmVBclJaaWU3MTJ1NmNHQnFBS3BxRTRpdTI4UnFtUG1EUHUyWWUzWmYwbGdSY2J3c2hDaGliZnVtaDB4NXNEb0phYl9Jd2Zlbm1ib0cyTzltbzVDLWtSdjh4emNlbXJEeDhrZ1NYNnphb2pYd1JfUWxMaFBGY0xFN0FzU0VOcF9yQ0Y3VDRWMzExYlUzRGVHOGRmdUM5VVJWRjRBQ21TM0lyakxJ?oc=5",
    "score": 61,
    "sector": "Other",
-   "tracked": false,
-   "hiring": "",
-   "board": "",
+   "tracked": true,
+   "hiring": "No UK sales roles seen",
+   "board": "https://jobs.ashbyhq.com/orca",
    "covenant": false
   },
   {
@@ -2038,6 +2115,32 @@
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5GRTZCeGxxXzlPX1JNYkZsUmZ3ajlub2ptUzBOQkx1ajVpVE90RVIwSnFPUVZOZ2lfbVhXSGlCV1A4b3VMNWdoNUU4TUZUVVFXc3hIYjQ3VGpqMWc1MjBGd29RUDgxMTg1NGUyUFBhN0wyNXN1WDJva0NFdk4?oc=5",
    "score": 56,
    "sector": "Fintech",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
+  {
+   "company": "Orlen",
+   "kind": "funding",
+   "date": "2026-12-17",
+   "title": "Cyberattack Hits Poland's Orlen, Raises Concerns Over European Energy Security - Analytics Insight",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV0hfN09KMFVSRlNodmNwZFlVYnRZXzI1UFluOUxHZ1BEcEo4bGJiWnlHMHRNRDE5NW11SzRyTzFYMV9jRndGUDVoZ2I4UnRoa25vMG93RjlEajRSeHhOSGZlQ3lFMEdvWXpFTHQ0TWZDNDlNZjY4dHVoRlNRUkhqMmQ1amU0NDdrLUhfcDRFUlV1OFFHWEtQb2pNLXcwX1AzWnloRFRwcllnQ2hiZUQ0UW42VEjSAcIBQVVfeXFMT21zYUcwd05pNGF5c0gtNVBCeEtRVHplSUZLNThtbEwzT2tzVEl3SnlvX1J1TlNyMDZQZHpZV3J4ZG42TnlOWFZ4MDRFNm9WMWlqWDlHQUV4bExDTUQzaXdPb1pReGI4UW9CNjRmSFJBeU9vV3A4dHZHZlliRUZVem9TV001ZUZRaVZEV0tFRWlGcDl3ZXp2ZWROSzdWd1RrdHJqT2JpZ1JQaVBjTGpLaVJIY1dIMUJhclJWNUg1TlpiSFE?oc=5",
+   "score": 54,
+   "sector": "Cybersecurity",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
+  {
+   "company": "Yield Lab Europe",
+   "kind": "funding",
+   "date": "2026-12-17",
+   "title": "Irish investor Yield Lab Europe raises €50 million to back the next generation of AgriFoodTech startups - EU-Startups",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSVBvTmZfS0ZvdEtqbEtpeUwzeURxSjlycEVJTEVxd2gwQkZuZV9DZkF1dDRvcDF4MWdELWh1MmNMWS0xRHRDZi02ZU0xTndvajktMklBUnd1UUhiQ0VsaFJkNzM3X1dTSWpUUVJQZVhpT2R6bkhyQ0VlNER6dmliVFlxdDNIVzRVcFVDRDBYcXBlZWhENzhXa1EydlVXRnBtZXRrNjJuSmlGaFU0VzhUOUNoNDE5cEpqVlhLSDhVLURIRTFkZkVOb3Q5WUJkRUdCVHVGaml6bw?oc=5",
+   "score": 52,
+   "sector": "Other",
    "tracked": false,
    "hiring": "",
    "board": "",
