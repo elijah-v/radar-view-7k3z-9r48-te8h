@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T15:51:06+00:00",
+ "generated_at": "2026-12-21T19:38:33+00:00",
  "companies": [
   {
    "name": "CodeRabbit",
@@ -2106,56 +2106,7 @@
    "signal_age": 279
   }
  ],
- "spotted": [
-  {
-   "name": "Sablefell",
-   "score": 66,
-   "kind": "funding",
-   "title": "Sablefell raises $7M pre-seed from Balderton, Seedcamp and Entrepreneurs First for UK-built AI cyber defence - Tech Funding News",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa1NPRG9NZXM2Z1VLM2JfdDZvdVFCMVFxSXBFT1pPNTExdTNfWnIwblhkTW9ybFd1MEg4UnlLR0ZQOVREM1F6YmV4Ul9Lbk5VUjNVSTlaNFQ5TVl3NzlNUE5TY2NRQXIyTDlLMGU5QWxleDdFWnNXWExncncySHd2elR6aw?oc=5",
-   "published": "2026-12-18",
-   "source": "Tech Funding News",
-   "sector": "Cybersecurity",
-   "covenant": false,
-   "tracked": false
-  },
-  {
-   "name": "Power Grid Breach",
-   "score": 54,
-   "kind": "funding",
-   "title": "UK Power Grid Breach Raises National Security Fears - Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeS1IanQyV2hQYWFiVmdlVDRUaVp6MUdEU3dET2wtLTNpY3NpaXAxMG5hWk5WQnA4c2RFSWlsWUdrei0wZ0ZMeFRzMEJwX0tualRvdzVpNWVsSW9RZnBDRGZkTUdSNzhYLW82dDcxaUMxSEdINVF3YVY2SjZfZkFVVVpHeVlJdWRmYlVOdQ?oc=5",
-   "published": "2026-12-20",
-   "source": "Yahoo",
-   "sector": "Cybersecurity",
-   "covenant": false,
-   "tracked": false
-  },
-  {
-   "name": "Orca",
-   "score": 52,
-   "kind": "funding",
-   "title": "UK photonic quantum company Orca raises £32m Series B - Silicon Republic",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOG1iZDVsR240am5ZOW8wZVJHUUxsWFcwZlp5NGYyTHBHSFBOQ3V1MmRtUVZwVU1BWEZ3cGFkU1lOV2NhLVZLU2JXMjdHNEEtWjNNejY3QXM3TnRlSWFWdFVIaDBqUmNOdmJIb0k4OVdLYzZGOUV5TVU3VkFDT2plOGNlQTVqQVY3azctOFRpMFM3d3duOW9hckZvbi1HVWl6bGxYX0NQVXhtTERtemNVcGZyVDJkNTJz?oc=5",
-   "published": "2026-12-21",
-   "source": "Silicon Republic",
-   "sector": "Other",
-   "covenant": false,
-   "tracked": false
-  },
-  {
-   "name": "MoD",
-   "score": 51,
-   "kind": "funding",
-   "title": "UK MoD taps London AI startup Valarian for secure military data - AI Weekly",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUHNVc2dKeWZqTWdxMmxJd3dueXRfLXpOM3N4RzhjRDAxS3p0RWtvRHNVdTFySUlkNHZhNXdDOVl6SHpxcWtVbHpSOUhyQzVkOVc5VDVMM3JEZWVEb1o3Q243eWFOZkpNMC1QVDdDSjRBeGM3SmFmaThYSFk2OUFFeURYX2hob21FVnFBSURwX1k1eVZ3?oc=5",
-   "published": "2026-12-20",
-   "source": "AI Weekly",
-   "sector": "Enterprise AI & data",
-   "covenant": false,
-   "tracked": false
-  }
- ],
+ "spotted": [],
  "pipeline": [
   {
    "company": "Orca",
