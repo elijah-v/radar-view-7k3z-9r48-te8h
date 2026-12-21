@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T22:39:30+00:00",
+ "generated_at": "2026-12-21T15:52:47+00:00",
  "companies": [
   {
    "key": "boltz",
@@ -319,16 +319,24 @@
    "segment": "Pharma data & AI software",
    "model": "sells_to_pharma",
    "covenant": false,
-   "score": 77,
+   "score": 78,
    "parts": {
     "team": 25,
-    "momentum": 8,
+    "momentum": 9,
     "fit": 25,
     "uk": 15,
     "reach": 4
    },
    "seeded": true,
    "signals": [
+    {
+     "date": "2026-10-01",
+     "title": "Improving Radiological Quality of Proximal Femoral Nail Antirotation Fixation for Intertrochanteric Femoral Fractures: A Closed-Loop Clinical Audit of Reduction Quality, Tip–Apex Distance, and Helical Blade Position",
+     "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNWm9IVlNmMFdaVVZOdXNvWkJMM3NPQmtxaFpBZTZQTlE1R0JoamJqOE5PdzFQUTRUblBYZDlqSm9relItQkFSenJBRExEU3FHc0EycmRUdGoxZE1QOU1ncFlTRUlSZklKTmJQS1U3OFlsWWkwLWZUV0ZtZmpsUEY0Tkdxb0ZJVzJLcXlNakRrVlRlanpnNjZQZXpfdXRPVU9lT2piV2Q5ZDVndzhYNnNYSmFTSWxLeXZuNGJJVVZPZXROeXF5bTlwcUhELTJvb2FQcnF2Zk1HZ0dJbHZ5Y3ZEUlozZmJkTFJzaFJ2M012eHotNDl4WEZVYjlUUHhYaFdZMTBPOUdnSk10WFFLZ1hVTVZjOS1Nb09jVHpYYU5QTko1RGJVT2dNTUl1LXNGbmhNRjN0NUhSSzZzQ281Q0hZTUtFVmZNVlJNaGltTHRLOHoyZHY5RW9IV0FXWFFseThrTVVJM0hGY3BIVlk?oc=5",
+     "source": "Cureus",
+     "amount_usd_m": null,
+     "kind": "funding"
+    },
     {
      "kind": "funding",
      "date": "2026-04-14",
@@ -346,10 +354,10 @@
     }
    ],
    "reason": {
-    "kind": "hiring",
-    "title": "Hiring commercial roles in the UK/Europe: (Senior) Account Executive, Business Development Associate",
-    "date": "2026-12-18",
-    "link": "https://apply.workable.com/helical"
+    "kind": "funding",
+    "title": "Improving Radiological Quality of Proximal Femoral Nail Antirotation Fixation for Intertrochanteric Femoral Fractures: A Closed-Loop Clinical Audit of Reduction Quality, Tip–Apex Distance, and Helical Blade Position",
+    "date": "2026-10-01",
+    "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNWm9IVlNmMFdaVVZOdXNvWkJMM3NPQmtxaFpBZTZQTlE1R0JoamJqOE5PdzFQUTRUblBYZDlqSm9relItQkFSenJBRExEU3FHc0EycmRUdGoxZE1QOU1ncFlTRUlSZklKTmJQS1U3OFlsWWkwLWZUV0ZtZmpsUEY0Tkdxb0ZJVzJLcXlNakRrVlRlanpnNjZQZXpfdXRPVU9lT2piV2Q5ZDVndzhYNnNYSmFTSWxLeXZuNGJJVVZPZXROeXF5bTlwcUhELTJvb2FQcnF2Zk1HZ0dJbHZ5Y3ZEUlozZmJkTFJzaFJ2M012eHotNDl4WEZVYjlUUHhYaFdZMTBPOUdnSk10WFFLZ1hVTVZjOS1Nb09jVHpYYU5QTko1RGJVT2dNTUl1LXNGbmhNRjN0NUhSSzZzQ281Q0hZTUtFVmZNVlJNaGltTHRLOHoyZHY5RW9IV0FXWFFseThrTVVJM0hGY3BIVlk?oc=5"
    },
    "people_count": 0,
    "commercial_roles": [
@@ -366,7 +374,7 @@
    ],
    "board": "https://apply.workable.com/helical",
    "open_roles": 12,
-   "last_signal": "2026-04-14"
+   "last_signal": "2026-10-01"
   },
   {
    "key": "isomorphiclabs",
@@ -603,6 +611,14 @@
    "seeded": true,
    "signals": [
     {
+     "date": "2026-11-06",
+     "title": "Who is the CEO of Owkin in 2026? Thomas Clozel's Bio",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGdWpjalVrMlhQUHNuWlJSVlBQajcyOWE2RkZyc1lHTFdwazNLX1FTMmFCNmpESFNQNlZTRjhtMko4UGhqVUlHa1FnZmFZR1ItUWgw?oc=5",
+     "source": "Clay",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
      "date": "2026-10-07",
      "title": "Owkin alum raises $25m seed to build world model for human cells",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uM2JubXJvbmYxcVZ4WUQ2cTVvcW5OOFl6UXYxU3JHWGl5VFMxYks2SlRtNUIwQmoycE9HV3hXSVBDZ1ItQjc0SXVxRUViTExySjYtMmJfcS1EOTZKaG83ZkZBSndZcjBxbDdnQXM1OGJxUmVNekxULWNXckRoeUE?oc=5",
@@ -689,14 +705,6 @@
      "source": "MobiHealthNews",
      "amount_usd_m": null,
      "kind": "partnership"
-    },
-    {
-     "date": "2026-05-13",
-     "title": "AstraZeneca to License Owkin AI Scientist for Development of Novel Biopharma Agents",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMVhkWXNWeTVtcEVncGtIc2lVR0t0RE5KY0w3TWFtRDBFUVhjcUFtWTdLc2w5Z0U5RG9qWkNlQWRhSFZCRkxQMnVxa2l5Sk5JN0g3UHpNQUNucVdHQnlHZHRRNklyOTR0a0VUOHk4b2ZfbnVWZjBRVFowa3RFVHpJejV5Y0tZVmo4R0JaczFlUy1ZdFhaOFJqdkgyMDNXWUV3dUlKM05BNnphRm12Z0lTQkpTQ1NiRDE4VEt3WFRXRlg1aXhXbl9TRw?oc=5",
-     "source": "Contract Pharma",
-     "amount_usd_m": null,
-     "kind": "news"
     }
    ],
    "reason": {
@@ -708,8 +716,8 @@
    "people_count": 0,
    "commercial_roles": [],
    "board": "https://jobs.ashbyhq.com/owkin",
-   "open_roles": 8,
-   "last_signal": "2026-10-07"
+   "open_roles": 7,
+   "last_signal": "2026-11-06"
   },
   {
    "key": "polymodelshub",
@@ -1314,6 +1322,14 @@
      "title": "Causaly Brings Agentic Scientific Research Into Microsoft (NASDAQ: MSFT) Copilot For Biopharma Enterprises",
      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNb1I2MC11cExaekVhYW9SbjA1bmtEVjNwaW10MW5wMUZ6VGpyZmVDYzBqYXptYjVVV0ZSbXF5clQtajlzLXN3clp5cXZXaXBhY1dQc0pFYkQtVTNhb25kYUNNbTRWUGFGY2ttdkpZOW9NWTU5UnFvcG1nY0R5NU5VQ1lEWVlhNjF6Vl9ERjN3amZ1SkpPUVhyNWhoOWo5UWgwWkVLRUQ3RTJNenlmWHA2Z3hQajdpWXd5N3UzMkU2N19hMkx0MVZVaU4ybFRwTjhSRnIzM3FaWDZBTndUZ1lNdFhpbFJvZXc?oc=5",
      "source": "Foreign Policy Journal",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
+     "date": "2026-08-19",
+     "title": "Syneos Health Partnered With Causaly, Databricks and Microsoft to Put AI Inside Clinical Trials",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTzBqZXlKMGtqWUtWZ0NOY0ViQzE0ZVdZWU51Tkl2VUdXZWVSN2JRZXUzWXdfZUllRnU4U1JPa1lUblNZbUpKb3hEMlpUb0Vhel9OcVVsT3dKT2RIejVJSVhkMXp5LUI5di1ITl9aS2ExaVdmdnZtejg1WE5OY2dRZVZkT1UtOUxVSHlqTk1jWWUySkhoaWxGYXlES09YNE5mTDdTZXlvWjlpRHBFTk1GNkROYkRYYXFLWkNKWFlMMkFJWDdIakE?oc=5",
+     "source": "aimmediahouse.com",
      "amount_usd_m": null,
      "kind": "news"
     },
@@ -2721,7 +2737,7 @@
    "people_count": 0,
    "commercial_roles": [],
    "board": "https://jobs.lever.co/healx",
-   "open_roles": 1,
+   "open_roles": 0,
    "last_signal": "2026-07-22"
   },
   {
@@ -2745,7 +2761,7 @@
    "people_count": 0,
    "commercial_roles": [],
    "board": "https://jobs.ashbyhq.com/genomics",
-   "open_roles": 12,
+   "open_roles": 14,
    "last_signal": ""
   },
   {
