@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:38:33+00:00",
+ "generated_at": "2026-12-22T14:24:48+00:00",
  "companies": [
   {
    "name": "CodeRabbit",
@@ -74,7 +74,7 @@
    "auto": false,
    "horizon": "now",
    "why_now": "SDR/BDR open; route to AE not stated: ask on first contact",
-   "signal_age": 131
+   "signal_age": 132
   },
   {
    "name": "Dust",
@@ -709,20 +709,6 @@
      "route_quote": "",
      "inbound_led": false,
      "spanish": false
-    },
-    {
-     "title": "Regional Vice President, Commercial (Northern Europe)",
-     "location": "London",
-     "url": "https://jobs.ashbyhq.com/langchain/a38cccbe-f540-4e4f-a970-3aa197c7b097",
-     "pay": "",
-     "kind": "leader",
-     "new": false,
-     "flags": [],
-     "first_seen": "2026-11-14",
-     "route": "none",
-     "route_quote": "",
-     "inbound_led": false,
-     "spanish": false
     }
    ],
    "board": "https://jobs.ashbyhq.com/langchain",
@@ -1035,6 +1021,20 @@
      "route_quote": "…GitLab’s policies and practices relating to recruitment, employment, career development and advancement, promotion, and retirement are based solely on merit,…",
      "inbound_led": false,
      "spanish": false
+    },
+    {
+     "title": "Strategic Pursuits  Account Executive, UKI",
+     "location": "Remote, United Kingdom",
+     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8995056002",
+     "pay": "",
+     "kind": "ae",
+     "new": true,
+     "flags": [],
+     "first_seen": "2026-12-22",
+     "route": "vague",
+     "route_quote": "…GitLab’s policies and practices relating to recruitment, employment, career development and advancement, promotion, and retirement are based solely on merit,…",
+     "inbound_led": false,
+     "spanish": false
     }
    ],
    "board": "https://job-boards.greenhouse.io/gitlab",
@@ -1304,8 +1304,8 @@
    "source": "",
    "auto": false,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 36 days ago",
-   "signal_age": 36
+   "why_now": "UK / EMEA sales leader hire, 37 days ago",
+   "signal_age": 37
   },
   {
    "name": "incident.io",
@@ -1331,8 +1331,8 @@
    "source": "",
    "auto": true,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 67 days ago",
-   "signal_age": 67
+   "why_now": "UK / EMEA sales leader hire, 68 days ago",
+   "signal_age": 68
   },
   {
    "name": "Geordie AI",
@@ -1374,7 +1374,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 207
+   "signal_age": 208
   },
   {
    "name": "Conduct",
@@ -1430,7 +1430,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "Sales leader hiring",
-   "signal_age": 11
+   "signal_age": 12
   },
   {
    "name": "Monzo",
@@ -1472,7 +1472,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 3
+   "signal_age": 4
   },
   {
    "name": "Hiverge",
@@ -1514,7 +1514,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 18
+   "signal_age": 19
   },
   {
    "name": "ClickUp",
@@ -1590,7 +1590,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "Sales leader hiring",
-   "signal_age": 18
+   "signal_age": 19
   },
   {
    "name": "Cyera",
@@ -1617,7 +1617,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 165
+   "signal_age": 166
   },
   {
    "name": "Arondite",
@@ -1644,7 +1644,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 14
+   "signal_age": 15
   },
   {
    "name": "VC Plural",
@@ -1671,7 +1671,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 9
+   "signal_age": 10
   },
   {
    "name": "Valarian",
@@ -1698,7 +1698,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 161
+   "signal_age": 162
   },
   {
    "name": "Arrakis",
@@ -1725,7 +1725,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 150
+   "signal_age": 151
   },
   {
    "name": "Onyx Security",
@@ -1752,7 +1752,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 11
+   "signal_age": 12
   },
   {
    "name": "Fractile",
@@ -1779,7 +1779,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 34
+   "signal_age": 35
   },
   {
    "name": "Agon",
@@ -1806,7 +1806,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 28
+   "signal_age": 29
   },
   {
    "name": "Datology",
@@ -1833,7 +1833,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 14
+   "signal_age": 15
   },
   {
    "name": "Ankar",
@@ -1860,7 +1860,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 369
+   "signal_age": 370
   },
   {
    "name": "Model ML",
@@ -1887,7 +1887,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 34
+   "signal_age": 35
   },
   {
    "name": "Capital Group",
@@ -1914,7 +1914,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 12
+   "signal_age": 13
   },
   {
    "name": "ORCA Computing",
@@ -1941,7 +1941,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 4
+   "signal_age": 5
   },
   {
    "name": "Arrive",
@@ -1968,7 +1968,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 33
+   "signal_age": 34
   },
   {
    "name": "CloudBees",
@@ -1995,7 +1995,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 39
+   "signal_age": 40
   },
   {
    "name": "FTV Capital",
@@ -2022,7 +2022,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 13
+   "signal_age": 14
   },
   {
    "name": "Mindgard",
@@ -2049,7 +2049,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 131
+   "signal_age": 132
   },
   {
    "name": "Gradient Labs",
@@ -2076,7 +2076,7 @@
    "auto": false,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 203
+   "signal_age": 204
   },
   {
    "name": "Tracebit",
@@ -2103,11 +2103,37 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 279
+   "signal_age": 280
   }
  ],
- "spotted": [],
+ "spotted": [
+  {
+   "name": "Sablefell",
+   "score": 54,
+   "kind": "funding",
+   "title": "Sablefell raises USD 7 mln to develop UK defensive cyber model - Telecompaper",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaUl0S01XcTlGVzA1RDZ6UHBmbnlrWVJhWERuTm81WUhRMGVseVYwblpPbjFVbGt0WllycTNYMW9kWWFoTGEwSjludkxaM0lMVmk4VVVQR1JTbUNobHVsTVQ0U0ctdkd0YW80RzdwOVJmS3pmRFlhdFhWVGJwa2FhWlRMcEtybzVyTjBCa09iamt4S1I4NDBGLVVLckVucVZROEFhLWpLWjk?oc=5",
+   "published": "2026-12-22",
+   "source": "Telecompaper",
+   "sector": "Cybersecurity",
+   "covenant": false,
+   "tracked": false
+  }
+ ],
  "pipeline": [
+  {
+   "company": "Sablefell",
+   "kind": "funding",
+   "date": "2026-12-22",
+   "title": "Sablefell raises USD 7 mln to develop UK defensive cyber model - Telecompaper",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaUl0S01XcTlGVzA1RDZ6UHBmbnlrWVJhWERuTm81WUhRMGVseVYwblpPbjFVbGt0WllycTNYMW9kWWFoTGEwSjludkxaM0lMVmk4VVVQR1JTbUNobHVsTVQ0U0ctdkd0YW80RzdwOVJmS3pmRFlhdFhWVGJwa2FhWlRMcEtybzVyTjBCa09iamt4S1I4NDBGLVVLckVucVZROEFhLWpLWjk?oc=5",
+   "score": 54,
+   "sector": "Cybersecurity",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
   {
    "company": "Orca",
    "kind": "funding",
