@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T14:24:48+00:00",
+ "generated_at": "2026-12-23T14:05:32+00:00",
  "companies": [
   {
    "name": "CodeRabbit",
@@ -74,7 +74,7 @@
    "auto": false,
    "horizon": "now",
    "why_now": "SDR/BDR open; route to AE not stated: ask on first contact",
-   "signal_age": 132
+   "signal_age": 133
   },
   {
    "name": "Dust",
@@ -1028,7 +1028,7 @@
      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8995056002",
      "pay": "",
      "kind": "ae",
-     "new": true,
+     "new": false,
      "flags": [],
      "first_seen": "2026-12-22",
      "route": "vague",
@@ -1068,7 +1068,7 @@
      "title": "Enterprise Business Development Representative",
      "location": "North America / United Kingdom / United States / Portugal / Australia / Canada / Remote",
      "url": "https://jobs.ashbyhq.com/sardine/d913dd28-070b-45c9-8ebf-20f0a2233ed6",
-     "pay": "$75K – $95K • Offers Equity • Offers Commission • Multiple Ranges | $75K – $95K • Offers Equity • Offers Commission | United States | $75K – $95K | Offers Equity | Offers Commission | CA$80K – CA$115K • Offers Equity • Offers Commission | Canada | CA$80K – CA$115K | MX$645K – MX$830K • Offers Equity • Offers Commission | Mexico | MX$645K – MX$830K | £50K – £60K • Offers Equity • Offers Commission | United Kingdom | £50K – £60K | €44K – €53K • Offers Equity • Offers Commission | Portugal | €44K – €53K | A$100K – A$120K • Offers Equity • Offers Commission | Australia | A$100K – A$120K",
+     "pay": "$75K – $95K • Offers Equity • Offers Commission • Multiple Ranges | $75K – $95K • Offers Equity • Offers Commission | United States | Offers Equity | Offers Commission | $75K – $95K | CA$80K – CA$115K • Offers Equity • Offers Commission | Canada | CA$80K – CA$115K | MX$645K – MX$830K • Offers Equity • Offers Commission | Mexico | MX$645K – MX$830K | £50K – £60K • Offers Equity • Offers Commission | United Kingdom | £50K – £60K | €44K – €53K • Offers Equity • Offers Commission | Portugal | €44K – €53K | A$100K – A$120K • Offers Equity • Offers Commission | Australia | A$100K – A$120K",
      "kind": "sdr",
      "new": false,
      "flags": [],
@@ -1281,6 +1281,48 @@
    "signal_age": null
   },
   {
+   "name": "Cyera",
+   "sector": "Cybersecurity",
+   "score": 93,
+   "status": "Engage now",
+   "hiring": "AE hiring, no SDR",
+   "parts": {
+    "team": 20,
+    "pay": 20,
+    "industry": 20,
+    "timing": 23,
+    "path": 10
+   },
+   "jobs": [
+    {
+     "title": "Account Executive - UK&I (Enterprise)",
+     "location": "Account Executive - UK&I (Enterprise) London",
+     "url": "https://cyera.io/careers",
+     "pay": "",
+     "kind": "ae",
+     "new": true,
+     "flags": [],
+     "first_seen": "2026-12-23",
+     "route": "unknown",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": false
+    }
+   ],
+   "board": "https://cyera.io/careers",
+   "board_kind": "page",
+   "board_verified": true,
+   "signal": "RVP North EMEA + London sales roles",
+   "signal_date": "2026-07-09",
+   "signal_kind": "leader",
+   "note": "",
+   "source": "",
+   "auto": true,
+   "horizon": "now",
+   "why_now": "AE hiring, no SDR",
+   "signal_age": 167
+  },
+  {
    "name": "Zenity",
    "sector": "Cybersecurity",
    "score": 90,
@@ -1304,8 +1346,8 @@
    "source": "",
    "auto": false,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 37 days ago",
-   "signal_age": 37
+   "why_now": "UK / EMEA sales leader hire, 38 days ago",
+   "signal_age": 38
   },
   {
    "name": "incident.io",
@@ -1331,8 +1373,8 @@
    "source": "",
    "auto": true,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 68 days ago",
-   "signal_age": 68
+   "why_now": "UK / EMEA sales leader hire, 69 days ago",
+   "signal_age": 69
   },
   {
    "name": "Geordie AI",
@@ -1374,7 +1416,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 208
+   "signal_age": 209
   },
   {
    "name": "Conduct",
@@ -1430,7 +1472,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "Sales leader hiring",
-   "signal_age": 12
+   "signal_age": 13
   },
   {
    "name": "Monzo",
@@ -1472,7 +1514,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 4
+   "signal_age": 5
   },
   {
    "name": "Hiverge",
@@ -1514,7 +1556,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 19
+   "signal_age": 20
   },
   {
    "name": "ClickUp",
@@ -1590,34 +1632,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "Sales leader hiring",
-   "signal_age": 19
-  },
-  {
-   "name": "Cyera",
-   "sector": "Cybersecurity",
-   "score": 90,
-   "status": "Watch",
-   "hiring": "No UK sales roles seen",
-   "parts": {
-    "team": 20,
-    "pay": 20,
-    "industry": 20,
-    "timing": 20,
-    "path": 10
-   },
-   "jobs": [],
-   "board": "https://cyera.io/careers",
-   "board_kind": "page",
-   "board_verified": true,
-   "signal": "RVP North EMEA + London sales roles",
-   "signal_date": "2026-07-09",
-   "signal_kind": "leader",
-   "note": "",
-   "source": "",
-   "auto": true,
-   "horizon": "pipeline",
-   "why_now": "",
-   "signal_age": 166
+   "signal_age": 20
   },
   {
    "name": "Arondite",
@@ -1644,7 +1659,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 15
+   "signal_age": 16
   },
   {
    "name": "VC Plural",
@@ -1671,7 +1686,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 10
+   "signal_age": 11
   },
   {
    "name": "Valarian",
@@ -1698,7 +1713,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 162
+   "signal_age": 163
   },
   {
    "name": "Arrakis",
@@ -1725,7 +1740,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 151
+   "signal_age": 152
   },
   {
    "name": "Onyx Security",
@@ -1752,7 +1767,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 12
+   "signal_age": 13
   },
   {
    "name": "Fractile",
@@ -1779,7 +1794,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 35
+   "signal_age": 36
   },
   {
    "name": "Agon",
@@ -1806,7 +1821,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 29
+   "signal_age": 30
   },
   {
    "name": "Datology",
@@ -1833,7 +1848,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 15
+   "signal_age": 16
   },
   {
    "name": "Ankar",
@@ -1860,7 +1875,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 370
+   "signal_age": 371
   },
   {
    "name": "Model ML",
@@ -1887,7 +1902,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 35
+   "signal_age": 36
   },
   {
    "name": "Capital Group",
@@ -1914,7 +1929,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 13
+   "signal_age": 14
   },
   {
    "name": "ORCA Computing",
@@ -1941,7 +1956,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 5
+   "signal_age": 6
   },
   {
    "name": "Arrive",
@@ -1968,7 +1983,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 34
+   "signal_age": 35
   },
   {
    "name": "CloudBees",
@@ -1983,7 +1998,25 @@
     "timing": 20,
     "path": 2
    },
-   "jobs": [],
+   "jobs": [
+    {
+     "title": "Business Development Representative (French Speaking)",
+     "location": "London / Remote",
+     "url": "https://jobs.ashbyhq.com/cloudbees/4618f0d6-ffbd-4b04-a771-d63ac178b3f4",
+     "pay": "",
+     "kind": "sdr",
+     "new": true,
+     "flags": [
+      "needs French?",
+      "needs German"
+     ],
+     "first_seen": "2026-12-23",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": false
+    }
+   ],
    "board": "https://jobs.ashbyhq.com/cloudbees",
    "board_kind": "ashby",
    "board_verified": false,
@@ -1995,7 +2028,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 40
+   "signal_age": 41
   },
   {
    "name": "FTV Capital",
@@ -2022,7 +2055,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 14
+   "signal_age": 15
   },
   {
    "name": "Mindgard",
@@ -2049,7 +2082,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 132
+   "signal_age": 133
   },
   {
    "name": "Gradient Labs",
@@ -2076,7 +2109,7 @@
    "auto": false,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 204
+   "signal_age": 205
   },
   {
    "name": "Tracebit",
@@ -2103,23 +2136,10 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 280
+   "signal_age": 281
   }
  ],
- "spotted": [
-  {
-   "name": "Sablefell",
-   "score": 54,
-   "kind": "funding",
-   "title": "Sablefell raises USD 7 mln to develop UK defensive cyber model - Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaUl0S01XcTlGVzA1RDZ6UHBmbnlrWVJhWERuTm81WUhRMGVseVYwblpPbjFVbGt0WllycTNYMW9kWWFoTGEwSjludkxaM0lMVmk4VVVQR1JTbUNobHVsTVQ0U0ctdkd0YW80RzdwOVJmS3pmRFlhdFhWVGJwa2FhWlRMcEtybzVyTjBCa09iamt4S1I4NDBGLVVLckVucVZROEFhLWpLWjk?oc=5",
-   "published": "2026-12-22",
-   "source": "Telecompaper",
-   "sector": "Cybersecurity",
-   "covenant": false,
-   "tracked": false
-  }
- ],
+ "spotted": [],
  "pipeline": [
   {
    "company": "Sablefell",
@@ -2964,19 +2984,6 @@
    "tracked": true,
    "hiring": "No UK sales roles seen",
    "board": "https://jobs.lever.co/valarian",
-   "covenant": false
-  },
-  {
-   "company": "Cyera",
-   "kind": "leader",
-   "date": "2026-07-09",
-   "title": "RVP North EMEA + London sales roles",
-   "link": "",
-   "score": 90,
-   "sector": "Cybersecurity",
-   "tracked": true,
-   "hiring": "No UK sales roles seen",
-   "board": "https://cyera.io/careers",
    "covenant": false
   },
   {
