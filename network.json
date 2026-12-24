@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T14:07:11+00:00",
+ "generated_at": "2026-12-24T14:09:37+00:00",
  "companies": [
   {
    "key": "boltz",
@@ -102,6 +102,138 @@
    "board": "https://jobs.ashbyhq.com/boltz",
    "open_roles": 11,
    "last_signal": "2026-11-20"
+  },
+  {
+   "key": "owkin",
+   "name": "Owkin",
+   "hq": "Paris and London",
+   "segment": "Pharma data & AI software",
+   "model": "sells_to_pharma",
+   "covenant": false,
+   "score": 82,
+   "parts": {
+    "team": 13,
+    "momentum": 25,
+    "fit": 25,
+    "uk": 15,
+    "reach": 4
+   },
+   "seeded": true,
+   "signals": [
+    {
+     "date": "2026-12-22",
+     "title": "Sanofi invests $180 million in Owkin's AI to advance oncology pipeline",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeXUyZ0lnNFhDR2d2RnNkUllBV3AzUVBHZE02aGR5ekxldUtTLUV1Q09BbGVnSkwxNkxGZ0kwVmkySi1uVlBVWGx0T2tmZlRyOU9EVGZMRGttTW1temJQTHhSS2hoM3AzdGNWZHNkd2QwUTN2ZEV2eE1zZEo0WXMwb0VJQzBsUzB0UXMzbXE0SkVnU2FaRVZNTHRfLTROSzFmckE2MlVoeWxHLWJKbDYyWWF4YzZ4WkxOZmtpSm16SUZhWTZGSW85cA?oc=5",
+     "source": "European Pharmaceutical Review",
+     "amount_usd_m": 180.0,
+     "kind": "news"
+    },
+    {
+     "date": "2026-11-06",
+     "title": "Who is the CEO of Owkin in 2026? Thomas Clozel's Bio",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGdWpjalVrMlhQUHNuWlJSVlBQajcyOWE2RkZyc1lHTFdwazNLX1FTMmFCNmpESFNQNlZTRjhtMko4UGhqVUlHa1FnZmFZR1ItUWgw?oc=5",
+     "source": "Clay",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
+     "date": "2026-10-07",
+     "title": "Owkin alum raises $25m seed to build world model for human cells",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uM2JubXJvbmYxcVZ4WUQ2cTVvcW5OOFl6UXYxU3JHWGl5VFMxYks2SlRtNUIwQmoycE9HV3hXSVBDZ1ItQjc0SXVxRUViTExySjYtMmJfcS1EOTZKaG83ZkZBSndZcjBxbDdnQXM1OGJxUmVNekxULWNXckRoeUE?oc=5",
+     "source": "Sifted",
+     "amount_usd_m": 25.0,
+     "kind": "funding"
+    },
+    {
+     "date": "2026-09-29",
+     "title": "Estonia and Owkin Partner on Sovereign AI for Health Research",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBITU5wRXJJb0dBNnl3cVRKUHhRWmRLRUVwUE9LblhoaFlYbEJ3dnAxOXZGODdtTTdhZzRTaGdqbmFOZ2J1eEVnY205OE1kVWFHV1QxM1paTGtaM1Z1YXpQaXRxbWhCZG15S1VfMG1VQU1OQQ?oc=5",
+     "source": "Unite.AI",
+     "amount_usd_m": null,
+     "kind": "partnership"
+    },
+    {
+     "date": "2026-09-14",
+     "title": "Owkin licenses AI scientist, patient data to Servier for oncology research",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbXJjUW9VdzZBa2dwSlJrdGRibEZqNzMza0NQOGRYYWljUFVqaXQ1ZE01YlJKVzZ4aWI1U3gtZnR4WEtkRTRFenRKcFByaWlvanBaVkRNQ3owSnpPck1fM0NJR3Y0WG8yNk5xX0pyZU1ZYXRRbEV5NkZ4THktaTIyczlxQks4dV9lSVh6c1lsQjRMclNUVVZnVjNJZUg3NDVORG5vQw?oc=5",
+     "source": "MobiHealthNews",
+     "amount_usd_m": null,
+     "kind": "partnership"
+    },
+    {
+     "date": "2026-09-11",
+     "title": "Servier Becomes Latest Company to License Owkin’s K Pro AI Scientist",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdW8zR2UyTjBvQU0xN1ZLYllpQ3lBXzJYN2txeWFUc2hXTk8wdFQ2ZGd4NHM3VVg4U0FZQWdvRTA0SmJuSmhmdXlyLWtkQnJxeE41TjFtUmJ1TkV3NElta2l1Y2dKOHFLenlpR2txZ1REUlNodFRBZlI0RUhyU09xV3JKaXpOakVCRnNtNjlBbzEzR2U5VXA4MUxUdFdVLUF6UGlSd09pOFpmbnFCQ3MxY0kxUQ?oc=5",
+     "source": "Contract Pharma",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
+     "date": "2026-09-03",
+     "title": "Boehringer signs AI drug discovery deal with Owkin",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX3J5cTk5eHhjVnlnWWFJeDUzSlY5OWh1SHNRU2pxZUJVUHFqUDZ2RG9pZUl2QnJtWWRzOE9rZ0RHZ01QNkxaZWxuTkRZTEZiaXI0QVMyMVhjaGM2S29fRTB0Tk1IWlEwMGlHLUNwVm1CTVpsZ3JfSGtSbHVycTFpbQ?oc=5",
+     "source": "pharmaphorum",
+     "amount_usd_m": null,
+     "kind": "partnership"
+    },
+    {
+     "date": "2026-09-02",
+     "title": "Owkin to License K Pro AI Scientist and Multimodal Oncology and Immunology Data to Boehringer Ingelheim",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTlVQdk56RWlVMTl3a0g2MTAwM1pONWE5S3ljNC1JNzA1bGI0ZWNZYktUcWdoWEJkS1pET3JEZEN3dE9aYVQyemhzWWtzZUdVcGlQbG9zaWdQQVVoNXNJSDJYZHZTVDJNb1R3d1FpQXB5a0VmT0l0bnlsZmpNX0RsWV9ZQ1dDSG9aQjVuVUg1ZTU4WnhzdE9QTF91RU8wajl6WThRZjc1bU1qd0FFZDltcWZORzA5czhrZ0xnYTRqQ1RKOF9vSEdOVGp3dDExeE12MGI2UWRNU1o4Tzg?oc=5",
+     "source": "BioSpace",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
+     "date": "2026-07-18",
+     "title": "Owkin: Pioneering Biological Artificial Superintelligence for the Future of Medicine",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNalJvUE4yMGtJX2NNaU9CM2xBbWtrT0UtU3VYSWYydlRxaU5rTEh0bVRaeUpXdW9UQ3hGWnl4YmNDeXV3UkI3WE40Z2I3ZC12dE9fUVNscS01YzJWU1ptVWJZTmFTRzF4VVBUOHBmRXV2eU1sQlRQM2htQU1ZcE51UHcyLTVVZGtvY2RCX2JqMC1wUmprMS1zRVFNNHFQekZKUHZsM2dNVGpNQQ?oc=5",
+     "source": "quasa.io",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
+     "date": "2026-06-17",
+     "title": "Cleveland Clinic Abu Dhabi collaborates with Owkin to launch world’s first clinical AI scientist",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYWZ4X1hZVS1DZnlRUEZYcWsyVGZkN0lkYk1NanVGSlRmSVIwZFdUOFNkR1VhdTByVXBjekxuRV9qaklZaGNPUm52V3BPWkNGeUthZno0ZVBJUEZiYTdEbTdYNzluNmZ2RnJfVTBrdjl2REllTlhtZ3NOUjdzaFBGbHl0WEU2dm40TDYxY3RRVkxSQQ?oc=5",
+     "source": "www.wam.ae",
+     "amount_usd_m": null,
+     "kind": "partnership"
+    },
+    {
+     "date": "2026-06-08",
+     "title": "Sanofi and Owkin partner to develop next-generation biopharma AI agents",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT0wzcHVEOV90SV9qdEV1cG1PTnl2bHkzaWJiRWRXbmQyRWU3RTJZRnVtcDFLUy1tcDhOTWh0RkRiODd6RU45Ylc2ZkVrN09VLU10TEF6ZzhERkozTDgtdW5BcjFWTG5uTkVOU29CR204RW84M0tKc1BwTnRCQnpJZ2VFUkF6QVU?oc=5",
+     "source": "Pharmaceutical Technology",
+     "amount_usd_m": null,
+     "kind": "partnership"
+    },
+    {
+     "date": "2026-06-05",
+     "title": "Sanofi Inks Five-Year Pact to License Owkin’s AI Scientist K Pro for Next-Gen Biopharma Agents",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTHJhR29ZWnNOYmhPeTJjNzE3RnBnb1ZJVU5nTjJoYWVDSVp6X0h1cGtFSmZUZ0xYZVlSUTlxRVl0Ml80bVhzYncyZmdTY1NkeXk1bDk5Tzdjd21mdzJYZjllRngxdzVZS2FVYVZFWURaa1RwM1VEZV9DMW5ZTEktZTBjR1lVb3k4czBXQ2pPc1hmTmFibmlyenpLelZzYldicHVBdGlScUszWkRCYUozNkY4ZzRsZkh1cW55VXpudlpZSXgzQldUaEJUX0Z3Z3FxUzBtVFdn?oc=5",
+     "source": "Contract Pharma",
+     "amount_usd_m": null,
+     "kind": "news"
+    }
+   ],
+   "reason": {
+    "kind": "partnership",
+    "title": "Estonia and Owkin Partner on Sovereign AI for Health Research",
+    "date": "2026-09-29",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBITU5wRXJJb0dBNnl3cVRKUHhRWmRLRUVwUE9LblhoaFlYbEJ3dnAxOXZGODdtTTdhZzRTaGdqbmFOZ2J1eEVnY205OE1kVWFHV1QxM1paTGtaM1Z1YXpQaXRxbWhCZG15S1VfMG1VQU1OQQ?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [
+    {
+     "title": "Senior Scientist, Biomedical (K Solutions & Platform) – Oncology",
+     "location": "Paris  / Germany / France / UK / Remote",
+     "url": "https://jobs.ashbyhq.com/owkin/afd29b0f-c38f-4129-adb1-d379a56dfe00"
+    }
+   ],
+   "board": "https://jobs.ashbyhq.com/owkin",
+   "open_roles": 8,
+   "last_signal": "2026-12-22"
   },
   {
    "key": "daltontx",
@@ -244,6 +376,14 @@
    "seeded": true,
    "signals": [
     {
+     "date": "2026-12-23",
+     "title": "Inherent says its ‘AI scientists’ run for days, with humans in the loop",
+     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBIMGhZQWJRNDB5emJHaTh4X0xtXzdTYnZmLXgzYW40dFFlbTZ1NXNDZUhtNzlQandMRkVPQ1pFeHZzQQ?oc=5",
+     "source": "Digg",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
      "date": "2026-12-10",
      "title": "UK startups Inherent and Callosum team up on AI-led research",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOVF5ME0yQjJkR2Vxd3Z3d1k2SEVuUEJKelNmMHpLanRRV0dLOVdjYXlnT2ZhSHo1eWRMbHN1cmpLMDZtNXRKc1VaYXRmNjh0WWhLb2FaZU5JTWRMa1ZzOVhxVXFkUDYxa3NrOF9mQXl3YmJ1S2JNM0Y2aGNmSXNMbTVIN1ZlNFpwampTN015Rno?oc=5",
@@ -310,7 +450,7 @@
    "commercial_roles": [],
    "board": "https://jobs.ashbyhq.com/inherent",
    "open_roles": 1,
-   "last_signal": "2026-12-10"
+   "last_signal": "2026-12-23"
   },
   {
    "key": "helical",
@@ -377,130 +517,89 @@
    "last_signal": "2026-10-01"
   },
   {
-   "key": "owkin",
-   "name": "Owkin",
-   "hq": "Paris and London",
-   "segment": "Pharma data & AI software",
+   "key": "adaptyv",
+   "name": "Adaptyv",
+   "hq": "Lausanne (London office and lab planned)",
+   "segment": "Lab automation & bio-AI tools",
    "model": "sells_to_pharma",
    "covenant": false,
-   "score": 78,
+   "score": 75,
    "parts": {
     "team": 13,
-    "momentum": 25,
-    "fit": 25,
+    "momentum": 21,
+    "fit": 22,
     "uk": 15,
-    "reach": 0
+    "reach": 4
    },
    "seeded": true,
    "signals": [
     {
-     "date": "2026-12-22",
-     "title": "Sanofi invests $180 million in Owkin's AI to advance oncology pipeline",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeXUyZ0lnNFhDR2d2RnNkUllBV3AzUVBHZE02aGR5ekxldUtTLUV1Q09BbGVnSkwxNkxGZ0kwVmkySi1uVlBVWGx0T2tmZlRyOU9EVGZMRGttTW1temJQTHhSS2hoM3AzdGNWZHNkd2QwUTN2ZEV2eE1zZEo0WXMwb0VJQzBsUzB0UXMzbXE0SkVnU2FaRVZNTHRfLTROSzFmckE2MlVoeWxHLWJKbDYyWWF4YzZ4WkxOZmtpSm16SUZhWTZGSW85cA?oc=5",
-     "source": "European Pharmaceutical Review",
-     "amount_usd_m": 180.0,
-     "kind": "news"
+     "kind": "expansion",
+     "date": "2026-11-26",
+     "amount_usd_m": 40,
+     "title": "Adaptyv raises $40M Series A and plans a new London office and lab in Q4 2026; customers include Roche and Novo Nordisk",
+     "link": "https://pulse2.com/adaptyv-raises-40-million-series-a-as-automated-biology-lab-throughput-grows-more-than-5x/amp/"
     },
     {
-     "date": "2026-11-06",
-     "title": "Who is the CEO of Owkin in 2026? Thomas Clozel's Bio",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGdWpjalVrMlhQUHNuWlJSVlBQajcyOWE2RkZyc1lHTFdwazNLX1FTMmFCNmpESFNQNlZTRjhtMko4UGhqVUlHa1FnZmFZR1ItUWgw?oc=5",
-     "source": "Clay",
+     "date": "2026-09-22",
+     "title": "Anthropic and Adaptyv Bio launch protein design competition with 5,000+ experimental validations",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd3owQWM1dEs4dTZsbUIwb2RidXRhdXZMM1JBMm9USGV2aG5kSXIzOXVDUFU0VUxXRHV6VnowdzkzNzEtY0pZMmNDSzZ1bEVMNlJDQi1OUG0yd0hyQ3RvbTZjcDdVNko5TUZiSl9iNzdNLVpDT1l0ak1oUC02SjBoQWo1d1ZPRUhWTHJUaFVnQ1Izd2xwc3RSNU13ci02ZDNGMFQyMEZmdVFvNkVfVWhkWW5ZNHFSZC1JVWdaUEZEYXZzV1VJeFJYSw?oc=5",
+     "source": "Dealroom",
      "amount_usd_m": null,
-     "kind": "news"
+     "kind": "launch"
     },
     {
-     "date": "2026-10-07",
-     "title": "Owkin alum raises $25m seed to build world model for human cells",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uM2JubXJvbmYxcVZ4WUQ2cTVvcW5OOFl6UXYxU3JHWGl5VFMxYks2SlRtNUIwQmoycE9HV3hXSVBDZ1ItQjc0SXVxRUViTExySjYtMmJfcS1EOTZKaG83ZkZBSndZcjBxbDdnQXM1OGJxUmVNekxULWNXckRoeUE?oc=5",
-     "source": "Sifted",
-     "amount_usd_m": 25.0,
+     "date": "2026-08-31",
+     "title": "Adaptyv raises USD 40 million for its automated protein lab",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNd0VWa0YwNHljOEZLYUxpaHB0RFhZa1hZaVdHSjlUMUZscE9iNUUtamdYdkh1NjNCZ1U2LXlsZGs2MW9nc0I2Qk44Sm0ydGtpNzlqbFladlZIZ3RCaGpHM0otRUZWdTRtb3JpUmZLQUpTUkJHTFdiUU1fOGtHRmNLc1hvM3FzY1dseEE?oc=5",
+     "source": "Greater Geneva Bern area (GGBa)",
+     "amount_usd_m": null,
      "kind": "funding"
     },
     {
-     "date": "2026-09-29",
-     "title": "Estonia and Owkin Partner on Sovereign AI for Health Research",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBITU5wRXJJb0dBNnl3cVRKUHhRWmRLRUVwUE9LblhoaFlYbEJ3dnAxOXZGODdtTTdhZzRTaGdqbmFOZ2J1eEVnY205OE1kVWFHV1QxM1paTGtaM1Z1YXpQaXRxbWhCZG15S1VfMG1VQU1OQQ?oc=5",
-     "source": "Unite.AI",
+     "date": "2026-05-06",
+     "title": "Benchling Launches One-Click Ordering for Biopharma R&D with Twist Bioscience, Adaptyv, and Ginkgo Bioworks",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZFFPYVUyaHRuX0ZzNm0yejRJUGw5SVlzVTVtSVRYS3cwSW9tQnZ6UEhxd3lDOHE4cVZseU1kRGZXTm1SU3QzRTRmX3hpNWk5NnRUTVhuUEdhZ0NRR25mVWZ1N2Jkd1lXeVpJMXRPVWNicmtDSjlsb09nZHhmNHZzVXlMN2dlM29JLWRSQTk0U1cydGVGV2FpQ0tiNkxHZHZjRUNYSlNNNUpnbko2RlJlenoxZGl4ajFRYUFXZ1paaEV5S2U1LV8yWkZFVUVXOVZRenBLYzVqZEd2WjNucnlielVSei1Pb1NvajVaNU5HakhaZw?oc=5",
+     "source": "PR Newswire",
      "amount_usd_m": null,
-     "kind": "partnership"
+     "kind": "launch"
     },
     {
-     "date": "2026-09-14",
-     "title": "Owkin licenses AI scientist, patient data to Servier for oncology research",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbXJjUW9VdzZBa2dwSlJrdGRibEZqNzMza0NQOGRYYWljUFVqaXQ1ZE01YlJKVzZ4aWI1U3gtZnR4WEtkRTRFenRKcFByaWlvanBaVkRNQ3owSnpPck1fM0NJR3Y0WG8yNk5xX0pyZU1ZYXRRbEV5NkZ4THktaTIyczlxQks4dV9lSVh6c1lsQjRMclNUVVZnVjNJZUg3NDVORG5vQw?oc=5",
-     "source": "MobiHealthNews",
-     "amount_usd_m": null,
-     "kind": "partnership"
-    },
-    {
-     "date": "2026-09-11",
-     "title": "Servier Becomes Latest Company to License Owkin’s K Pro AI Scientist",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdW8zR2UyTjBvQU0xN1ZLYllpQ3lBXzJYN2txeWFUc2hXTk8wdFQ2ZGd4NHM3VVg4U0FZQWdvRTA0SmJuSmhmdXlyLWtkQnJxeE41TjFtUmJ1TkV3NElta2l1Y2dKOHFLenlpR2txZ1REUlNodFRBZlI0RUhyU09xV3JKaXpOakVCRnNtNjlBbzEzR2U5VXA4MUxUdFdVLUF6UGlSd09pOFpmbnFCQ3MxY0kxUQ?oc=5",
-     "source": "Contract Pharma",
-     "amount_usd_m": null,
-     "kind": "news"
-    },
-    {
-     "date": "2026-09-03",
-     "title": "Boehringer signs AI drug discovery deal with Owkin",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX3J5cTk5eHhjVnlnWWFJeDUzSlY5OWh1SHNRU2pxZUJVUHFqUDZ2RG9pZUl2QnJtWWRzOE9rZ0RHZ01QNkxaZWxuTkRZTEZiaXI0QVMyMVhjaGM2S29fRTB0Tk1IWlEwMGlHLUNwVm1CTVpsZ3JfSGtSbHVycTFpbQ?oc=5",
-     "source": "pharmaphorum",
-     "amount_usd_m": null,
-     "kind": "partnership"
-    },
-    {
-     "date": "2026-09-02",
-     "title": "Owkin to License K Pro AI Scientist and Multimodal Oncology and Immunology Data to Boehringer Ingelheim",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTlVQdk56RWlVMTl3a0g2MTAwM1pONWE5S3ljNC1JNzA1bGI0ZWNZYktUcWdoWEJkS1pET3JEZEN3dE9aYVQyemhzWWtzZUdVcGlQbG9zaWdQQVVoNXNJSDJYZHZTVDJNb1R3d1FpQXB5a0VmT0l0bnlsZmpNX0RsWV9ZQ1dDSG9aQjVuVUg1ZTU4WnhzdE9QTF91RU8wajl6WThRZjc1bU1qd0FFZDltcWZORzA5czhrZ0xnYTRqQ1RKOF9vSEdOVGp3dDExeE12MGI2UWRNU1o4Tzg?oc=5",
-     "source": "BioSpace",
-     "amount_usd_m": null,
-     "kind": "news"
-    },
-    {
-     "date": "2026-07-18",
-     "title": "Owkin: Pioneering Biological Artificial Superintelligence for the Future of Medicine",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNalJvUE4yMGtJX2NNaU9CM2xBbWtrT0UtU3VYSWYydlRxaU5rTEh0bVRaeUpXdW9UQ3hGWnl4YmNDeXV3UkI3WE40Z2I3ZC12dE9fUVNscS01YzJWU1ptVWJZTmFTRzF4VVBUOHBmRXV2eU1sQlRQM2htQU1ZcE51UHcyLTVVZGtvY2RCX2JqMC1wUmprMS1zRVFNNHFQekZKUHZsM2dNVGpNQQ?oc=5",
-     "source": "quasa.io",
-     "amount_usd_m": null,
-     "kind": "news"
-    },
-    {
-     "date": "2026-06-17",
-     "title": "Cleveland Clinic Abu Dhabi collaborates with Owkin to launch world’s first clinical AI scientist",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYWZ4X1hZVS1DZnlRUEZYcWsyVGZkN0lkYk1NanVGSlRmSVIwZFdUOFNkR1VhdTByVXBjekxuRV9qaklZaGNPUm52V3BPWkNGeUthZno0ZVBJUEZiYTdEbTdYNzluNmZ2RnJfVTBrdjl2REllTlhtZ3NOUjdzaFBGbHl0WEU2dm40TDYxY3RRVkxSQQ?oc=5",
-     "source": "www.wam.ae",
-     "amount_usd_m": null,
-     "kind": "partnership"
-    },
-    {
-     "date": "2026-06-08",
-     "title": "Sanofi and Owkin partner to develop next-generation biopharma AI agents",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT0wzcHVEOV90SV9qdEV1cG1PTnl2bHkzaWJiRWRXbmQyRWU3RTJZRnVtcDFLUy1tcDhOTWh0RkRiODd6RU45Ylc2ZkVrN09VLU10TEF6ZzhERkozTDgtdW5BcjFWTG5uTkVOU29CR204RW84M0tKc1BwTnRCQnpJZ2VFUkF6QVU?oc=5",
-     "source": "Pharmaceutical Technology",
-     "amount_usd_m": null,
-     "kind": "partnership"
-    },
-    {
-     "date": "2026-06-05",
-     "title": "Sanofi Inks Five-Year Pact to License Owkin’s AI Scientist K Pro for Next-Gen Biopharma Agents",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTHJhR29ZWnNOYmhPeTJjNzE3RnBnb1ZJVU5nTjJoYWVDSVp6X0h1cGtFSmZUZ0xYZVlSUTlxRVl0Ml80bVhzYncyZmdTY1NkeXk1bDk5Tzdjd21mdzJYZjllRngxdzVZS2FVYVZFWURaa1RwM1VEZV9DMW5ZTEktZTBjR1lVb3k4czBXQ2pPc1hmTmFibmlyenpLelZzYldicHVBdGlScUszWkRCYUozNkY4ZzRsZkh1cW55VXpudlpZSXgzQldUaEJUX0Z3Z3FxUzBtVFdn?oc=5",
-     "source": "Contract Pharma",
+     "date": "2026-04-28",
+     "title": "AI keeps tackling harder targets in protein design, latest Adaptyv contest shows",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQalZXZU5DS1B3cHhXWVBNcEt3UGFrWHZZZWZsOHdWWW1NS3JFdnlQV0tkaUpZcTRERGFNcm1lZVE3dnMxckZfaXVZdHZpOVVYNURWenJheHNVNTc2cDEzSzhKeEU4MXkyVi1KSGFBQnN4N1B6QXRUY1Vvc0V4ZDNtN2FzdjdIQ3MwbjVtejF1bjNPZw?oc=5",
+     "source": "Endpoints News",
      "amount_usd_m": null,
      "kind": "news"
     }
    ],
    "reason": {
-    "kind": "partnership",
-    "title": "Estonia and Owkin Partner on Sovereign AI for Health Research",
-    "date": "2026-09-29",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBITU5wRXJJb0dBNnl3cVRKUHhRWmRLRUVwUE9LblhoaFlYbEJ3dnAxOXZGODdtTTdhZzRTaGdqbmFOZ2J1eEVnY205OE1kVWFHV1QxM1paTGtaM1Z1YXpQaXRxbWhCZG15S1VfMG1VQU1OQQ?oc=5"
+    "kind": "expansion",
+    "title": "Adaptyv raises $40M Series A and plans a new London office and lab in Q4 2026; customers include Roche and Novo Nordisk",
+    "date": "2026-11-26",
+    "link": "https://pulse2.com/adaptyv-raises-40-million-series-a-as-automated-biology-lab-throughput-grows-more-than-5x/amp/"
    },
    "people_count": 0,
-   "commercial_roles": [],
-   "board": "https://jobs.ashbyhq.com/owkin",
-   "open_roles": 7,
-   "last_signal": "2026-12-22"
+   "commercial_roles": [
+    {
+     "title": "Head of Partnerships (AI & Biotech)",
+     "location": "London / San Francisco",
+     "url": "https://jobs.ashbyhq.com/adaptyv/15a5a280-7fc9-4800-8a09-48184eb41da9"
+    },
+    {
+     "title": "Partnerships Manager, AI & Frontier Labs",
+     "location": "London / San Francisco",
+     "url": "https://jobs.ashbyhq.com/adaptyv/a95097a3-8f00-433c-812e-9b646165d4a6"
+    },
+    {
+     "title": "Scientific Account Executive",
+     "location": "London / Remote",
+     "url": "https://jobs.ashbyhq.com/adaptyv/558ada04-914f-493f-a2ef-9aad547b3def"
+    }
+   ],
+   "board": "https://jobs.ashbyhq.com/adaptyv",
+   "open_roles": 44,
+   "last_signal": "2026-11-26"
   },
   {
    "key": "isomorphiclabs",
@@ -509,13 +608,13 @@
    "segment": "AI drug discovery & development",
    "model": "unknown",
    "covenant": false,
-   "score": 76,
+   "score": 72,
    "parts": {
     "team": 13,
     "momentum": 25,
     "fit": 19,
     "uk": 15,
-    "reach": 4
+    "reach": 0
    },
    "seeded": true,
    "signals": [
@@ -623,101 +722,10 @@
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOGxZbGJ5alpXTXlvQzR1ZjRTVXp5TDlibjRoYm80amhXN3VHLXhxeWl1bW9mMGRaazI4czktb29lcFh3R2g4UUZydXVCZkY2eTF1cFZ3ZXdKT1VuUVpmZ0FINndYUGd3VXZidXh1OXRGOE01NmhVM2J1VEgtVmFpRlBrQlZTUUFwM2pxaXBnVXdMQVpsZ0Jubw?oc=5"
    },
    "people_count": 0,
-   "commercial_roles": [
-    {
-     "title": "Principal, Business Development (Data and Business Partnerships )",
-     "location": "Cambridge, MA; London",
-     "url": "https://job-boards.greenhouse.io/isomorphiclabs/jobs/6214073004"
-    }
-   ],
+   "commercial_roles": [],
    "board": "https://job-boards.greenhouse.io/isomorphiclabs",
-   "open_roles": 42,
+   "open_roles": 40,
    "last_signal": "2026-12-18"
-  },
-  {
-   "key": "adaptyv",
-   "name": "Adaptyv",
-   "hq": "Lausanne (London office and lab planned)",
-   "segment": "Lab automation & bio-AI tools",
-   "model": "sells_to_pharma",
-   "covenant": false,
-   "score": 75,
-   "parts": {
-    "team": 13,
-    "momentum": 21,
-    "fit": 22,
-    "uk": 15,
-    "reach": 4
-   },
-   "seeded": true,
-   "signals": [
-    {
-     "kind": "expansion",
-     "date": "2026-11-26",
-     "amount_usd_m": 40,
-     "title": "Adaptyv raises $40M Series A and plans a new London office and lab in Q4 2026; customers include Roche and Novo Nordisk",
-     "link": "https://pulse2.com/adaptyv-raises-40-million-series-a-as-automated-biology-lab-throughput-grows-more-than-5x/amp/"
-    },
-    {
-     "date": "2026-09-22",
-     "title": "Anthropic and Adaptyv Bio launch protein design competition with 5,000+ experimental validations",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd3owQWM1dEs4dTZsbUIwb2RidXRhdXZMM1JBMm9USGV2aG5kSXIzOXVDUFU0VUxXRHV6VnowdzkzNzEtY0pZMmNDSzZ1bEVMNlJDQi1OUG0yd0hyQ3RvbTZjcDdVNko5TUZiSl9iNzdNLVpDT1l0ak1oUC02SjBoQWo1d1ZPRUhWTHJUaFVnQ1Izd2xwc3RSNU13ci02ZDNGMFQyMEZmdVFvNkVfVWhkWW5ZNHFSZC1JVWdaUEZEYXZzV1VJeFJYSw?oc=5",
-     "source": "Dealroom",
-     "amount_usd_m": null,
-     "kind": "launch"
-    },
-    {
-     "date": "2026-08-31",
-     "title": "Adaptyv raises USD 40 million for its automated protein lab",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNd0VWa0YwNHljOEZLYUxpaHB0RFhZa1hZaVdHSjlUMUZscE9iNUUtamdYdkh1NjNCZ1U2LXlsZGs2MW9nc0I2Qk44Sm0ydGtpNzlqbFladlZIZ3RCaGpHM0otRUZWdTRtb3JpUmZLQUpTUkJHTFdiUU1fOGtHRmNLc1hvM3FzY1dseEE?oc=5",
-     "source": "Greater Geneva Bern area (GGBa)",
-     "amount_usd_m": null,
-     "kind": "funding"
-    },
-    {
-     "date": "2026-05-06",
-     "title": "Benchling Launches One-Click Ordering for Biopharma R&D with Twist Bioscience, Adaptyv, and Ginkgo Bioworks",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZFFPYVUyaHRuX0ZzNm0yejRJUGw5SVlzVTVtSVRYS3cwSW9tQnZ6UEhxd3lDOHE4cVZseU1kRGZXTm1SU3QzRTRmX3hpNWk5NnRUTVhuUEdhZ0NRR25mVWZ1N2Jkd1lXeVpJMXRPVWNicmtDSjlsb09nZHhmNHZzVXlMN2dlM29JLWRSQTk0U1cydGVGV2FpQ0tiNkxHZHZjRUNYSlNNNUpnbko2RlJlenoxZGl4ajFRYUFXZ1paaEV5S2U1LV8yWkZFVUVXOVZRenBLYzVqZEd2WjNucnlielVSei1Pb1NvajVaNU5HakhaZw?oc=5",
-     "source": "PR Newswire",
-     "amount_usd_m": null,
-     "kind": "launch"
-    },
-    {
-     "date": "2026-04-28",
-     "title": "AI keeps tackling harder targets in protein design, latest Adaptyv contest shows",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQalZXZU5DS1B3cHhXWVBNcEt3UGFrWHZZZWZsOHdWWW1NS3JFdnlQV0tkaUpZcTRERGFNcm1lZVE3dnMxckZfaXVZdHZpOVVYNURWenJheHNVNTc2cDEzSzhKeEU4MXkyVi1KSGFBQnN4N1B6QXRUY1Vvc0V4ZDNtN2FzdjdIQ3MwbjVtejF1bjNPZw?oc=5",
-     "source": "Endpoints News",
-     "amount_usd_m": null,
-     "kind": "news"
-    }
-   ],
-   "reason": {
-    "kind": "expansion",
-    "title": "Adaptyv raises $40M Series A and plans a new London office and lab in Q4 2026; customers include Roche and Novo Nordisk",
-    "date": "2026-11-26",
-    "link": "https://pulse2.com/adaptyv-raises-40-million-series-a-as-automated-biology-lab-throughput-grows-more-than-5x/amp/"
-   },
-   "people_count": 0,
-   "commercial_roles": [
-    {
-     "title": "Head of Partnerships (AI & Biotech)",
-     "location": "London / San Francisco",
-     "url": "https://jobs.ashbyhq.com/adaptyv/15a5a280-7fc9-4800-8a09-48184eb41da9"
-    },
-    {
-     "title": "Partnerships Manager, AI & Frontier Labs",
-     "location": "London / San Francisco",
-     "url": "https://jobs.ashbyhq.com/adaptyv/a95097a3-8f00-433c-812e-9b646165d4a6"
-    },
-    {
-     "title": "Scientific Account Executive",
-     "location": "London / Remote",
-     "url": "https://jobs.ashbyhq.com/adaptyv/558ada04-914f-493f-a2ef-9aad547b3def"
-    }
-   ],
-   "board": "https://jobs.ashbyhq.com/adaptyv",
-   "open_roles": 44,
-   "last_signal": "2026-11-26"
   },
   {
    "key": "polymodelshub",
@@ -1524,6 +1532,82 @@
    "last_signal": "2026-08-21"
   },
   {
+   "key": "flagship",
+   "name": "Flagship",
+   "hq": "",
+   "segment": "Pharma data & AI software",
+   "model": "unknown",
+   "covenant": false,
+   "score": 57,
+   "parts": {
+    "team": 6,
+    "momentum": 25,
+    "fit": 19,
+    "uk": 7,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "date": "2026-11-17",
+     "title": "Flagship commits £100 million to London AI biotech company-creation lab",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeXhkckNQZm9ScnVOeWtNN1dRdzQ5MHlEc0RJd0JhdlJ6dDBkYWlCbE1pUkl5SUg5YmRwSXBWdW5wel9RdjdBeHFxS0p5dHYyN0p5VnlhcWRXNFloZ1VPbkdkcm1pWmlKYlNzZFFzak9OM0dOQkdIQTV1Z0ZEWmNWcm1xa3VaRVlqUWhn?oc=5",
+     "source": "CASRAI",
+     "amount_usd_m": 100.0,
+     "kind": "news"
+    }
+   ],
+   "reason": {
+    "kind": "news",
+    "title": "Flagship commits £100 million to London AI biotech company-creation lab",
+    "date": "2026-11-17",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeXhkckNQZm9ScnVOeWtNN1dRdzQ5MHlEc0RJd0JhdlJ6dDBkYWlCbE1pUkl5SUg5YmRwSXBWdW5wel9RdjdBeHFxS0p5dHYyN0p5VnlhcWRXNFloZ1VPbkdkcm1pWmlKYlNzZFFzak9OM0dOQkdIQTV1Z0ZEWmNWcm1xa3VaRVlqUWhn?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-11-17"
+  },
+  {
+   "key": "flagshippioneering",
+   "name": "Flagship Pioneering",
+   "hq": "",
+   "segment": "Pharma data & AI software",
+   "model": "unknown",
+   "covenant": false,
+   "score": 57,
+   "parts": {
+    "team": 6,
+    "momentum": 25,
+    "fit": 19,
+    "uk": 7,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "date": "2026-11-17",
+     "title": "Flagship Pioneering commits £100m to launch UK AI biotech venture lab",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR0o1ZkJhSkxia1RUcE9uczVWR2Z3aG5RVmdUbTR5cnlyRjkwaXZFdkR6VmFoczV4TjZtd0MxdXBEWXl4NEF2amlnTkViRFJlY01xTndFSmtLZ09zZ29IT0JVMDNWb1lMQjRXSXY2Rk5qQzc0S1g1MEI1RTRZNXQ3WHhad0ZSVjRoWkVSaW5HWDRIQ1p1MjAtX2loUFV4dVlXeXI2ampqRGJ0bXlvekE?oc=5",
+     "source": "Health Tech World",
+     "amount_usd_m": 100.0,
+     "kind": "launch"
+    }
+   ],
+   "reason": {
+    "kind": "launch",
+    "title": "Flagship Pioneering commits £100m to launch UK AI biotech venture lab",
+    "date": "2026-11-17",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR0o1ZkJhSkxia1RUcE9uczVWR2Z3aG5RVmdUbTR5cnlyRjkwaXZFdkR6VmFoczV4TjZtd0MxdXBEWXl4NEF2amlnTkViRFJlY01xTndFSmtLZ09zZ29IT0JVMDNWb1lMQjRXSXY2Rk5qQzc0S1g1MEI1RTRZNXQ3WHhad0ZSVjRoWkVSaW5HWDRIQ1p1MjAtX2loUFV4dVlXeXI2ampqRGJ0bXlvekE?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-11-17"
+  },
+  {
    "key": "qureight",
    "name": "Qureight",
    "hq": "Cambridge (London office since Aug 2026)",
@@ -2235,6 +2319,44 @@
    "board": "",
    "open_roles": 0,
    "last_signal": "2026-10-08"
+  },
+  {
+   "key": "boehringeringelheim",
+   "name": "Boehringer Ingelheim",
+   "hq": "",
+   "segment": "Pharma data & AI software",
+   "model": "sells_to_pharma",
+   "covenant": false,
+   "score": 44,
+   "parts": {
+    "team": 6,
+    "momentum": 6,
+    "fit": 25,
+    "uk": 7,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "date": "2026-04-20",
+     "title": "Boehringer Ingelheim launches AI centre for pharma research in London",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYUx5VXRFWXVlWUVZQlllTGdsYjhzYzR2UVlJcDhibkFlTHFZRzdPZ09YazZ0STRKWkd6YUp2S0ZsTVVJYzNHcnAtLXNnem1lMktFZTZYSy0xeUVsLWtDcjA4Ym9MbE00UHk2RThEdlhuVjhySmZDUkwwUWxNc3gyWHVOLXZpS2JETVhjNEI3aHVYeXNzclBDNGkxSXIwNHN2WjhXS2YyOC1Pd2pkZU5zeHAyUmt2UFo2cThBQkJSNHlOTG1XYkZ1b0FwUWlGekU?oc=5",
+     "source": "Reuters",
+     "amount_usd_m": null,
+     "kind": "launch"
+    }
+   ],
+   "reason": {
+    "kind": "launch",
+    "title": "Boehringer Ingelheim launches AI centre for pharma research in London",
+    "date": "2026-04-20",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYUx5VXRFWXVlWUVZQlllTGdsYjhzYzR2UVlJcDhibkFlTHFZRzdPZ09YazZ0STRKWkd6YUp2S0ZsTVVJYzNHcnAtLXNnem1lMktFZTZYSy0xeUVsLWtDcjA4Ym9MbE00UHk2RThEdlhuVjhySmZDUkwwUWxNc3gyWHVOLXZpS2JETVhjNEI3aHVYeXNzclBDNGkxSXIwNHN2WjhXS2YyOC1Pd2pkZU5zeHAyUmt2UFo2cThBQkJSNHlOTG1XYkZ1b0FwUWlGekU?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-04-20"
   },
   {
    "key": "huma",
