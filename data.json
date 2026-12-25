@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T14:07:58+00:00",
+ "generated_at": "2026-12-25T14:05:30+00:00",
  "companies": [
   {
    "name": "CodeRabbit",
@@ -74,7 +74,7 @@
    "auto": false,
    "horizon": "now",
    "why_now": "SDR/BDR open; route to AE not stated: ask on first contact",
-   "signal_age": 134
+   "signal_age": 135
   },
   {
    "name": "Dust",
@@ -384,6 +384,48 @@
     "path": 4
    },
    "jobs": [
+    {
+     "title": "Account Executive",
+     "location": "London / Remote",
+     "url": "https://jobs.ashbyhq.com/attio/d3f7d63a-2646-449e-b244-cd74e270fb5c",
+     "pay": "$180K – $240K • Offers Equity | On-Target Earnings $180K – $240K • Offers Equity | Offers Equity | On-Target Earnings $180K – $240K",
+     "kind": "ae",
+     "new": true,
+     "flags": [],
+     "first_seen": "2026-05-29",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": false
+    },
+    {
+     "title": "Account Executive",
+     "location": "London / Remote",
+     "url": "https://jobs.ashbyhq.com/attio/acbedaad-aa1e-4c9f-bce2-cca372cd2751",
+     "pay": "$180K – $240K • Offers Equity | On Target Earnings $180K – $240K • Offers Equity | Offers Equity | On Target Earnings $180K – $240K",
+     "kind": "ae",
+     "new": true,
+     "flags": [],
+     "first_seen": "2026-09-17",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": false
+    },
+    {
+     "title": "Sales Development Representative",
+     "location": "London / Remote",
+     "url": "https://jobs.ashbyhq.com/attio/ecb92574-646c-4cf3-8156-f2899c540eca",
+     "pay": "$80K – $100K • Offers Equity | On Target Earnings (OTE) $80K – $100K • Offers Equity | Offers Equity | On Target Earnings (OTE) $80K – $100K",
+     "kind": "sdr",
+     "new": true,
+     "flags": [],
+     "first_seen": "2026-11-26",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": false
+    },
     {
      "title": "Sales Development Representative",
      "location": "London / Remote",
@@ -1320,7 +1362,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 168
+   "signal_age": 169
   },
   {
    "name": "Zenity",
@@ -1346,8 +1388,8 @@
    "source": "",
    "auto": false,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 39 days ago",
-   "signal_age": 39
+   "why_now": "UK / EMEA sales leader hire, 40 days ago",
+   "signal_age": 40
   },
   {
    "name": "incident.io",
@@ -1373,8 +1415,8 @@
    "source": "",
    "auto": true,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 70 days ago",
-   "signal_age": 70
+   "why_now": "UK / EMEA sales leader hire, 71 days ago",
+   "signal_age": 71
   },
   {
    "name": "Geordie AI",
@@ -1416,7 +1458,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 210
+   "signal_age": 211
   },
   {
    "name": "Conduct",
@@ -1472,7 +1514,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "Sales leader hiring",
-   "signal_age": 14
+   "signal_age": 15
   },
   {
    "name": "Monzo",
@@ -1514,7 +1556,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 6
+   "signal_age": 7
   },
   {
    "name": "Hiverge",
@@ -1556,7 +1598,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 21
+   "signal_age": 22
   },
   {
    "name": "Arondite",
@@ -1583,7 +1625,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 17
+   "signal_age": 18
   },
   {
    "name": "VC Plural",
@@ -1610,7 +1652,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 12
+   "signal_age": 13
   },
   {
    "name": "Valarian",
@@ -1637,7 +1679,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 164
+   "signal_age": 165
   },
   {
    "name": "Arrakis",
@@ -1664,7 +1706,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 153
+   "signal_age": 154
   },
   {
    "name": "Onyx Security",
@@ -1691,7 +1733,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 14
+   "signal_age": 15
   },
   {
    "name": "Fractile",
@@ -1718,7 +1760,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 37
+   "signal_age": 38
   },
   {
    "name": "Agon",
@@ -1745,7 +1787,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 31
+   "signal_age": 32
   },
   {
    "name": "Datology",
@@ -1772,7 +1814,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 17
+   "signal_age": 18
   },
   {
    "name": "Ankar",
@@ -1799,7 +1841,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 372
+   "signal_age": 373
   },
   {
    "name": "Model ML",
@@ -1826,7 +1868,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 37
+   "signal_age": 38
   },
   {
    "name": "Capital Group",
@@ -1853,7 +1895,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 15
+   "signal_age": 16
   },
   {
    "name": "ORCA Computing",
@@ -1880,7 +1922,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 7
+   "signal_age": 8
   },
   {
    "name": "Arrive",
@@ -1907,7 +1949,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 36
+   "signal_age": 37
   },
   {
    "name": "CloudBees",
@@ -1952,7 +1994,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 42
+   "signal_age": 43
   },
   {
    "name": "ClickUp",
@@ -2014,7 +2056,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 21
+   "signal_age": 22
   },
   {
    "name": "FTV Capital",
@@ -2041,7 +2083,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 16
+   "signal_age": 17
   },
   {
    "name": "Mindgard",
@@ -2068,7 +2110,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 134
+   "signal_age": 135
   },
   {
    "name": "Gradient Labs",
@@ -2095,7 +2137,7 @@
    "auto": false,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 206
+   "signal_age": 207
   },
   {
    "name": "Tracebit",
@@ -2122,7 +2164,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 282
+   "signal_age": 283
   }
  ],
  "spotted": [],
@@ -3013,10 +3055,5 @@
   }
  ],
  "now_window_days": 120,
- "roundups": [
-  {
-   "title": "How Software Turned Prop Trading Into a $3.5 Billion Industry - UKTN",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOczg0ZzctbmlaRkNkOEd1bURzOFBpU3dhb2RhX1R0YzNHTzA4TWVfMEUwTkF4ZVNzMWhGRTF4UG1YaW5mc0xkQy1UaVV2NGo0SmliN0RGejZvR3pzTWNYV3pFM0pZMG1SQnZGODJtd1Z1dGZ2ZlF6QVEzSjJQcXh3UExHNzR4RTRmaFZ6SzRqTlRsWDBxT1FEREFJaw?oc=5"
-  }
- ]
+ "roundups": []
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T14:09:37+00:00",
+ "generated_at": "2026-12-25T14:07:07+00:00",
  "companies": [
   {
    "key": "boltz",
@@ -201,10 +201,10 @@
      "kind": "partnership"
     },
     {
-     "date": "2026-06-08",
-     "title": "Sanofi and Owkin partner to develop next-generation biopharma AI agents",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT0wzcHVEOV90SV9qdEV1cG1PTnl2bHkzaWJiRWRXbmQyRWU3RTJZRnVtcDFLUy1tcDhOTWh0RkRiODd6RU45Ylc2ZkVrN09VLU10TEF6ZzhERkozTDgtdW5BcjFWTG5uTkVOU29CR204RW84M0tKc1BwTnRCQnpJZ2VFUkF6QVU?oc=5",
-     "source": "Pharmaceutical Technology",
+     "date": "2026-06-10",
+     "title": "Sanofi Expands AI Partnership With Owkin to Develop Next-Generation Drug Discovery Agents",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMGoyN2JVV1JvZ3RMNjZQalBWQm9BZU9zMi1qWXpJVV80Ulp3Yi1vSXBibkV4NElMV1p2dFR3RVN6OWlYS0ZZSVlHeFRMbXh5RDRRMkliaDJab2I5ZUI1NzROTEpLR3Jaanl3V25zZEVwSTh1U05kSkxJX1c1RVhrYVE1RUJNc200U0k5ZGQyVmJkaS03YlN6V0ZESFpPckZCam1kQTU3dnJyVHQxQVk1cWlDR1VaaHZuZ1NoSnhmLVM?oc=5",
+     "source": "CDO Magazine",
      "amount_usd_m": null,
      "kind": "partnership"
     },
@@ -359,100 +359,6 @@
    "last_signal": "2026-05-28"
   },
   {
-   "key": "inherent",
-   "name": "Inherent",
-   "hq": "London",
-   "segment": "Lab automation & bio-AI tools",
-   "model": "unknown",
-   "covenant": false,
-   "score": 79,
-   "parts": {
-    "team": 25,
-    "momentum": 17,
-    "fit": 16,
-    "uk": 15,
-    "reach": 6
-   },
-   "seeded": true,
-   "signals": [
-    {
-     "date": "2026-12-23",
-     "title": "Inherent says its ‘AI scientists’ run for days, with humans in the loop",
-     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBIMGhZQWJRNDB5emJHaTh4X0xtXzdTYnZmLXgzYW40dFFlbTZ1NXNDZUhtNzlQandMRkVPQ1pFeHZzQQ?oc=5",
-     "source": "Digg",
-     "amount_usd_m": null,
-     "kind": "news"
-    },
-    {
-     "date": "2026-12-10",
-     "title": "UK startups Inherent and Callosum team up on AI-led research",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOVF5ME0yQjJkR2Vxd3Z3d1k2SEVuUEJKelNmMHpLanRRV0dLOVdjYXlnT2ZhSHo1eWRMbHN1cmpLMDZtNXRKc1VaYXRmNjh0WWhLb2FaZU5JTWRMa1ZzOVhxVXFkUDYxa3NrOF9mQXl3YmJ1S2JNM0Y2aGNmSXNMbTVIN1ZlNFpwampTN015Rno?oc=5",
-     "source": "Sifted",
-     "amount_usd_m": null,
-     "kind": "news"
-    },
-    {
-     "date": "2026-10-06",
-     "title": "Inherent Labs Introduces Faraday 27B AI Scientist",
-     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0xNWNVd21WOEJ5NFZtbEZ4YjVHWkUwQ3g4WnU1REl0M3dlNGZGaGFiXzBicTFjWjZFMVhYMUhJRV9oUQ?oc=5",
-     "source": "Digg",
-     "amount_usd_m": null,
-     "kind": "launch"
-    },
-    {
-     "date": "2026-08-26",
-     "title": "Inherent Says Its 27B 'AI Scientist' Faraday Beat Claude Opus 4.8 and GPT-5.5 at Replicating Research",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEbkNSSEQwTTF1cng4UU9qXzJ2YW1LT1BkQVk0MXZCbXR3aktjcHpPTTlWelpnRzdHOFM5MW9EWFVtTUZ6eloxQ2xTSm44YWhLYmM0?oc=5",
-     "source": "Wowtale",
-     "amount_usd_m": null,
-     "kind": "news"
-    },
-    {
-     "date": "2026-08-14",
-     "title": "Inherent releases Faraday AI Scientist for research replication",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONm1mNFBaaklJQWRvc1VVMXhFemV0QmFmY3NZc2FtcUFjRFRzdl80RFNZQnpUZnBWaUhvUm5hVVZQTWVObDNoWnd4X2NJWkQtNERaY2lTUlBpMFdpclN4TXFDYjFXa2hvUjZxUnhVZUtZbk43LThuSjktLWZfdm15TkFObG5WUHZvTnpqM3czWmN3NFdBREQ3MEQ0TzhhUQ?oc=5",
-     "source": "Dealroom",
-     "amount_usd_m": null,
-     "kind": "launch"
-    },
-    {
-     "date": "2026-06-27",
-     "title": "Inherent emerges from stealth with $50M seed to build AI-native science",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUEJwRzg5aF9EY0FCM1djZEFiNktTVFQzVjdTdHdSbVVKS3R2ZDBsY3k4aXFIbkM4NFNjelUwVVgyd09VbXROamVTUmxRSmFVM3p0YndmOGxnQktkRUVDMkpXeHRxUG1qdy1RTTNNZDhfOFBPamVhM2NaSG1ZenFjYXh1MXRwR0hxbkRLaEZDckdValhPZzJDd0ZUX3ZheTIwOVI1U1lubw?oc=5",
-     "source": "Dealroom",
-     "amount_usd_m": 50.0,
-     "kind": "launch"
-    },
-    {
-     "date": "2026-06-01",
-     "title": "Inherent Raises $50M to Build AI-Native Science Platform",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOelQ5TWYweEJ5b2RUcGY3M3ZTQ2VfQ2dEMkNybmtNTDhWQ2hhbE9JNEY1SFcyVG5IMC01Q2Z4cDk0ZzZObkRKaEFSdW44VURNWG5OUnZWY0dUMnN0eXVxOU1xVkVRZndRNDNFaUFBV09LNjhWVUM5OUlvaC02b3VkdzAtN3VuU0XSAYcBQVVfeXFMTnpUOU1mMHhCeW9kVHBmNzN2U0NlX0NnRDJDcm5rTUw4VkNoYWxPSTRGNUhXMlRuSDAtNUNmeHA5NGc2Tm5ESmhBUnVuOFVETVhuTlJ2VmNHVDJzdHl1cTlNcVZFUWZ3UTQzRWlBQVdPSzY4VlVDOTlJb2gtNm91ZHcwLTd1blNF?oc=5",
-     "source": "Ventureburn",
-     "amount_usd_m": 50.0,
-     "kind": "funding"
-    },
-    {
-     "date": "2026-04-28",
-     "title": "Inherent Powers Must Be Used Sparingly: Rajasthan HC Refuses to Quash Orison Pharma Drug Misbranding Case",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRjZWb3FKc2RqTnJ0bnNGZk52c0RZbHFSRmFoQ1RCNFY0cWs5T0RWYWdvVHYtakRDaTNrVTNNU0wzX2hKVmlpODR2Z01yRU9nZmFyV0hEbldLM2I0OXZPeUlEekJtR05zWmVlWGwtaUFLaDdfeHBsQ1hyVlBMNlZGMEJReWQxVUJmSzFMVVI3VjJva3QzSWRMeXNQcGxUTTE1RzByZEpOQVZDT2M5bFN4MUZLWkNINzYxa2VRUmI3SFkzbXFubjBpd3pacE1YdHdTUmtTb1huNDFiX0UxTXc3dTViOW9aZ0pWYWoxSFJ5RzItQdIB9wFBVV95cUxOcVdGUkRONTNzUWVpTjBXcmxjdnpqU0dNNld0YmttcXBwTU0yM25xQ2dLRDZENmxzTllQd0RRQ1U1Y3lwcWx0VE96NXJrLWtMd1FBNFBDRFh6eXZhcFVxMFZmRmxRSGVxRWFnTG5NLWdnLWFxZEFORm9QcmRkQUlrVzhGdEpzaW5zb3JpTDFEVzRnbmNEQ19aTW9PSWp5ajRuaEtCWnlKaUF1RTVXd29zSDFBN0lNQ0s0R3hSQXdlU0VVakVYM2tEVHVJRDVxZFJUNTFTbGhIbGdOYjFlU2lKQk5rTDdqWEZnbzJzMHNzLTNLLXVFWlQw?oc=5",
-     "source": "Medical Dialogues",
-     "amount_usd_m": null,
-     "kind": "news"
-    }
-   ],
-   "reason": {
-    "kind": "launch",
-    "title": "Inherent Labs Introduces Faraday 27B AI Scientist",
-    "date": "2026-10-06",
-    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0xNWNVd21WOEJ5NFZtbEZ4YjVHWkUwQ3g4WnU1REl0M3dlNGZGaGFiXzBicTFjWjZFMVhYMUhJRV9oUQ?oc=5"
-   },
-   "people_count": 4,
-   "commercial_roles": [],
-   "board": "https://jobs.ashbyhq.com/inherent",
-   "open_roles": 1,
-   "last_signal": "2026-12-23"
-  },
-  {
    "key": "helical",
    "name": "Helical",
    "hq": "London",
@@ -513,93 +419,8 @@
     }
    ],
    "board": "https://apply.workable.com/helical",
-   "open_roles": 12,
+   "open_roles": 14,
    "last_signal": "2026-10-01"
-  },
-  {
-   "key": "adaptyv",
-   "name": "Adaptyv",
-   "hq": "Lausanne (London office and lab planned)",
-   "segment": "Lab automation & bio-AI tools",
-   "model": "sells_to_pharma",
-   "covenant": false,
-   "score": 75,
-   "parts": {
-    "team": 13,
-    "momentum": 21,
-    "fit": 22,
-    "uk": 15,
-    "reach": 4
-   },
-   "seeded": true,
-   "signals": [
-    {
-     "kind": "expansion",
-     "date": "2026-11-26",
-     "amount_usd_m": 40,
-     "title": "Adaptyv raises $40M Series A and plans a new London office and lab in Q4 2026; customers include Roche and Novo Nordisk",
-     "link": "https://pulse2.com/adaptyv-raises-40-million-series-a-as-automated-biology-lab-throughput-grows-more-than-5x/amp/"
-    },
-    {
-     "date": "2026-09-22",
-     "title": "Anthropic and Adaptyv Bio launch protein design competition with 5,000+ experimental validations",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd3owQWM1dEs4dTZsbUIwb2RidXRhdXZMM1JBMm9USGV2aG5kSXIzOXVDUFU0VUxXRHV6VnowdzkzNzEtY0pZMmNDSzZ1bEVMNlJDQi1OUG0yd0hyQ3RvbTZjcDdVNko5TUZiSl9iNzdNLVpDT1l0ak1oUC02SjBoQWo1d1ZPRUhWTHJUaFVnQ1Izd2xwc3RSNU13ci02ZDNGMFQyMEZmdVFvNkVfVWhkWW5ZNHFSZC1JVWdaUEZEYXZzV1VJeFJYSw?oc=5",
-     "source": "Dealroom",
-     "amount_usd_m": null,
-     "kind": "launch"
-    },
-    {
-     "date": "2026-08-31",
-     "title": "Adaptyv raises USD 40 million for its automated protein lab",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNd0VWa0YwNHljOEZLYUxpaHB0RFhZa1hZaVdHSjlUMUZscE9iNUUtamdYdkh1NjNCZ1U2LXlsZGs2MW9nc0I2Qk44Sm0ydGtpNzlqbFladlZIZ3RCaGpHM0otRUZWdTRtb3JpUmZLQUpTUkJHTFdiUU1fOGtHRmNLc1hvM3FzY1dseEE?oc=5",
-     "source": "Greater Geneva Bern area (GGBa)",
-     "amount_usd_m": null,
-     "kind": "funding"
-    },
-    {
-     "date": "2026-05-06",
-     "title": "Benchling Launches One-Click Ordering for Biopharma R&D with Twist Bioscience, Adaptyv, and Ginkgo Bioworks",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZFFPYVUyaHRuX0ZzNm0yejRJUGw5SVlzVTVtSVRYS3cwSW9tQnZ6UEhxd3lDOHE4cVZseU1kRGZXTm1SU3QzRTRmX3hpNWk5NnRUTVhuUEdhZ0NRR25mVWZ1N2Jkd1lXeVpJMXRPVWNicmtDSjlsb09nZHhmNHZzVXlMN2dlM29JLWRSQTk0U1cydGVGV2FpQ0tiNkxHZHZjRUNYSlNNNUpnbko2RlJlenoxZGl4ajFRYUFXZ1paaEV5S2U1LV8yWkZFVUVXOVZRenBLYzVqZEd2WjNucnlielVSei1Pb1NvajVaNU5HakhaZw?oc=5",
-     "source": "PR Newswire",
-     "amount_usd_m": null,
-     "kind": "launch"
-    },
-    {
-     "date": "2026-04-28",
-     "title": "AI keeps tackling harder targets in protein design, latest Adaptyv contest shows",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQalZXZU5DS1B3cHhXWVBNcEt3UGFrWHZZZWZsOHdWWW1NS3JFdnlQV0tkaUpZcTRERGFNcm1lZVE3dnMxckZfaXVZdHZpOVVYNURWenJheHNVNTc2cDEzSzhKeEU4MXkyVi1KSGFBQnN4N1B6QXRUY1Vvc0V4ZDNtN2FzdjdIQ3MwbjVtejF1bjNPZw?oc=5",
-     "source": "Endpoints News",
-     "amount_usd_m": null,
-     "kind": "news"
-    }
-   ],
-   "reason": {
-    "kind": "expansion",
-    "title": "Adaptyv raises $40M Series A and plans a new London office and lab in Q4 2026; customers include Roche and Novo Nordisk",
-    "date": "2026-11-26",
-    "link": "https://pulse2.com/adaptyv-raises-40-million-series-a-as-automated-biology-lab-throughput-grows-more-than-5x/amp/"
-   },
-   "people_count": 0,
-   "commercial_roles": [
-    {
-     "title": "Head of Partnerships (AI & Biotech)",
-     "location": "London / San Francisco",
-     "url": "https://jobs.ashbyhq.com/adaptyv/15a5a280-7fc9-4800-8a09-48184eb41da9"
-    },
-    {
-     "title": "Partnerships Manager, AI & Frontier Labs",
-     "location": "London / San Francisco",
-     "url": "https://jobs.ashbyhq.com/adaptyv/a95097a3-8f00-433c-812e-9b646165d4a6"
-    },
-    {
-     "title": "Scientific Account Executive",
-     "location": "London / Remote",
-     "url": "https://jobs.ashbyhq.com/adaptyv/558ada04-914f-493f-a2ef-9aad547b3def"
-    }
-   ],
-   "board": "https://jobs.ashbyhq.com/adaptyv",
-   "open_roles": 44,
-   "last_signal": "2026-11-26"
   },
   {
    "key": "isomorphiclabs",
@@ -608,13 +429,13 @@
    "segment": "AI drug discovery & development",
    "model": "unknown",
    "covenant": false,
-   "score": 72,
+   "score": 76,
    "parts": {
     "team": 13,
     "momentum": 25,
     "fit": 19,
     "uk": 15,
-    "reach": 0
+    "reach": 4
    },
    "seeded": true,
    "signals": [
@@ -722,10 +543,195 @@
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOGxZbGJ5alpXTXlvQzR1ZjRTVXp5TDlibjRoYm80amhXN3VHLXhxeWl1bW9mMGRaazI4czktb29lcFh3R2g4UUZydXVCZkY2eTF1cFZ3ZXdKT1VuUVpmZ0FINndYUGd3VXZidXh1OXRGOE01NmhVM2J1VEgtVmFpRlBrQlZTUUFwM2pxaXBnVXdMQVpsZ0Jubw?oc=5"
    },
    "people_count": 0,
-   "commercial_roles": [],
+   "commercial_roles": [
+    {
+     "title": "Business Development Manager, London or Cambridge, MA",
+     "location": "Cambridge, MA; London",
+     "url": "https://job-boards.greenhouse.io/isomorphiclabs/jobs/6306649004"
+    }
+   ],
    "board": "https://job-boards.greenhouse.io/isomorphiclabs",
-   "open_roles": 40,
+   "open_roles": 41,
    "last_signal": "2026-12-18"
+  },
+  {
+   "key": "inherent",
+   "name": "Inherent",
+   "hq": "London",
+   "segment": "Lab automation & bio-AI tools",
+   "model": "unknown",
+   "covenant": false,
+   "score": 75,
+   "parts": {
+    "team": 25,
+    "momentum": 13,
+    "fit": 16,
+    "uk": 15,
+    "reach": 6
+   },
+   "seeded": true,
+   "signals": [
+    {
+     "date": "2026-12-23",
+     "title": "Inherent says its ‘AI scientists’ run for days, with humans in the loop",
+     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBIMGhZQWJRNDB5emJHaTh4X0xtXzdTYnZmLXgzYW40dFFlbTZ1NXNDZUhtNzlQandMRkVPQ1pFeHZzQQ?oc=5",
+     "source": "Digg",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "UK startups Inherent and Callosum team up on AI-led research",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOVF5ME0yQjJkR2Vxd3Z3d1k2SEVuUEJKelNmMHpLanRRV0dLOVdjYXlnT2ZhSHo1eWRMbHN1cmpLMDZtNXRKc1VaYXRmNjh0WWhLb2FaZU5JTWRMa1ZzOVhxVXFkUDYxa3NrOF9mQXl3YmJ1S2JNM0Y2aGNmSXNMbTVIN1ZlNFpwampTN015Rno?oc=5",
+     "source": "Sifted",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
+     "date": "2026-10-06",
+     "title": "Inherent Labs Introduces Faraday 27B AI Scientist",
+     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0xNWNVd21WOEJ5NFZtbEZ4YjVHWkUwQ3g4WnU1REl0M3dlNGZGaGFiXzBicTFjWjZFMVhYMUhJRV9oUQ?oc=5",
+     "source": "Digg",
+     "amount_usd_m": null,
+     "kind": "launch"
+    },
+    {
+     "date": "2026-08-26",
+     "title": "Inherent Says Its 27B 'AI Scientist' Faraday Beat Claude Opus 4.8 and GPT-5.5 at Replicating Research",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEbkNSSEQwTTF1cng4UU9qXzJ2YW1LT1BkQVk0MXZCbXR3aktjcHpPTTlWelpnRzdHOFM5MW9EWFVtTUZ6eloxQ2xTSm44YWhLYmM0?oc=5",
+     "source": "Wowtale",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
+     "date": "2026-08-14",
+     "title": "Inherent releases Faraday AI Scientist for research replication",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONm1mNFBaaklJQWRvc1VVMXhFemV0QmFmY3NZc2FtcUFjRFRzdl80RFNZQnpUZnBWaUhvUm5hVVZQTWVObDNoWnd4X2NJWkQtNERaY2lTUlBpMFdpclN4TXFDYjFXa2hvUjZxUnhVZUtZbk43LThuSjktLWZfdm15TkFObG5WUHZvTnpqM3czWmN3NFdBREQ3MEQ0TzhhUQ?oc=5",
+     "source": "Dealroom",
+     "amount_usd_m": null,
+     "kind": "launch"
+    },
+    {
+     "date": "2026-06-27",
+     "title": "Inherent emerges from stealth with $50M seed to build AI-native science",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUEJwRzg5aF9EY0FCM1djZEFiNktTVFQzVjdTdHdSbVVKS3R2ZDBsY3k4aXFIbkM4NFNjelUwVVgyd09VbXROamVTUmxRSmFVM3p0YndmOGxnQktkRUVDMkpXeHRxUG1qdy1RTTNNZDhfOFBPamVhM2NaSG1ZenFjYXh1MXRwR0hxbkRLaEZDckdValhPZzJDd0ZUX3ZheTIwOVI1U1lubw?oc=5",
+     "source": "Dealroom",
+     "amount_usd_m": 50.0,
+     "kind": "launch"
+    },
+    {
+     "date": "2026-06-01",
+     "title": "Inherent Raises $50M to Build AI-Native Science Platform",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOelQ5TWYweEJ5b2RUcGY3M3ZTQ2VfQ2dEMkNybmtNTDhWQ2hhbE9JNEY1SFcyVG5IMC01Q2Z4cDk0ZzZObkRKaEFSdW44VURNWG5OUnZWY0dUMnN0eXVxOU1xVkVRZndRNDNFaUFBV09LNjhWVUM5OUlvaC02b3VkdzAtN3VuU0XSAYcBQVVfeXFMTnpUOU1mMHhCeW9kVHBmNzN2U0NlX0NnRDJDcm5rTUw4VkNoYWxPSTRGNUhXMlRuSDAtNUNmeHA5NGc2Tm5ESmhBUnVuOFVETVhuTlJ2VmNHVDJzdHl1cTlNcVZFUWZ3UTQzRWlBQVdPSzY4VlVDOTlJb2gtNm91ZHcwLTd1blNF?oc=5",
+     "source": "Ventureburn",
+     "amount_usd_m": 50.0,
+     "kind": "funding"
+    },
+    {
+     "date": "2026-04-28",
+     "title": "Inherent Powers Must Be Used Sparingly: Rajasthan HC Refuses to Quash Orison Pharma Drug Misbranding Case",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRjZWb3FKc2RqTnJ0bnNGZk52c0RZbHFSRmFoQ1RCNFY0cWs5T0RWYWdvVHYtakRDaTNrVTNNU0wzX2hKVmlpODR2Z01yRU9nZmFyV0hEbldLM2I0OXZPeUlEekJtR05zWmVlWGwtaUFLaDdfeHBsQ1hyVlBMNlZGMEJReWQxVUJmSzFMVVI3VjJva3QzSWRMeXNQcGxUTTE1RzByZEpOQVZDT2M5bFN4MUZLWkNINzYxa2VRUmI3SFkzbXFubjBpd3pacE1YdHdTUmtTb1huNDFiX0UxTXc3dTViOW9aZ0pWYWoxSFJ5RzItQdIB9wFBVV95cUxOcVdGUkRONTNzUWVpTjBXcmxjdnpqU0dNNld0YmttcXBwTU0yM25xQ2dLRDZENmxzTllQd0RRQ1U1Y3lwcWx0VE96NXJrLWtMd1FBNFBDRFh6eXZhcFVxMFZmRmxRSGVxRWFnTG5NLWdnLWFxZEFORm9QcmRkQUlrVzhGdEpzaW5zb3JpTDFEVzRnbmNEQ19aTW9PSWp5ajRuaEtCWnlKaUF1RTVXd29zSDFBN0lNQ0s0R3hSQXdlU0VVakVYM2tEVHVJRDVxZFJUNTFTbGhIbGdOYjFlU2lKQk5rTDdqWEZnbzJzMHNzLTNLLXVFWlQw?oc=5",
+     "source": "Medical Dialogues",
+     "amount_usd_m": null,
+     "kind": "news"
+    }
+   ],
+   "reason": {
+    "kind": "launch",
+    "title": "Inherent Labs Introduces Faraday 27B AI Scientist",
+    "date": "2026-10-06",
+    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0xNWNVd21WOEJ5NFZtbEZ4YjVHWkUwQ3g4WnU1REl0M3dlNGZGaGFiXzBicTFjWjZFMVhYMUhJRV9oUQ?oc=5"
+   },
+   "people_count": 4,
+   "commercial_roles": [],
+   "board": "https://jobs.ashbyhq.com/inherent",
+   "open_roles": 1,
+   "last_signal": "2026-12-23"
+  },
+  {
+   "key": "adaptyv",
+   "name": "Adaptyv",
+   "hq": "Lausanne (London office and lab planned)",
+   "segment": "Lab automation & bio-AI tools",
+   "model": "sells_to_pharma",
+   "covenant": false,
+   "score": 75,
+   "parts": {
+    "team": 13,
+    "momentum": 21,
+    "fit": 22,
+    "uk": 15,
+    "reach": 4
+   },
+   "seeded": true,
+   "signals": [
+    {
+     "kind": "expansion",
+     "date": "2026-11-26",
+     "amount_usd_m": 40,
+     "title": "Adaptyv raises $40M Series A and plans a new London office and lab in Q4 2026; customers include Roche and Novo Nordisk",
+     "link": "https://pulse2.com/adaptyv-raises-40-million-series-a-as-automated-biology-lab-throughput-grows-more-than-5x/amp/"
+    },
+    {
+     "date": "2026-09-22",
+     "title": "Anthropic and Adaptyv Bio launch protein design competition with 5,000+ experimental validations",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd3owQWM1dEs4dTZsbUIwb2RidXRhdXZMM1JBMm9USGV2aG5kSXIzOXVDUFU0VUxXRHV6VnowdzkzNzEtY0pZMmNDSzZ1bEVMNlJDQi1OUG0yd0hyQ3RvbTZjcDdVNko5TUZiSl9iNzdNLVpDT1l0ak1oUC02SjBoQWo1d1ZPRUhWTHJUaFVnQ1Izd2xwc3RSNU13ci02ZDNGMFQyMEZmdVFvNkVfVWhkWW5ZNHFSZC1JVWdaUEZEYXZzV1VJeFJYSw?oc=5",
+     "source": "Dealroom",
+     "amount_usd_m": null,
+     "kind": "launch"
+    },
+    {
+     "date": "2026-08-31",
+     "title": "Adaptyv raises USD 40 million for its automated protein lab",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNd0VWa0YwNHljOEZLYUxpaHB0RFhZa1hZaVdHSjlUMUZscE9iNUUtamdYdkh1NjNCZ1U2LXlsZGs2MW9nc0I2Qk44Sm0ydGtpNzlqbFladlZIZ3RCaGpHM0otRUZWdTRtb3JpUmZLQUpTUkJHTFdiUU1fOGtHRmNLc1hvM3FzY1dseEE?oc=5",
+     "source": "Greater Geneva Bern area (GGBa)",
+     "amount_usd_m": null,
+     "kind": "funding"
+    },
+    {
+     "date": "2026-05-06",
+     "title": "Benchling Launches One-Click Ordering for Biopharma R&D with Twist Bioscience, Adaptyv, and Ginkgo Bioworks",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZFFPYVUyaHRuX0ZzNm0yejRJUGw5SVlzVTVtSVRYS3cwSW9tQnZ6UEhxd3lDOHE4cVZseU1kRGZXTm1SU3QzRTRmX3hpNWk5NnRUTVhuUEdhZ0NRR25mVWZ1N2Jkd1lXeVpJMXRPVWNicmtDSjlsb09nZHhmNHZzVXlMN2dlM29JLWRSQTk0U1cydGVGV2FpQ0tiNkxHZHZjRUNYSlNNNUpnbko2RlJlenoxZGl4ajFRYUFXZ1paaEV5S2U1LV8yWkZFVUVXOVZRenBLYzVqZEd2WjNucnlielVSei1Pb1NvajVaNU5HakhaZw?oc=5",
+     "source": "PR Newswire",
+     "amount_usd_m": null,
+     "kind": "launch"
+    },
+    {
+     "date": "2026-04-28",
+     "title": "AI keeps tackling harder targets in protein design, latest Adaptyv contest shows",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQalZXZU5DS1B3cHhXWVBNcEt3UGFrWHZZZWZsOHdWWW1NS3JFdnlQV0tkaUpZcTRERGFNcm1lZVE3dnMxckZfaXVZdHZpOVVYNURWenJheHNVNTc2cDEzSzhKeEU4MXkyVi1KSGFBQnN4N1B6QXRUY1Vvc0V4ZDNtN2FzdjdIQ3MwbjVtejF1bjNPZw?oc=5",
+     "source": "Endpoints News",
+     "amount_usd_m": null,
+     "kind": "news"
+    }
+   ],
+   "reason": {
+    "kind": "expansion",
+    "title": "Adaptyv raises $40M Series A and plans a new London office and lab in Q4 2026; customers include Roche and Novo Nordisk",
+    "date": "2026-11-26",
+    "link": "https://pulse2.com/adaptyv-raises-40-million-series-a-as-automated-biology-lab-throughput-grows-more-than-5x/amp/"
+   },
+   "people_count": 0,
+   "commercial_roles": [
+    {
+     "title": "Head of Partnerships (AI & Biotech)",
+     "location": "London / San Francisco",
+     "url": "https://jobs.ashbyhq.com/adaptyv/15a5a280-7fc9-4800-8a09-48184eb41da9"
+    },
+    {
+     "title": "Partnerships Manager, AI & Frontier Labs",
+     "location": "London / San Francisco",
+     "url": "https://jobs.ashbyhq.com/adaptyv/a95097a3-8f00-433c-812e-9b646165d4a6"
+    },
+    {
+     "title": "Scientific Account Executive",
+     "location": "London / Remote",
+     "url": "https://jobs.ashbyhq.com/adaptyv/558ada04-914f-493f-a2ef-9aad547b3def"
+    }
+   ],
+   "board": "https://jobs.ashbyhq.com/adaptyv",
+   "open_roles": 44,
+   "last_signal": "2026-11-26"
   },
   {
    "key": "polymodelshub",
@@ -887,132 +893,6 @@
    "last_signal": "2026-04-13"
   },
   {
-   "key": "basecampresearch",
-   "name": "Basecamp Research",
-   "hq": "London",
-   "segment": "Lab automation & bio-AI tools",
-   "model": "sells_to_pharma",
-   "covenant": false,
-   "score": 68,
-   "parts": {
-    "team": 6,
-    "momentum": 25,
-    "fit": 22,
-    "uk": 15,
-    "reach": 0
-   },
-   "seeded": true,
-   "signals": [
-    {
-     "date": "2026-12-14",
-     "title": "Basecamp Research Is Building the Trillion Gene Atlas with NVIDIA",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOUlGQjJ4QzMyMW9yMElvT3lVaVZXNHFpV0pwMHpIN1BJZXZ4eFVXc3RzU1liQTZtUTdLLWFpUVE5Wm1laG9zUkVwSVFKTHZvQkRTTjZTY3ZwbzNfeUstZGpjX3FVWFRkdDhXeEFNNUtmMHQ2NE10VlRSa2FSdlZsdzMyalluc2dScnVTX0lyaFc4Zl9vampHUjktMWRiT2Zhb2dVUA?oc=5",
-     "source": "Astrobiology Web",
-     "amount_usd_m": null,
-     "kind": "news"
-    },
-    {
-     "date": "2026-09-25",
-     "title": "Basecamp Research raises £100m+ to ‘cure incurable diseases’",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdkNFWnEtamhQcENFQXdySF9aZlVzeEt0RHBpdENjZllmSkRVZnJqQUxiczZGVUppZ3dRZTVkMmh5bzFUVkpBdThuVmZCZlRkSlNnQU5DRmdDc1JIbVI3RERGT2VtS1FPTkQ1dnhSeXdTQmJoZk5ndS1aTHZ2dFd1VHhPOGFQOUNmcUxtNzY5cWRvMjJ2?oc=5",
-     "source": "BusinessCloud",
-     "amount_usd_m": 100.0,
-     "kind": "funding"
-    },
-    {
-     "date": "2026-09-24",
-     "title": "NVIDIA and Pharma Chiefs Invest in Basecamp Research",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOGctZTlfT3ZkMmFhTkVicnZURVVENW5qdDAweVhqWFR0bVdUZElVUkpEVmFManhBbmtrUnFXQVF4NGJsT21ybDIxZldJdU90X1JWODFwWEtRWTQ1UzB0WkFDdzE5R2ZEYURMUDNNSVRPMHhLd2JaTjdIZU5MTWJmWDRRS2VKTHMtT25tbjViTmpWYnVDMVFTOU13?oc=5",
-     "source": "Healthcare Digital",
-     "amount_usd_m": null,
-     "kind": "news"
-    },
-    {
-     "date": "2026-08-28",
-     "title": "Basecamp Research: We need AI that intuitively understands biology",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbUxiX3JiS2xwLXJtdnM5a2Vtb2dvX2t2UmRpanVZaFl2cWtBVHJ4eHlXRUVLaXJLMGZPRXJvY0RLbzVRaHJfR0M3OXpGQWdvaHp3Ql9NQ1RmY0xlbXBDYnhlRkgwTTEzeTNzZnM4ZjJjckh6bHB2U0NTNW1rRXFuLThDYmdubW1RQ2lWNTVOS3o1Y2VYcnhzSDJ0c3d4VHl4dmpqbVRubXp5ajBa?oc=5",
-     "source": "CNBC",
-     "amount_usd_m": null,
-     "kind": "news"
-    },
-    {
-     "date": "2026-08-19",
-     "title": "Basecamp Research trains AI on 4 billion years of evolution to build general biological intelligence, powered by Microsoft Azure",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR251aU9USDFMT2t1aFZxNHVkRENWMkplanRqRG1KTy1ybzY3R1cxckYwZmJXeHJ2RHl1SG1jRnRVdHN1VkFCVWJIajl1djczNm9NNS1tc0FVRWMzSGRoS2JoeU9nQzZFR3RFek9YbXZaVWNUd0FpR1pTSllhZVJRTW1CY2F4NGlwMzdOTjRQS2VvbEV2bjVnNGZnb2U3dw?oc=5",
-     "source": "Microsoft",
-     "amount_usd_m": null,
-     "kind": "news"
-    },
-    {
-     "date": "2026-06-30",
-     "title": "Basecamp Research brings EDEN's antibiotic and vaccine design models to Claude Science | Corporate",
-     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNcW9aaFlueEs5UXA0X2xtaDNKb2ZfYmI0YnZsR0Zxd1dPOUlhc3RxcDlKTlNEVEhsWTBEMVBVTUNaODljeGlTcjhqMFpfNlVXTDNkMWpUbkM3a25OUGt4cFE0TnNyUk5POG01N1h6TGVHS0YydU5ET0NtQTNIcnBNUkk2LUE4SmNiazZ6akNYaXRhX2VDR1kzVngzckVRaWtQNTZQZGVBT1R2YmQxbGp5STk1c0ZCWF9HZnhXSTBZZlFVT205Qy1qdS03MFNTbzc4LS13VWNFckFSSXZHLUFaZ0M3M2Y0d2pHNVgxRThtYmlYTWhMQnFNOA?oc=5",
-     "source": "EQS News",
-     "amount_usd_m": null,
-     "kind": "news"
-    },
-    {
-     "date": "2026-06-11",
-     "title": "Planetary Genomics: Basecamp Research Launches The Trillion Gene Atlas",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcDhsTV8zRWRIOEVDRkdyVUYtcEpyUkRDYlZhRWZyb3BmRlF5dFBkUkdDeUlmWUlVSm8zQ3FSd1hmLTN4RmRRc1l6RjNYYmVJalZSNE9hQXd0NVNlUVE4bnRmVW5pWk5BemE3Q19pLWtyWG9vb18zdFVZU0lxNm81c3A1aE5zYkZZWnJlLXE1YUZLNWdHYm1meTU0Qi12c3ZydXVZbUVXZXQ4UQ?oc=5",
-     "source": "Astrobiology Web",
-     "amount_usd_m": null,
-     "kind": "launch"
-    },
-    {
-     "date": "2026-03-26",
-     "title": "How HiFi metagenomic sequencing is powering AI-driven discovery with Basecamp Research",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSENuWU9vVUt5dFFlTWpfcjZKcl9zenZhOF9JaVF1d1dfSG1FaGxQMTRJNi1hRVFLUEpSUXlNV2ljM2RiU0NJdjBrMW8zanU5ZnY0NHVFcE96OWhEaUZxX3pnYUtKWjVmbFlJV2pieVhjUkZybFZTb05IcUVxenFjR1FGbXpXMDVKakhCWUNjdFBtenVkOWlFdS0tWDlJOE9xTGhHQ19Jbk0wWWRocHQ4S1JYZw?oc=5",
-     "source": "PacBio",
-     "amount_usd_m": null,
-     "kind": "news"
-    },
-    {
-     "date": "2026-03-19",
-     "title": "Ultima Genomics Announces UG200 Series Selected for Basecamp Research's Groundbreaking Trillion Gene Atlas",
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcFJScU1SY3Z6SlhqUXhQSDk2NnlLS1M1ZVE5OUNhX3pKbHpMTzB6OXFsYi1ZbFNHUG9zSTIwc0ZHUGlkbWd2WmRDc20tengxd0NaVjR1d2FvMmJpZ2ljbTFidFZfdDdic0hvN1BIcWFMOFNLbkhxNE5qR0xENmozVzgyOGdHckhZRHVUNnNnY18taU1UV1ZvVlFrVTdOZnVUV3otRzBVVk83OTdxWmRoMHNRaFhmaG9FdzVVOV9hOGlQRU9QUjVybU5MRHQ5NzdYLTJCby1tZVg0Rnhpb3JiOUk2OExZNXIwVm42aS1rZ1NzMGc?oc=5",
-     "source": "PR Newswire",
-     "amount_usd_m": null,
-     "kind": "news"
-    },
-    {
-     "date": "2026-03-18",
-     "title": "Basecamp Research partners with Anthropic, NVIDIA to build the world’s largest genomic database",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORGtzdFM4LUlrbnFnZS1jUVo0S3R5WEF0Y2p2bk9XTFhjOTE5R1BaakNTQnA2V2hhaUJqRU1OSFh0R041cTVYUkhEUkhpRGxjdUhYc0tObTJULThGaDVDNDdTVEFpOVl2c2dldHpDeWpRd25NZ2JTWlAzdHExanIycGZPUWZ4NWpkQklMUEhBdUtmVUtMQ1BwNEFnSk5yWEt2ZTdZSldERi1RSUlQQXJOZms3OEVsVVBvWmZiUXJETWtzQQ?oc=5",
-     "source": "R&D World",
-     "amount_usd_m": null,
-     "kind": "partnership"
-    },
-    {
-     "date": "2026-01-12",
-     "title": "Basecamp Research unveils programmable gene insertion AI models, as confirms Nvidia investment",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYU5UVk42RWJrN0RIeUpfeFozSnZ2Q3QzMlBIeEhjOXZubndaUVZCclAwdWRkTEJHRGlIMzF4WVUwcHZqUXlUWm5DcURxMC1YTVFYdmdMX016TlNhQnZuQnZzMTNGZXNkZmFoUHJHamJJclVybTRqZ3VYWWpvYUlzR1huSlh5OHdubzRCSXV6UmN4bC1FTkw2TW82M0VVUU5aODBTSnkxZVI1amFySkJKMV9Kb2NmTjlYSUYyajlB?oc=5",
-     "source": "Tech.eu",
-     "amount_usd_m": null,
-     "kind": "funding"
-    },
-    {
-     "date": "2026-01-12",
-     "title": "Basecamp Research Achieves Programmable Gene Insertion with EDEN AI Models",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTTc4YkhXdmEtRWE1eXhPTW1mbC1rRUo4MmZOeEVRT2VwRWhuNnJ1bHNzOTQydGJUdWk3TFdYc1ZHYUtfSDd6NzZVRmNLNGJaNEVwLTJkeS0yQVE2VDRvWnJNcHFJMXZmUWMxN09TdUYwRGRjckZVeWZMU0JFSzJtcDNLT2d2a2hqTUhkTldkcUJYTXZVbVFWNHVvMjB2WmhoWnJuNGxSNXBXc1A2eUZnTkRuUFJ5MEM3VHVweEtyUUl4YWx4cmw5OTRRODRLQQ?oc=5",
-     "source": "Genetic Engineering and Biotechnology News",
-     "amount_usd_m": null,
-     "kind": "news"
-    }
-   ],
-   "reason": {
-    "kind": "funding",
-    "title": "Basecamp Research raises £100m+ to ‘cure incurable diseases’",
-    "date": "2026-09-25",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdkNFWnEtamhQcENFQXdySF9aZlVzeEt0RHBpdENjZllmSkRVZnJqQUxiczZGVUppZ3dRZTVkMmh5bzFUVkpBdThuVmZCZlRkSlNnQU5DRmdDc1JIbVI3RERGT2VtS1FPTkQ1dnhSeXdTQmJoZk5ndS1aTHZ2dFd1VHhPOGFQOUNmcUxtNzY5cWRvMjJ2?oc=5"
-   },
-   "people_count": 0,
-   "commercial_roles": [],
-   "board": "https://jobs.ashbyhq.com/basecamp-research",
-   "open_roles": 10,
-   "last_signal": "2026-12-14"
-  },
-  {
    "key": "latentlabs",
    "name": "Latent Labs",
    "hq": "London (and San Francisco)",
@@ -1029,6 +909,14 @@
    },
    "seeded": true,
    "signals": [
+    {
+     "date": "2026-12-24",
+     "title": "AbbVie (NYSE:ABBV) Rises After Gaining Exclusive Latent Labs AI Platform Access for Biologics Research",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZGFzVjllOEFvT01zTEJXWGxFNFRpeS00Y3hpWGR3Nmx1T3FMZHhQTlp3WEN4Q2ozaWV0UWxhQVBGejBsYkhWa3ktLVVvbG9YV3pqcjNFaEZ3VG9lTGNBZnhOVkpLeWd2NlhUcTFvdGFSRE5JeGs1TzF2c3FLUzVlZFNmalE0V1d6ZzdBbFBjOU4ydGRoOVdiSEVnWmMyQnNUU1hpRU9oeTZYazV2a2R4akt5RURMbmpXVW1jV3UydzRZbm03Sm0wSFRudzFVcmc?oc=5",
+     "source": "kalkine.ca",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
     {
      "date": "2026-12-11",
      "title": "Latent Labs to tailor AI drug design models for AbbVie",
@@ -1103,7 +991,7 @@
    "commercial_roles": [],
    "board": "https://jobs.ashbyhq.com/latentlabs",
    "open_roles": 6,
-   "last_signal": "2026-12-11"
+   "last_signal": "2026-12-24"
   },
   {
    "key": "bitbio",
@@ -1230,6 +1118,132 @@
    "board": "https://job-boards.greenhouse.io/bitbio",
    "open_roles": 0,
    "last_signal": "2026-12-08"
+  },
+  {
+   "key": "basecampresearch",
+   "name": "Basecamp Research",
+   "hq": "London",
+   "segment": "Lab automation & bio-AI tools",
+   "model": "sells_to_pharma",
+   "covenant": false,
+   "score": 63,
+   "parts": {
+    "team": 6,
+    "momentum": 20,
+    "fit": 22,
+    "uk": 15,
+    "reach": 0
+   },
+   "seeded": true,
+   "signals": [
+    {
+     "date": "2026-12-14",
+     "title": "Basecamp Research Is Building the Trillion Gene Atlas with NVIDIA",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOUlGQjJ4QzMyMW9yMElvT3lVaVZXNHFpV0pwMHpIN1BJZXZ4eFVXc3RzU1liQTZtUTdLLWFpUVE5Wm1laG9zUkVwSVFKTHZvQkRTTjZTY3ZwbzNfeUstZGpjX3FVWFRkdDhXeEFNNUtmMHQ2NE10VlRSa2FSdlZsdzMyalluc2dScnVTX0lyaFc4Zl9vampHUjktMWRiT2Zhb2dVUA?oc=5",
+     "source": "Astrobiology Web",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
+     "date": "2026-09-25",
+     "title": "Basecamp Research raises £100m+ to ‘cure incurable diseases’",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdkNFWnEtamhQcENFQXdySF9aZlVzeEt0RHBpdENjZllmSkRVZnJqQUxiczZGVUppZ3dRZTVkMmh5bzFUVkpBdThuVmZCZlRkSlNnQU5DRmdDc1JIbVI3RERGT2VtS1FPTkQ1dnhSeXdTQmJoZk5ndS1aTHZ2dFd1VHhPOGFQOUNmcUxtNzY5cWRvMjJ2?oc=5",
+     "source": "BusinessCloud",
+     "amount_usd_m": 100.0,
+     "kind": "funding"
+    },
+    {
+     "date": "2026-09-24",
+     "title": "NVIDIA and Pharma Chiefs Invest in Basecamp Research",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOGctZTlfT3ZkMmFhTkVicnZURVVENW5qdDAweVhqWFR0bVdUZElVUkpEVmFManhBbmtrUnFXQVF4NGJsT21ybDIxZldJdU90X1JWODFwWEtRWTQ1UzB0WkFDdzE5R2ZEYURMUDNNSVRPMHhLd2JaTjdIZU5MTWJmWDRRS2VKTHMtT25tbjViTmpWYnVDMVFTOU13?oc=5",
+     "source": "Healthcare Digital",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
+     "date": "2026-08-28",
+     "title": "Basecamp Research: We need AI that intuitively understands biology",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbUxiX3JiS2xwLXJtdnM5a2Vtb2dvX2t2UmRpanVZaFl2cWtBVHJ4eHlXRUVLaXJLMGZPRXJvY0RLbzVRaHJfR0M3OXpGQWdvaHp3Ql9NQ1RmY0xlbXBDYnhlRkgwTTEzeTNzZnM4ZjJjckh6bHB2U0NTNW1rRXFuLThDYmdubW1RQ2lWNTVOS3o1Y2VYcnhzSDJ0c3d4VHl4dmpqbVRubXp5ajBa?oc=5",
+     "source": "CNBC",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
+     "date": "2026-08-19",
+     "title": "Basecamp Research trains AI on 4 billion years of evolution to build general biological intelligence, powered by Microsoft Azure",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR251aU9USDFMT2t1aFZxNHVkRENWMkplanRqRG1KTy1ybzY3R1cxckYwZmJXeHJ2RHl1SG1jRnRVdHN1VkFCVWJIajl1djczNm9NNS1tc0FVRWMzSGRoS2JoeU9nQzZFR3RFek9YbXZaVWNUd0FpR1pTSllhZVJRTW1CY2F4NGlwMzdOTjRQS2VvbEV2bjVnNGZnb2U3dw?oc=5",
+     "source": "Microsoft",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
+     "date": "2026-06-30",
+     "title": "Basecamp Research brings EDEN's antibiotic and vaccine design models to Claude Science | Corporate",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNcW9aaFlueEs5UXA0X2xtaDNKb2ZfYmI0YnZsR0Zxd1dPOUlhc3RxcDlKTlNEVEhsWTBEMVBVTUNaODljeGlTcjhqMFpfNlVXTDNkMWpUbkM3a25OUGt4cFE0TnNyUk5POG01N1h6TGVHS0YydU5ET0NtQTNIcnBNUkk2LUE4SmNiazZ6akNYaXRhX2VDR1kzVngzckVRaWtQNTZQZGVBT1R2YmQxbGp5STk1c0ZCWF9HZnhXSTBZZlFVT205Qy1qdS03MFNTbzc4LS13VWNFckFSSXZHLUFaZ0M3M2Y0d2pHNVgxRThtYmlYTWhMQnFNOA?oc=5",
+     "source": "EQS News",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
+     "date": "2026-06-11",
+     "title": "Planetary Genomics: Basecamp Research Launches The Trillion Gene Atlas",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcDhsTV8zRWRIOEVDRkdyVUYtcEpyUkRDYlZhRWZyb3BmRlF5dFBkUkdDeUlmWUlVSm8zQ3FSd1hmLTN4RmRRc1l6RjNYYmVJalZSNE9hQXd0NVNlUVE4bnRmVW5pWk5BemE3Q19pLWtyWG9vb18zdFVZU0lxNm81c3A1aE5zYkZZWnJlLXE1YUZLNWdHYm1meTU0Qi12c3ZydXVZbUVXZXQ4UQ?oc=5",
+     "source": "Astrobiology Web",
+     "amount_usd_m": null,
+     "kind": "launch"
+    },
+    {
+     "date": "2026-03-26",
+     "title": "How HiFi metagenomic sequencing is powering AI-driven discovery with Basecamp Research",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSENuWU9vVUt5dFFlTWpfcjZKcl9zenZhOF9JaVF1d1dfSG1FaGxQMTRJNi1hRVFLUEpSUXlNV2ljM2RiU0NJdjBrMW8zanU5ZnY0NHVFcE96OWhEaUZxX3pnYUtKWjVmbFlJV2pieVhjUkZybFZTb05IcUVxenFjR1FGbXpXMDVKakhCWUNjdFBtenVkOWlFdS0tWDlJOE9xTGhHQ19Jbk0wWWRocHQ4S1JYZw?oc=5",
+     "source": "PacBio",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
+     "date": "2026-03-19",
+     "title": "Ultima Genomics Announces UG200 Series Selected for Basecamp Research's Groundbreaking Trillion Gene Atlas",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcFJScU1SY3Z6SlhqUXhQSDk2NnlLS1M1ZVE5OUNhX3pKbHpMTzB6OXFsYi1ZbFNHUG9zSTIwc0ZHUGlkbWd2WmRDc20tengxd0NaVjR1d2FvMmJpZ2ljbTFidFZfdDdic0hvN1BIcWFMOFNLbkhxNE5qR0xENmozVzgyOGdHckhZRHVUNnNnY18taU1UV1ZvVlFrVTdOZnVUV3otRzBVVk83OTdxWmRoMHNRaFhmaG9FdzVVOV9hOGlQRU9QUjVybU5MRHQ5NzdYLTJCby1tZVg0Rnhpb3JiOUk2OExZNXIwVm42aS1rZ1NzMGc?oc=5",
+     "source": "PR Newswire",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
+     "date": "2026-03-18",
+     "title": "Basecamp Research partners with Anthropic, NVIDIA to build the world’s largest genomic database",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORGtzdFM4LUlrbnFnZS1jUVo0S3R5WEF0Y2p2bk9XTFhjOTE5R1BaakNTQnA2V2hhaUJqRU1OSFh0R041cTVYUkhEUkhpRGxjdUhYc0tObTJULThGaDVDNDdTVEFpOVl2c2dldHpDeWpRd25NZ2JTWlAzdHExanIycGZPUWZ4NWpkQklMUEhBdUtmVUtMQ1BwNEFnSk5yWEt2ZTdZSldERi1RSUlQQXJOZms3OEVsVVBvWmZiUXJETWtzQQ?oc=5",
+     "source": "R&D World",
+     "amount_usd_m": null,
+     "kind": "partnership"
+    },
+    {
+     "date": "2026-01-12",
+     "title": "Basecamp Research unveils programmable gene insertion AI models, as confirms Nvidia investment",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYU5UVk42RWJrN0RIeUpfeFozSnZ2Q3QzMlBIeEhjOXZubndaUVZCclAwdWRkTEJHRGlIMzF4WVUwcHZqUXlUWm5DcURxMC1YTVFYdmdMX016TlNhQnZuQnZzMTNGZXNkZmFoUHJHamJJclVybTRqZ3VYWWpvYUlzR1huSlh5OHdubzRCSXV6UmN4bC1FTkw2TW82M0VVUU5aODBTSnkxZVI1amFySkJKMV9Kb2NmTjlYSUYyajlB?oc=5",
+     "source": "Tech.eu",
+     "amount_usd_m": null,
+     "kind": "funding"
+    },
+    {
+     "date": "2026-01-12",
+     "title": "Basecamp Research Achieves Programmable Gene Insertion with EDEN AI Models",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTTc4YkhXdmEtRWE1eXhPTW1mbC1rRUo4MmZOeEVRT2VwRWhuNnJ1bHNzOTQydGJUdWk3TFdYc1ZHYUtfSDd6NzZVRmNLNGJaNEVwLTJkeS0yQVE2VDRvWnJNcHFJMXZmUWMxN09TdUYwRGRjckZVeWZMU0JFSzJtcDNLT2d2a2hqTUhkTldkcUJYTXZVbVFWNHVvMjB2WmhoWnJuNGxSNXBXc1A2eUZnTkRuUFJ5MEM3VHVweEtyUUl4YWx4cmw5OTRRODRLQQ?oc=5",
+     "source": "Genetic Engineering and Biotechnology News",
+     "amount_usd_m": null,
+     "kind": "news"
+    }
+   ],
+   "reason": {
+    "kind": "funding",
+    "title": "Basecamp Research raises £100m+ to ‘cure incurable diseases’",
+    "date": "2026-09-25",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdkNFWnEtamhQcENFQXdySF9aZlVzeEt0RHBpdENjZllmSkRVZnJqQUxiczZGVUppZ3dRZTVkMmh5bzFUVkpBdThuVmZCZlRkSlNnQU5DRmdDc1JIbVI3RERGT2VtS1FPTkQ1dnhSeXdTQmJoZk5ndS1aTHZ2dFd1VHhPOGFQOUNmcUxtNzY5cWRvMjJ2?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "https://jobs.ashbyhq.com/basecamp-research",
+   "open_roles": 10,
+   "last_signal": "2026-12-14"
   },
   {
    "key": "coriclinical",
@@ -1463,6 +1477,14 @@
      "source": "NAVLIN DAILY",
      "amount_usd_m": null,
      "kind": "partnership"
+    },
+    {
+     "date": "2025-12-08",
+     "title": "Novartis (NVS) to Invest Up to $1.7 Billion in Relation Therapeutics",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYXdZX0dlTjhIOFUtdFlEN3VyUEpPaXJMLUctVUJhaUtiUHg5eEhWTXAtNFdldW9acWkxYm9MbjlJRWlzZHhjNlEyQkdERG1TSEREa1Z6UHc0SDBLMHdRbTJwMkdNbHh2dXNmYURyYjdtRGltVEo3UDk3dXRNTWVTTklTbWJCM3ZLNHRJTURzRVlLQmp4Q3l2dzZINGZUc2h2Y1BSUkpVVWJiMjFjOXplYXl1U2hkdw?oc=5",
+     "source": "GuruFocus",
+     "amount_usd_m": 1700.0,
+     "kind": "news"
     }
    ],
    "reason": {
