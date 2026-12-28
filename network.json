@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:07:07+00:00",
+ "generated_at": "2026-12-28T17:02:37+00:00",
  "companies": [
   {
    "key": "boltz",
@@ -1217,20 +1217,20 @@
      "kind": "partnership"
     },
     {
+     "date": "2026-01-14",
+     "title": "Basecamp Research And NVIDIA Achieve 97 Percent Success In AI Designed Therapies With Programmable Gene Insertion",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQcmF2aHBLR2M5a21BeXd1QW5pOGJETmdadDE1OGFjb0NGRzc1MTZURnVfdVhLWXlLSkhldTloLVE2SlBTRGtWS1lQNlhEdGRLUXlHc25DaTBzeVNzXzl4OXM1YnMwM1hydGwwb3JJYWRsaVVvWmw2d3doX1c5bmdFNXVTN29VTUIwM3RwcU5TMGpQMi1ua3ZieUpXdUhvX1prbDZHdHNVd1kxWHFYLTlSOWJlbmNXdmQzZk5nVktRNi1ybGJyR0tWeVdrS2ZzV25pYmZtMVotV1NJZmx4VTlQSXgxVmZFUlR5TzRrU1VB?oc=5",
+     "source": "BioPharma APAC",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
      "date": "2026-01-12",
      "title": "Basecamp Research unveils programmable gene insertion AI models, as confirms Nvidia investment",
      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYU5UVk42RWJrN0RIeUpfeFozSnZ2Q3QzMlBIeEhjOXZubndaUVZCclAwdWRkTEJHRGlIMzF4WVUwcHZqUXlUWm5DcURxMC1YTVFYdmdMX016TlNhQnZuQnZzMTNGZXNkZmFoUHJHamJJclVybTRqZ3VYWWpvYUlzR1huSlh5OHdubzRCSXV6UmN4bC1FTkw2TW82M0VVUU5aODBTSnkxZVI1amFySkJKMV9Kb2NmTjlYSUYyajlB?oc=5",
      "source": "Tech.eu",
      "amount_usd_m": null,
      "kind": "funding"
-    },
-    {
-     "date": "2026-01-12",
-     "title": "Basecamp Research Achieves Programmable Gene Insertion with EDEN AI Models",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTTc4YkhXdmEtRWE1eXhPTW1mbC1rRUo4MmZOeEVRT2VwRWhuNnJ1bHNzOTQydGJUdWk3TFdYc1ZHYUtfSDd6NzZVRmNLNGJaNEVwLTJkeS0yQVE2VDRvWnJNcHFJMXZmUWMxN09TdUYwRGRjckZVeWZMU0JFSzJtcDNLT2d2a2hqTUhkTldkcUJYTXZVbVFWNHVvMjB2WmhoWnJuNGxSNXBXc1A2eUZnTkRuUFJ5MEM3VHVweEtyUUl4YWx4cmw5OTRRODRLQQ?oc=5",
-     "source": "Genetic Engineering and Biotechnology News",
-     "amount_usd_m": null,
-     "kind": "news"
     }
    ],
    "reason": {
@@ -1554,95 +1554,19 @@
    "last_signal": "2026-08-21"
   },
   {
-   "key": "flagship",
-   "name": "Flagship",
-   "hq": "",
-   "segment": "Pharma data & AI software",
-   "model": "unknown",
-   "covenant": false,
-   "score": 57,
-   "parts": {
-    "team": 6,
-    "momentum": 25,
-    "fit": 19,
-    "uk": 7,
-    "reach": 0
-   },
-   "seeded": false,
-   "signals": [
-    {
-     "date": "2026-11-17",
-     "title": "Flagship commits £100 million to London AI biotech company-creation lab",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeXhkckNQZm9ScnVOeWtNN1dRdzQ5MHlEc0RJd0JhdlJ6dDBkYWlCbE1pUkl5SUg5YmRwSXBWdW5wel9RdjdBeHFxS0p5dHYyN0p5VnlhcWRXNFloZ1VPbkdkcm1pWmlKYlNzZFFzak9OM0dOQkdIQTV1Z0ZEWmNWcm1xa3VaRVlqUWhn?oc=5",
-     "source": "CASRAI",
-     "amount_usd_m": 100.0,
-     "kind": "news"
-    }
-   ],
-   "reason": {
-    "kind": "news",
-    "title": "Flagship commits £100 million to London AI biotech company-creation lab",
-    "date": "2026-11-17",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeXhkckNQZm9ScnVOeWtNN1dRdzQ5MHlEc0RJd0JhdlJ6dDBkYWlCbE1pUkl5SUg5YmRwSXBWdW5wel9RdjdBeHFxS0p5dHYyN0p5VnlhcWRXNFloZ1VPbkdkcm1pWmlKYlNzZFFzak9OM0dOQkdIQTV1Z0ZEWmNWcm1xa3VaRVlqUWhn?oc=5"
-   },
-   "people_count": 0,
-   "commercial_roles": [],
-   "board": "",
-   "open_roles": 0,
-   "last_signal": "2026-11-17"
-  },
-  {
-   "key": "flagshippioneering",
-   "name": "Flagship Pioneering",
-   "hq": "",
-   "segment": "Pharma data & AI software",
-   "model": "unknown",
-   "covenant": false,
-   "score": 57,
-   "parts": {
-    "team": 6,
-    "momentum": 25,
-    "fit": 19,
-    "uk": 7,
-    "reach": 0
-   },
-   "seeded": false,
-   "signals": [
-    {
-     "date": "2026-11-17",
-     "title": "Flagship Pioneering commits £100m to launch UK AI biotech venture lab",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR0o1ZkJhSkxia1RUcE9uczVWR2Z3aG5RVmdUbTR5cnlyRjkwaXZFdkR6VmFoczV4TjZtd0MxdXBEWXl4NEF2amlnTkViRFJlY01xTndFSmtLZ09zZ29IT0JVMDNWb1lMQjRXSXY2Rk5qQzc0S1g1MEI1RTRZNXQ3WHhad0ZSVjRoWkVSaW5HWDRIQ1p1MjAtX2loUFV4dVlXeXI2ampqRGJ0bXlvekE?oc=5",
-     "source": "Health Tech World",
-     "amount_usd_m": 100.0,
-     "kind": "launch"
-    }
-   ],
-   "reason": {
-    "kind": "launch",
-    "title": "Flagship Pioneering commits £100m to launch UK AI biotech venture lab",
-    "date": "2026-11-17",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR0o1ZkJhSkxia1RUcE9uczVWR2Z3aG5RVmdUbTR5cnlyRjkwaXZFdkR6VmFoczV4TjZtd0MxdXBEWXl4NEF2amlnTkViRFJlY01xTndFSmtLZ09zZ29IT0JVMDNWb1lMQjRXSXY2Rk5qQzc0S1g1MEI1RTRZNXQ3WHhad0ZSVjRoWkVSaW5HWDRIQ1p1MjAtX2loUFV4dVlXeXI2ampqRGJ0bXlvekE?oc=5"
-   },
-   "people_count": 0,
-   "commercial_roles": [],
-   "board": "",
-   "open_roles": 0,
-   "last_signal": "2026-11-17"
-  },
-  {
    "key": "qureight",
    "name": "Qureight",
    "hq": "Cambridge (London office since Aug 2026)",
    "segment": "Imaging & diagnostics AI",
    "model": "sells_to_pharma",
    "covenant": true,
-   "score": 55,
+   "score": 57,
    "parts": {
     "team": 6,
     "momentum": 14,
     "fit": 18,
     "uk": 15,
-    "reach": 2
+    "reach": 4
    },
    "seeded": true,
    "signals": [
@@ -1735,10 +1659,10 @@
      "kind": "news"
     },
     {
-     "date": "2026-01-12",
-     "title": "Qureight appoints Rebecca Simmons as Chief Operating Officer",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNnB2cEZMcDFHQnYzLXVkd0Q0M2xpcThMU1A5UmpxZEtsMzY0M1ZlZVc2QXBGZjJSSUtlenVDMkRNTmZCcTNfbkNRTWwzaXFHT19IYWNIT0RNbUhOYU5aT2U1NnRndEt6N3I5Yy1pN0dKdjluUkJ5WDUzcVNjemN3YTI4YUtHMzcxSUtQNkc2U290VzZVUUxyaUZLN19qZw?oc=5",
-     "source": "Cambridge Network",
+     "date": "2026-01-21",
+     "title": "Qureight appoints Steven Bishop as Chief Medical Officer",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmpjX3hoaEFYcHNwSmhiY2MyUndwR1VtYkRuZklBcnRYbldabV82eWRMUThfc3ZjY20yN3BSYTJmcWo0ODRLNWZSU1VkWnpITUtJTGUzb3RNUFdxbXZqclVmZ1REbm42djd6WWcyanoxSXNTdm5LTGRPRUVOYjYyT0pBVmNKQkNNZUlVdnpUU1VJSE91a3p2cA?oc=5",
+     "source": "Pharmafile",
      "amount_usd_m": null,
      "kind": "hire"
     }
@@ -1749,11 +1673,87 @@
     "date": "2026-12-02",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdVJlWXJXM3NXcno5c2xwSmZ6MmtrUE1pTnREZTZTdnhyeldWWk42UWFWZ2t0dEpQMFk5SmlZRmFXVUowV2dtNzVSN3lTbndRWGJTa29SYnZrNXZqcUU4SURHOGpoSjc0SVFrYVlCakg4RllMN2pCOVRDMnh5V3pVN0VVSDZLbXpjcXhQQ3otSWtqdkFZMzUyZngtYw?oc=5"
    },
-   "people_count": 1,
+   "people_count": 2,
    "commercial_roles": [],
    "board": "https://apply.workable.com/qureight",
-   "open_roles": 0,
+   "open_roles": 10,
    "last_signal": "2026-12-03"
+  },
+  {
+   "key": "flagship",
+   "name": "Flagship",
+   "hq": "",
+   "segment": "Pharma data & AI software",
+   "model": "unknown",
+   "covenant": false,
+   "score": 57,
+   "parts": {
+    "team": 6,
+    "momentum": 25,
+    "fit": 19,
+    "uk": 7,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "date": "2026-11-17",
+     "title": "Flagship commits £100 million to London AI biotech company-creation lab",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeXhkckNQZm9ScnVOeWtNN1dRdzQ5MHlEc0RJd0JhdlJ6dDBkYWlCbE1pUkl5SUg5YmRwSXBWdW5wel9RdjdBeHFxS0p5dHYyN0p5VnlhcWRXNFloZ1VPbkdkcm1pWmlKYlNzZFFzak9OM0dOQkdIQTV1Z0ZEWmNWcm1xa3VaRVlqUWhn?oc=5",
+     "source": "CASRAI",
+     "amount_usd_m": 100.0,
+     "kind": "news"
+    }
+   ],
+   "reason": {
+    "kind": "news",
+    "title": "Flagship commits £100 million to London AI biotech company-creation lab",
+    "date": "2026-11-17",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeXhkckNQZm9ScnVOeWtNN1dRdzQ5MHlEc0RJd0JhdlJ6dDBkYWlCbE1pUkl5SUg5YmRwSXBWdW5wel9RdjdBeHFxS0p5dHYyN0p5VnlhcWRXNFloZ1VPbkdkcm1pWmlKYlNzZFFzak9OM0dOQkdIQTV1Z0ZEWmNWcm1xa3VaRVlqUWhn?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-11-17"
+  },
+  {
+   "key": "flagshippioneering",
+   "name": "Flagship Pioneering",
+   "hq": "",
+   "segment": "Pharma data & AI software",
+   "model": "unknown",
+   "covenant": false,
+   "score": 57,
+   "parts": {
+    "team": 6,
+    "momentum": 25,
+    "fit": 19,
+    "uk": 7,
+    "reach": 0
+   },
+   "seeded": false,
+   "signals": [
+    {
+     "date": "2026-11-17",
+     "title": "Flagship Pioneering commits £100m to launch UK AI biotech venture lab",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR0o1ZkJhSkxia1RUcE9uczVWR2Z3aG5RVmdUbTR5cnlyRjkwaXZFdkR6VmFoczV4TjZtd0MxdXBEWXl4NEF2amlnTkViRFJlY01xTndFSmtLZ09zZ29IT0JVMDNWb1lMQjRXSXY2Rk5qQzc0S1g1MEI1RTRZNXQ3WHhad0ZSVjRoWkVSaW5HWDRIQ1p1MjAtX2loUFV4dVlXeXI2ampqRGJ0bXlvekE?oc=5",
+     "source": "Health Tech World",
+     "amount_usd_m": 100.0,
+     "kind": "launch"
+    }
+   ],
+   "reason": {
+    "kind": "launch",
+    "title": "Flagship Pioneering commits £100m to launch UK AI biotech venture lab",
+    "date": "2026-11-17",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR0o1ZkJhSkxia1RUcE9uczVWR2Z3aG5RVmdUbTR5cnlyRjkwaXZFdkR6VmFoczV4TjZtd0MxdXBEWXl4NEF2amlnTkViRFJlY01xTndFSmtLZ09zZ29IT0JVMDNWb1lMQjRXSXY2Rk5qQzc0S1g1MEI1RTRZNXQ3WHhad0ZSVjRoWkVSaW5HWDRIQ1p1MjAtX2loUFV4dVlXeXI2ampqRGJ0bXlvekE?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-11-17"
   },
   {
    "key": "bitfount",
@@ -3032,5 +3032,5 @@
   "Other life sciences tech"
  ],
  "people_enc": null,
- "people_total": 19
+ "people_total": 20
 }
