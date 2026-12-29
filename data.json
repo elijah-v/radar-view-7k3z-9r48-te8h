@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T16:59:48+00:00",
+ "generated_at": "2026-12-29T15:15:46+00:00",
  "companies": [
   {
    "name": "CodeRabbit",
@@ -74,7 +74,7 @@
    "auto": false,
    "horizon": "now",
    "why_now": "SDR/BDR open; route to AE not stated: ask on first contact",
-   "signal_age": 138
+   "signal_age": 139
   },
   {
    "name": "Dust",
@@ -1135,152 +1135,6 @@
    "signal_age": null
   },
   {
-   "name": "Saviynt",
-   "sector": "Cybersecurity",
-   "score": 74,
-   "status": "Check first",
-   "hiring": "Job board matched by name: check it's the right company. SDR/BDR open; route to AE not stated: ask on first contact",
-   "parts": {
-    "team": 12,
-    "pay": 13,
-    "industry": 20,
-    "timing": 25,
-    "path": 4
-   },
-   "jobs": [
-    {
-     "title": "Sales Development Representative - Bi-lingual (German / French / Swedish / Norwegian / Danish / Spanish / Finnish / Arabic / Italian)",
-     "location": "London",
-     "url": "https://jobs.lever.co/saviynt/73b92781-6468-4574-bac8-3fb090b7d1b0",
-     "pay": "",
-     "kind": "sdr",
-     "new": false,
-     "flags": [
-      "needs German?"
-     ],
-     "first_seen": "2026-05-19",
-     "route": "none",
-     "route_quote": "",
-     "inbound_led": false,
-     "spanish": false
-    },
-    {
-     "title": "Sales Development Representative - Southern",
-     "location": "London",
-     "url": "https://jobs.lever.co/saviynt/d50560da-234b-4334-83f4-2e4edb19e6ab",
-     "pay": "",
-     "kind": "sdr",
-     "new": false,
-     "flags": [],
-     "first_seen": "2026-11-12",
-     "route": "none",
-     "route_quote": "",
-     "inbound_led": false,
-     "spanish": true
-    },
-    {
-     "title": "Strategic Account Executive EMEA – Application Access Governance (AAG)",
-     "location": "Remote UK / Remote",
-     "url": "https://jobs.lever.co/saviynt/ffa5bae0-a6dd-41ff-a469-ad425397dec4",
-     "pay": "",
-     "kind": "ae",
-     "new": false,
-     "flags": [],
-     "first_seen": "2025-10-02",
-     "route": "none",
-     "route_quote": "",
-     "inbound_led": false,
-     "spanish": false
-    }
-   ],
-   "board": "https://jobs.lever.co/saviynt",
-   "board_kind": "lever",
-   "board_verified": false,
-   "signal": "",
-   "signal_date": "",
-   "signal_kind": "",
-   "note": "From the company universe",
-   "source": "",
-   "auto": true,
-   "horizon": "now",
-   "why_now": "Job board matched by name: check it's the right company. SDR/BDR open; route to AE not stated: ask on first contact",
-   "signal_age": null
-  },
-  {
-   "name": "Pleo",
-   "sector": "Fintech",
-   "score": 69,
-   "status": "Check first",
-   "hiring": "Job board matched by name: check it's the right company. SDR/BDR open; route to AE not stated: ask on first contact",
-   "parts": {
-    "team": 12,
-    "pay": 13,
-    "industry": 15,
-    "timing": 25,
-    "path": 4
-   },
-   "jobs": [
-    {
-     "title": "Sales Development Representative - German Speaking",
-     "location": "Berlin / Lisbon / London / Madrid / Remote",
-     "url": "https://jobs.ashbyhq.com/pleo/79d5b549-0f5a-4c90-abec-e17130c0d961",
-     "pay": "",
-     "kind": "sdr",
-     "new": false,
-     "flags": [
-      "needs German?"
-     ],
-     "first_seen": "2026-12-18",
-     "route": "none",
-     "route_quote": "",
-     "inbound_led": false,
-     "spanish": false
-    },
-    {
-     "title": "Sales Development Representative - Dutch Speaking",
-     "location": "Amsterdam / Lisbon / London / Madrid / Remote",
-     "url": "https://jobs.ashbyhq.com/pleo/9434403c-8559-4240-8b39-f5dbcb965092",
-     "pay": "",
-     "kind": "sdr",
-     "new": false,
-     "flags": [
-      "needs Dutch?"
-     ],
-     "first_seen": "2026-12-02",
-     "route": "none",
-     "route_quote": "",
-     "inbound_led": false,
-     "spanish": false
-    },
-    {
-     "title": "Sales Development Representative - UK & I",
-     "location": "Lisbon / London / Remote",
-     "url": "https://jobs.ashbyhq.com/pleo/53e879fd-10b0-42cf-9647-d623427c9b7a",
-     "pay": "",
-     "kind": "sdr",
-     "new": false,
-     "flags": [],
-     "first_seen": "2026-10-26",
-     "route": "none",
-     "route_quote": "",
-     "inbound_led": false,
-     "spanish": false
-    }
-   ],
-   "board": "https://jobs.ashbyhq.com/pleo",
-   "board_kind": "ashby",
-   "board_verified": false,
-   "signal": "",
-   "signal_date": "",
-   "signal_kind": "",
-   "note": "From the company universe",
-   "source": "",
-   "auto": true,
-   "horizon": "now",
-   "why_now": "Job board matched by name: check it's the right company. SDR/BDR open; route to AE not stated: ask on first contact",
-   "signal_age": null
-  },
-  {
    "name": "Zilch",
    "sector": "Fintech",
    "score": 69,
@@ -1362,7 +1216,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 172
+   "signal_age": 173
   },
   {
    "name": "Zenity",
@@ -1388,8 +1242,8 @@
    "source": "",
    "auto": false,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 43 days ago",
-   "signal_age": 43
+   "why_now": "UK / EMEA sales leader hire, 44 days ago",
+   "signal_age": 44
   },
   {
    "name": "incident.io",
@@ -1415,8 +1269,8 @@
    "source": "",
    "auto": true,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 74 days ago",
-   "signal_age": 74
+   "why_now": "UK / EMEA sales leader hire, 75 days ago",
+   "signal_age": 75
   },
   {
    "name": "Geordie AI",
@@ -1458,7 +1312,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 214
+   "signal_age": 215
   },
   {
    "name": "Conduct",
@@ -1514,7 +1368,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "Sales leader hiring",
-   "signal_age": 18
+   "signal_age": 19
   },
   {
    "name": "Monzo",
@@ -1556,7 +1410,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 10
+   "signal_age": 11
   },
   {
    "name": "Hiverge",
@@ -1598,7 +1452,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 25
+   "signal_age": 26
   },
   {
    "name": "Arondite",
@@ -1625,7 +1479,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 21
+   "signal_age": 22
   },
   {
    "name": "VC Plural",
@@ -1652,7 +1506,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 16
+   "signal_age": 17
   },
   {
    "name": "Valarian",
@@ -1679,7 +1533,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 168
+   "signal_age": 169
   },
   {
    "name": "Arrakis",
@@ -1706,7 +1560,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 157
+   "signal_age": 158
   },
   {
    "name": "Onyx Security",
@@ -1733,7 +1587,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 18
+   "signal_age": 19
   },
   {
    "name": "Fractile",
@@ -1760,7 +1614,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 41
+   "signal_age": 42
   },
   {
    "name": "Agon",
@@ -1787,7 +1641,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 35
+   "signal_age": 36
   },
   {
    "name": "Datology",
@@ -1814,7 +1668,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 21
+   "signal_age": 22
   },
   {
    "name": "Ankar",
@@ -1841,7 +1695,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 376
+   "signal_age": 377
   },
   {
    "name": "Model ML",
@@ -1868,7 +1722,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 41
+   "signal_age": 42
   },
   {
    "name": "Capital Group",
@@ -1895,7 +1749,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 19
+   "signal_age": 20
   },
   {
    "name": "ORCA Computing",
@@ -1922,7 +1776,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 11
+   "signal_age": 12
   },
   {
    "name": "Arrive",
@@ -1949,7 +1803,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 40
+   "signal_age": 41
   },
   {
    "name": "CloudBees",
@@ -1994,7 +1848,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 46
+   "signal_age": 47
   },
   {
    "name": "ClickUp",
@@ -2056,7 +1910,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 25
+   "signal_age": 26
   },
   {
    "name": "FTV Capital",
@@ -2083,7 +1937,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 20
+   "signal_age": 21
   },
   {
    "name": "Mindgard",
@@ -2110,7 +1964,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 138
+   "signal_age": 139
   },
   {
    "name": "Gradient Labs",
@@ -2137,7 +1991,7 @@
    "auto": false,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 210
+   "signal_age": 211
   },
   {
    "name": "Tracebit",
@@ -2164,23 +2018,10 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 286
+   "signal_age": 287
   }
  ],
- "spotted": [
-  {
-   "name": "Sablefell",
-   "score": 54,
-   "kind": "funding",
-   "title": "Sablefell Raises $7M to Develop UK-Built AI Cyber Defenses Against Emerging AI-Enabled Threats - Cybersecurity Insiders",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbngyYjV4Z05KNHRnUGM4QmVURXFDSzJadi1nLW1MQm9JWjU2aGpwU3l0MS03cTNucG9CZGdsTFdyRWZjOXo2dHdxWWtZeFhWOWhjX1podGZDc1FVeWRSYTdiaG96SVJ0WGp6RU04VUpzdXNXQWV1UHdxYURHY0tITmJMdllCRWgxOUpHUGNHODZZTU16b1duRHR4UnZUS1FUalN2MVVSUWVxd2Z1SC04eHRaMEtuaXlWUV9CRUhSUklfcU5OLXI2RUxmdDY5dw?oc=5",
-   "published": "2026-12-25",
-   "source": "Cybersecurity Insiders",
-   "sector": "Cybersecurity",
-   "covenant": false,
-   "tracked": false
-  }
- ],
+ "spotted": [],
  "pipeline": [
   {
    "company": "Sablefell",

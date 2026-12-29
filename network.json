@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T17:02:37+00:00",
+ "generated_at": "2026-12-29T15:17:22+00:00",
  "companies": [
   {
    "key": "boltz",
@@ -440,6 +440,14 @@
    "seeded": true,
    "signals": [
     {
+     "date": "2026-12-26",
+     "title": "Department of Health – Abu Dhabi and Isomorphic Labs Collaborate to Advance AI Drug Discovery Research",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc3FQZ2ZzZGdKbDJRZDlvTUZ6Y3dYcmhsQzA2Vng0cWR6bWZEOEUtRUlZYl9pbXg4RHJYeVRzal9lTjJ2SjNoaXMxVFdZNlVWaVVxYW5oeEwyOUlkNlhlbzdWRXZVcmIxam1SY2ZuYmtYcUZodlpFcFF1ZS1OM1czbEI1WnE2LV9SdVlZUDVQYXJmcTdtdmZtQi1pSVlZcVI0bHFUSkNNdw?oc=5",
+     "source": "Department of Health Abu Dhabi",
+     "amount_usd_m": null,
+     "kind": "partnership"
+    },
+    {
      "date": "2026-12-18",
      "title": "Isomorphic Labs and AI drug trials: what the evidence says",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObkJjbmZldWQ2VjZtOFpPdkZPT2pobHpja0FaNmZPSWo2MFV2NUw5R3RUeV8welpyMTV1aXFaeDBsSkY5b1BFN0RNaUlHd3ZKdUFIV3A2eFlKU29NM3FCS21Pd1lveU0tLXZBbUp5Z2pMYUl2NVpDQ2JFWFBwZGZlVkY0aWtYUzV2UVRj?oc=5",
@@ -526,21 +534,13 @@
      "source": "Semafor",
      "amount_usd_m": null,
      "kind": "news"
-    },
-    {
-     "date": "2026-07-29",
-     "title": "Isomorphic Labs secures $2.1 Billion funding to scale its AI drug design engine",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kd1pTa3JlQi1MS0FWMU9xMU9fZWZGUXRFNmdOTXpwRGxDUWFhYktwZFNhUUtuZVVISEVFdFFvVVAxakt1LU42bk9VTTB3Mm0zWXFPVGYwLW1xTlFVVkxtNVJvVlNZLXphazhObA?oc=5",
-     "source": "Isomorphic Labs",
-     "amount_usd_m": 2100.0,
-     "kind": "funding"
     }
    ],
    "reason": {
     "kind": "partnership",
-    "title": "MSD & Isomorphic Labs Partner on Oncology AI Drug Discovery",
-    "date": "2026-11-23",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOGxZbGJ5alpXTXlvQzR1ZjRTVXp5TDlibjRoYm80amhXN3VHLXhxeWl1bW9mMGRaazI4czktb29lcFh3R2g4UUZydXVCZkY2eTF1cFZ3ZXdKT1VuUVpmZ0FINndYUGd3VXZidXh1OXRGOE01NmhVM2J1VEgtVmFpRlBrQlZTUUFwM2pxaXBnVXdMQVpsZ0Jubw?oc=5"
+    "title": "Department of Health – Abu Dhabi and Isomorphic Labs Collaborate to Advance AI Drug Discovery Research",
+    "date": "2026-12-26",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc3FQZ2ZzZGdKbDJRZDlvTUZ6Y3dYcmhsQzA2Vng0cWR6bWZEOEUtRUlZYl9pbXg4RHJYeVRzal9lTjJ2SjNoaXMxVFdZNlVWaVVxYW5oeEwyOUlkNlhlbzdWRXZVcmIxam1SY2ZuYmtYcUZodlpFcFF1ZS1OM1czbEI1WnE2LV9SdVlZUDVQYXJmcTdtdmZtQi1pSVlZcVI0bHFUSkNNdw?oc=5"
    },
    "people_count": 0,
    "commercial_roles": [
@@ -552,7 +552,7 @@
    ],
    "board": "https://job-boards.greenhouse.io/isomorphiclabs",
    "open_roles": 41,
-   "last_signal": "2026-12-18"
+   "last_signal": "2026-12-26"
   },
   {
    "key": "inherent",
@@ -1422,6 +1422,132 @@
    "last_signal": "2026-12-13"
   },
   {
+   "key": "cradle",
+   "name": "Cradle",
+   "hq": "Amsterdam (London presence)",
+   "segment": "Lab automation & bio-AI tools",
+   "model": "sells_to_pharma",
+   "covenant": false,
+   "score": 60,
+   "parts": {
+    "team": 6,
+    "momentum": 17,
+    "fit": 22,
+    "uk": 15,
+    "reach": 0
+   },
+   "seeded": true,
+   "signals": [
+    {
+     "date": "2026-11-28",
+     "title": "Engineering proteins faster: Google Alum’s AI startup Cradle raises $24 mn for biotech work",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMjdOUFhDTzFHOG1Ta0l2Q1BrVFhoanM3S1ViRXpSR25MOWp0WnROVWtxNVJiYktYajR2R3lNaEotUmdhTC1DQTVPRl9qQVZmV2lxcmg4dXBqZi1qVkZyRmREMi00ZWJzUnVqLTh0SHZwWGdrRWZIa19yZGMwUmgtelljLW82NjlXcDgtN2N2T05lV3pVUVhCTVYta3plX0xiSEVVczYyZkFaS3VfM1h2b0dranRCYkk?oc=5",
+     "source": "HT Tech",
+     "amount_usd_m": 24.0,
+     "kind": "funding"
+    },
+    {
+     "date": "2026-11-19",
+     "title": "argenx expands use of Cradle's AI protein-design platform",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeUQ0QjlseHhqQkw4ek5IRm9FeGtwNG45OFduQ0RaTzhtbnN6d05CYnE3b0pGN2pDSmk2ZUo0Wl9oOGhXclVsY1NYZVFCYU4zSkF0cXZaNGVWYU9sTDhqQmozaFRkVk04WEpGNFdCZmhGT0VEUUpFZEFoZVFaYmpkLXhCSWZKdkp3aUNxMnhMYnprdVl0b0E?oc=5",
+     "source": "Dealroom",
+     "amount_usd_m": null,
+     "kind": "partnership"
+    },
+    {
+     "date": "2026-11-17",
+     "title": "argenx Expands Cradle AI Platform for Antibody Discovery",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOENVYWtPazBvZTI2Wm5hZ3RqakI5Zzh6WTJFTnFFcTRBblZvckNzRUtzS3ZJMl9IOUd4THdMZWtnbS10NVFqSEVTVm1VT0I3ZWxTZmo5S25MSEMtN1FaYXY3T1FvYlZJZ29ZTXFrczFEWGlJNWVsSGk2d1pxNVZXZWtFSHo1eEUxV2REZjZrV19aaEVzUC15S3UwalFkWWtZYUVXaQ?oc=5",
+     "source": "Contract Pharma",
+     "amount_usd_m": null,
+     "kind": "expansion"
+    },
+    {
+     "date": "2026-11-05",
+     "title": "UCB Partners With Cradle to Apply AI Across Antibody Discovery and Engineering",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN0lLU1JqXzJnNHhnWGx4eUx6Q18zYU1jX3JSOFlYNTZnTkdFNWpISzNMZ3JNUTBDZnBYVHprRktJVmJZMThLRWRaaG42R0F4bmRBaHk5NTYxalJqZ1ZrU18zMHhocjgtMkxxVDd1bXAtbFJvejBSbHhiRDhCU0xlQl9vbzNlNUNKQUxhU1h2V2hYQkloWDc4RkxjbFZwUVdSaFRQS2tnVjlVSU5NdU5mWGVrV19YaHVKMDRIU3hn?oc=5",
+     "source": "BioPharm International",
+     "amount_usd_m": null,
+     "kind": "partnership"
+    },
+    {
+     "date": "2026-11-04",
+     "title": "UCB brings Cradle’s AI protein design platform into antibody discovery",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcU9XdlVqUjJ2MUZMVUtMNndVb2VFTEtsNDV5bVBvV3hFZzVIbFN0M2dSYVVZaWU4Y2N2T09CT3FzYlFGRWJZTWJsOUJ0VXZzZ0xoOC1wMkdoQ29Xb29OSHBsRlJPNzNBWVBWXzY5YzVsYWpvaGdSa094VXRneTgzek1FM3JaU2YyWURKSUt6dDRtXzdEX2NhOUMyUHZoZGhOTG5DUVdjRzBrRmdlSW5hWlBoVEo5UQ?oc=5",
+     "source": "The Pharma Letter",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
+     "date": "2026-10-01",
+     "title": "Hansa Biopharma taps Cradle’s AI to design next-generation autoimmune therapeutics",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQanRQOG9TTHdSV2dSREpVUGt4aUVrWG55Z3BYeTJkLXg1aVZXRFJSNk9fckk2bU40eWRoQUEwbUxzVGtEd2dqaU45RnRiMnVaUG95MTl2RTZEbnFkWDZsLS1iQThldXNwYmF6Vm03clNTUHZkLTVLOG04Zi1ZOWgwRkZCVWVoTWpiQktFaDRqdkZIanNiYkVIeWJVaE92djZPLTk0WXJYV0QyNDBXemlPVXZ3?oc=5",
+     "source": "R&D World",
+     "amount_usd_m": null,
+     "kind": "partnership"
+    },
+    {
+     "date": "2026-10-01",
+     "title": "Hansa Biopharma Deploys Cradle’s AI Platform Across Discovery Pipeline",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVno5OHpuOXd4LWVHaGk1MVBRWndpaU5UNzVlbTdoMVBTbkR4MHpKR1BSY1NJX053bENKUGlCZTkzSkFQS01FRG1qaEpNUHdtZUVkZFZUQ09OeVpmY2pldEU2LTBORGlhcjM1ZWo5Y0hVV3cza3FuZzJRbzNlb2c2Z0R3RFhncWgyMWszRHhHNTFCTGRtUGc?oc=5",
+     "source": "Unite.AI",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
+     "date": "2026-07-13",
+     "title": "Cradle’s CEO on the AI agent boom and the reality of experimental feedback in life sciences",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUjVUTE45U3BhdXlyVWhUcmdqT1BWaWVVLXpTeWR1bHA0M25oX0hPdlNKRHZEUE04MFhkYnJjbWlhZThNb1htcnFXVi1LcGFoMm1fSXBJRmlsNGdpRzgzZ1k4SGttMmpWM0FWcy1id2pXZFp4VFEyMmRTY203b2Y3enh3TkQwR25PUjVwWmxOQWxHT3lQMFEzZFRydy1WOTV1TUxrTUhxcw?oc=5",
+     "source": "R&D World",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
+     "date": "2026-06-23",
+     "title": "From Cradle to Cartel: How Drug Rings Target Schools",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT0hhbFg3X3l6NkxNV2hMbDQ4b2tqX21hUXk3eTZRSVUydThDek1ueTdEVkthSUlHOF9pX3hqdFR2YmE3anV5VUlSbEhhWGlUc01YaVphSHlzN0dGdGFaZDY5SmI4RlNsaUJlNWdyY2cyekRNUThSeGszTzJVQzZqeXU2Z0lMOVk?oc=5",
+     "source": "The Namibian",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
+     "date": "2026-06-03",
+     "title": "Exclusive: Lundbeck taps Cradle for antibody design",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWmo3MG1XeFM0X3JVNjRrSXZwVi15S0phdC1DVjM1eC1hR1h1VFVDSFhzdnhpS2p6SjltSjVNUGRMN3lHZjdzM2YtTm9pY1FVMWJFMFEyOXhjNV9wV3JtUExLVjE1MFp0cGNma1hOVFlkaFV0S3BtWVV5cE81eVpjNEtPTzZWRDBGbTZ5TXFtVlk4UGlSaWhsWjBSMmtmcVhVSHVWQQ?oc=5",
+     "source": "Chemical & Engineering News",
+     "amount_usd_m": null,
+     "kind": "partnership"
+    },
+    {
+     "date": "2026-05-16",
+     "title": "Cradle co-founder Elise de Reus on why openness is protein engineering's competitive advantage",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb1NCbEdVcERHaXd3VXAtNnB4Q1BtZVE5WTBZdUZGbTZPd1V5MTJPMzVUNWZ3LWdrM2J3Ymtja1pUZmczVzE4TjlUV0dPUXhGYlRTUkFSRnFrOUZpUDh5eXlwQnljQUo5bHhBd3Y1ZHQwUndIYWVqSk9BNnF6RHBZV3l1UGRBNFZnME1ZWUcyM1h3cWNiSWNKbHBBem5lYVNtV29vMmluSlRZc3F4RXdpVklwMVZZZWZvWmp5bHZ6NmEzUQ?oc=5",
+     "source": "R&D World",
+     "amount_usd_m": null,
+     "kind": "news"
+    },
+    {
+     "date": "2026-02-05",
+     "title": "The Asclepieion of Kos: A Journey to the Cradle of Medicine in Ancient Greece",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUy12ZXdUVTdxWFlTdkx3NDU0ZlBBYnVQYUpqUDVvZGhCYjZtanRjWHh4aG1XNkJKMmdDLURBeno2VVZpSG5rcldsVTRUdTVlRWREWFhTVkdQaXJiUGtvWVhEN0FZU2VoaEd0Ykk1Ym1wTmozM2w1ejF1enVCWTRmdk93NHUwUHBMVlpKTQ?oc=5",
+     "source": "GreekReporter.com",
+     "amount_usd_m": null,
+     "kind": "news"
+    }
+   ],
+   "reason": {
+    "kind": "partnership",
+    "title": "argenx expands use of Cradle's AI protein-design platform",
+    "date": "2026-11-19",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeUQ0QjlseHhqQkw4ek5IRm9FeGtwNG45OFduQ0RaTzhtbnN6d05CYnE3b0pGN2pDSmk2ZUo0Wl9oOGhXclVsY1NYZVFCYU4zSkF0cXZaNGVWYU9sTDhqQmozaFRkVk04WEpGNFdCZmhGT0VEUUpFZEFoZVFaYmpkLXhCSWZKdkp3aUNxMnhMYnprdVl0b0E?oc=5"
+   },
+   "people_count": 0,
+   "commercial_roles": [],
+   "board": "",
+   "open_roles": 0,
+   "last_signal": "2026-11-28"
+  },
+  {
    "key": "relationtherapeutics",
    "name": "Relation Therapeutics",
    "hq": "London",
@@ -1799,124 +1925,6 @@
    "board": "https://apply.workable.com/bitfount",
    "open_roles": 0,
    "last_signal": "2026-10-08"
-  },
-  {
-   "key": "cradle",
-   "name": "Cradle",
-   "hq": "Amsterdam (London presence)",
-   "segment": "Lab automation & bio-AI tools",
-   "model": "sells_to_pharma",
-   "covenant": false,
-   "score": 53,
-   "parts": {
-    "team": 6,
-    "momentum": 10,
-    "fit": 22,
-    "uk": 15,
-    "reach": 0
-   },
-   "seeded": true,
-   "signals": [
-    {
-     "date": "2026-11-19",
-     "title": "argenx expands use of Cradle's AI protein-design platform",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeUQ0QjlseHhqQkw4ek5IRm9FeGtwNG45OFduQ0RaTzhtbnN6d05CYnE3b0pGN2pDSmk2ZUo0Wl9oOGhXclVsY1NYZVFCYU4zSkF0cXZaNGVWYU9sTDhqQmozaFRkVk04WEpGNFdCZmhGT0VEUUpFZEFoZVFaYmpkLXhCSWZKdkp3aUNxMnhMYnprdVl0b0E?oc=5",
-     "source": "Dealroom",
-     "amount_usd_m": null,
-     "kind": "partnership"
-    },
-    {
-     "date": "2026-11-17",
-     "title": "argenx Expands Cradle AI Platform for Antibody Discovery",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOENVYWtPazBvZTI2Wm5hZ3RqakI5Zzh6WTJFTnFFcTRBblZvckNzRUtzS3ZJMl9IOUd4THdMZWtnbS10NVFqSEVTVm1VT0I3ZWxTZmo5S25MSEMtN1FaYXY3T1FvYlZJZ29ZTXFrczFEWGlJNWVsSGk2d1pxNVZXZWtFSHo1eEUxV2REZjZrV19aaEVzUC15S3UwalFkWWtZYUVXaQ?oc=5",
-     "source": "Contract Pharma",
-     "amount_usd_m": null,
-     "kind": "expansion"
-    },
-    {
-     "date": "2026-11-05",
-     "title": "UCB Partners With Cradle to Apply AI Across Antibody Discovery and Engineering",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN0lLU1JqXzJnNHhnWGx4eUx6Q18zYU1jX3JSOFlYNTZnTkdFNWpISzNMZ3JNUTBDZnBYVHprRktJVmJZMThLRWRaaG42R0F4bmRBaHk5NTYxalJqZ1ZrU18zMHhocjgtMkxxVDd1bXAtbFJvejBSbHhiRDhCU0xlQl9vbzNlNUNKQUxhU1h2V2hYQkloWDc4RkxjbFZwUVdSaFRQS2tnVjlVSU5NdU5mWGVrV19YaHVKMDRIU3hn?oc=5",
-     "source": "BioPharm International",
-     "amount_usd_m": null,
-     "kind": "partnership"
-    },
-    {
-     "date": "2026-11-04",
-     "title": "UCB brings Cradle’s AI protein design platform into antibody discovery",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcU9XdlVqUjJ2MUZMVUtMNndVb2VFTEtsNDV5bVBvV3hFZzVIbFN0M2dSYVVZaWU4Y2N2T09CT3FzYlFGRWJZTWJsOUJ0VXZzZ0xoOC1wMkdoQ29Xb29OSHBsRlJPNzNBWVBWXzY5YzVsYWpvaGdSa094VXRneTgzek1FM3JaU2YyWURKSUt6dDRtXzdEX2NhOUMyUHZoZGhOTG5DUVdjRzBrRmdlSW5hWlBoVEo5UQ?oc=5",
-     "source": "The Pharma Letter",
-     "amount_usd_m": null,
-     "kind": "news"
-    },
-    {
-     "date": "2026-10-01",
-     "title": "Hansa Biopharma taps Cradle’s AI to design next-generation autoimmune therapeutics",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQanRQOG9TTHdSV2dSREpVUGt4aUVrWG55Z3BYeTJkLXg1aVZXRFJSNk9fckk2bU40eWRoQUEwbUxzVGtEd2dqaU45RnRiMnVaUG95MTl2RTZEbnFkWDZsLS1iQThldXNwYmF6Vm03clNTUHZkLTVLOG04Zi1ZOWgwRkZCVWVoTWpiQktFaDRqdkZIanNiYkVIeWJVaE92djZPLTk0WXJYV0QyNDBXemlPVXZ3?oc=5",
-     "source": "R&D World",
-     "amount_usd_m": null,
-     "kind": "partnership"
-    },
-    {
-     "date": "2026-10-01",
-     "title": "Hansa Biopharma Deploys Cradle’s AI Platform Across Discovery Pipeline",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVno5OHpuOXd4LWVHaGk1MVBRWndpaU5UNzVlbTdoMVBTbkR4MHpKR1BSY1NJX053bENKUGlCZTkzSkFQS01FRG1qaEpNUHdtZUVkZFZUQ09OeVpmY2pldEU2LTBORGlhcjM1ZWo5Y0hVV3cza3FuZzJRbzNlb2c2Z0R3RFhncWgyMWszRHhHNTFCTGRtUGc?oc=5",
-     "source": "Unite.AI",
-     "amount_usd_m": null,
-     "kind": "news"
-    },
-    {
-     "date": "2026-07-13",
-     "title": "Cradle’s CEO on the AI agent boom and the reality of experimental feedback in life sciences",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUjVUTE45U3BhdXlyVWhUcmdqT1BWaWVVLXpTeWR1bHA0M25oX0hPdlNKRHZEUE04MFhkYnJjbWlhZThNb1htcnFXVi1LcGFoMm1fSXBJRmlsNGdpRzgzZ1k4SGttMmpWM0FWcy1id2pXZFp4VFEyMmRTY203b2Y3enh3TkQwR25PUjVwWmxOQWxHT3lQMFEzZFRydy1WOTV1TUxrTUhxcw?oc=5",
-     "source": "R&D World",
-     "amount_usd_m": null,
-     "kind": "news"
-    },
-    {
-     "date": "2026-06-03",
-     "title": "Exclusive: Lundbeck taps Cradle for antibody design",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWmo3MG1XeFM0X3JVNjRrSXZwVi15S0phdC1DVjM1eC1hR1h1VFVDSFhzdnhpS2p6SjltSjVNUGRMN3lHZjdzM2YtTm9pY1FVMWJFMFEyOXhjNV9wV3JtUExLVjE1MFp0cGNma1hOVFlkaFV0S3BtWVV5cE81eVpjNEtPTzZWRDBGbTZ5TXFtVlk4UGlSaWhsWjBSMmtmcVhVSHVWQQ?oc=5",
-     "source": "Chemical & Engineering News",
-     "amount_usd_m": null,
-     "kind": "partnership"
-    },
-    {
-     "date": "2026-05-16",
-     "title": "Cradle co-founder Elise de Reus on why openness is protein engineering's competitive advantage",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb1NCbEdVcERHaXd3VXAtNnB4Q1BtZVE5WTBZdUZGbTZPd1V5MTJPMzVUNWZ3LWdrM2J3Ymtja1pUZmczVzE4TjlUV0dPUXhGYlRTUkFSRnFrOUZpUDh5eXlwQnljQUo5bHhBd3Y1ZHQwUndIYWVqSk9BNnF6RHBZV3l1UGRBNFZnME1ZWUcyM1h3cWNiSWNKbHBBem5lYVNtV29vMmluSlRZc3F4RXdpVklwMVZZZWZvWmp5bHZ6NmEzUQ?oc=5",
-     "source": "R&D World",
-     "amount_usd_m": null,
-     "kind": "news"
-    },
-    {
-     "date": "2026-01-07",
-     "title": "Bayer and Cradle enter collaboration to enhance AI-enabled antibody discovery and optimization",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQR211QXYzaTkyUHlPSFJjZDFrb2JmdzM4LWJkVm1DeTZFcjIzNmVFZlA1aFNCWGFNVEVTQzl2TllDOW1idGdvT1I4LXBCdWprV090eERyTzdNcXZyaU55alV3M0VjbXkyajBmOXNneGpZTEQ3UW93T3c4NkVMbHFJNnpXR0pjN2pHcDBHVjlpUkJJWGFnSTl5Y1NfaVU1aDhVV0t5cVdRR3p3WTJ0RXpSREdFWVJaSXMxU1ZnUmF4Y0hyc3N4UUhBSzJwZk5sM2g0aHd1MzZLSGdobjU0dW4tQXp4M3E?oc=5",
-     "source": "PR Newswire",
-     "amount_usd_m": null,
-     "kind": "partnership"
-    },
-    {
-     "date": "2025-12-16",
-     "title": "Cradle AI-powered protein engineering platform serving six of top 25 pharma leaders",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbjdOWUNjeFFCRzVvM2xONEp1aHBZY0dhazdMRmdITV92N2o2a2w4Zkx4MUlvTE1Ca012QmdjaTdKbEpCcmp6SXZVQXJvZ2hSeExrMUZLN1RubWNGOU9hd1NNQkVvcjNxSE0zdjJINkpwZXhXd2NSa19lYm9KUTZWZ0lEY1UxTkRvQU5XVng1RzJQQ09IZFJNZ0habE0yUXJHN1FSZ2FvcjZzWWhXOXI4THRJbjdNcmxzcXJUbG1HNzFuVXRIR1lwSWZqamZNT24weVdjYzBn?oc=5",
-     "source": "PR Newswire",
-     "amount_usd_m": null,
-     "kind": "news"
-    }
-   ],
-   "reason": {
-    "kind": "partnership",
-    "title": "argenx expands use of Cradle's AI protein-design platform",
-    "date": "2026-11-19",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeUQ0QjlseHhqQkw4ek5IRm9FeGtwNG45OFduQ0RaTzhtbnN6d05CYnE3b0pGN2pDSmk2ZUo0Wl9oOGhXclVsY1NYZVFCYU4zSkF0cXZaNGVWYU9sTDhqQmozaFRkVk04WEpGNFdCZmhGT0VEUUpFZEFoZVFaYmpkLXhCSWZKdkp3aUNxMnhMYnprdVl0b0E?oc=5"
-   },
-   "people_count": 0,
-   "commercial_roles": [],
-   "board": "",
-   "open_roles": 0,
-   "last_signal": "2026-11-19"
   },
   {
    "key": "perspectum",
