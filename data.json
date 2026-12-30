@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T15:15:46+00:00",
+ "generated_at": "2026-12-30T14:34:21+00:00",
  "companies": [
   {
    "name": "CodeRabbit",
@@ -74,7 +74,7 @@
    "auto": false,
    "horizon": "now",
    "why_now": "SDR/BDR open; route to AE not stated: ask on first contact",
-   "signal_age": 139
+   "signal_age": 140
   },
   {
    "name": "Dust",
@@ -1135,6 +1135,78 @@
    "signal_age": null
   },
   {
+   "name": "Saviynt",
+   "sector": "Cybersecurity",
+   "score": 74,
+   "status": "Check first",
+   "hiring": "Job board matched by name: check it's the right company. SDR/BDR open; route to AE not stated: ask on first contact",
+   "parts": {
+    "team": 12,
+    "pay": 13,
+    "industry": 20,
+    "timing": 25,
+    "path": 4
+   },
+   "jobs": [
+    {
+     "title": "Sales Development Representative - Bi-lingual (German / French / Swedish / Norwegian / Danish / Spanish / Finnish / Arabic / Italian)",
+     "location": "London",
+     "url": "https://jobs.lever.co/saviynt/73b92781-6468-4574-bac8-3fb090b7d1b0",
+     "pay": "",
+     "kind": "sdr",
+     "new": false,
+     "flags": [
+      "needs German?"
+     ],
+     "first_seen": "2026-05-19",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": false
+    },
+    {
+     "title": "Sales Development Representative - Southern",
+     "location": "London",
+     "url": "https://jobs.lever.co/saviynt/d50560da-234b-4334-83f4-2e4edb19e6ab",
+     "pay": "",
+     "kind": "sdr",
+     "new": false,
+     "flags": [],
+     "first_seen": "2026-11-12",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": true
+    },
+    {
+     "title": "Strategic Account Executive EMEA – Application Access Governance (AAG)",
+     "location": "Remote UK / Remote",
+     "url": "https://jobs.lever.co/saviynt/ffa5bae0-a6dd-41ff-a469-ad425397dec4",
+     "pay": "",
+     "kind": "ae",
+     "new": false,
+     "flags": [],
+     "first_seen": "2025-10-02",
+     "route": "none",
+     "route_quote": "",
+     "inbound_led": false,
+     "spanish": false
+    }
+   ],
+   "board": "https://jobs.lever.co/saviynt",
+   "board_kind": "lever",
+   "board_verified": false,
+   "signal": "",
+   "signal_date": "",
+   "signal_kind": "",
+   "note": "From the company universe",
+   "source": "",
+   "auto": true,
+   "horizon": "now",
+   "why_now": "Job board matched by name: check it's the right company. SDR/BDR open; route to AE not stated: ask on first contact",
+   "signal_age": null
+  },
+  {
    "name": "Zilch",
    "sector": "Fintech",
    "score": 69,
@@ -1216,7 +1288,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 173
+   "signal_age": 174
   },
   {
    "name": "Zenity",
@@ -1242,8 +1314,8 @@
    "source": "",
    "auto": false,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 44 days ago",
-   "signal_age": 44
+   "why_now": "UK / EMEA sales leader hire, 45 days ago",
+   "signal_age": 45
   },
   {
    "name": "incident.io",
@@ -1269,8 +1341,8 @@
    "source": "",
    "auto": true,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 75 days ago",
-   "signal_age": 75
+   "why_now": "UK / EMEA sales leader hire, 76 days ago",
+   "signal_age": 76
   },
   {
    "name": "Geordie AI",
@@ -1312,7 +1384,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 215
+   "signal_age": 216
   },
   {
    "name": "Conduct",
@@ -1368,7 +1440,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "Sales leader hiring",
-   "signal_age": 19
+   "signal_age": 20
   },
   {
    "name": "Monzo",
@@ -1410,7 +1482,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 11
+   "signal_age": 12
   },
   {
    "name": "Hiverge",
@@ -1452,7 +1524,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 26
+   "signal_age": 27
   },
   {
    "name": "Arondite",
@@ -1479,7 +1551,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 22
+   "signal_age": 23
   },
   {
    "name": "VC Plural",
@@ -1506,7 +1578,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 17
+   "signal_age": 18
   },
   {
    "name": "Valarian",
@@ -1533,7 +1605,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 169
+   "signal_age": 170
   },
   {
    "name": "Arrakis",
@@ -1560,7 +1632,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 158
+   "signal_age": 159
   },
   {
    "name": "Onyx Security",
@@ -1587,7 +1659,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 19
+   "signal_age": 20
   },
   {
    "name": "Fractile",
@@ -1614,7 +1686,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 42
+   "signal_age": 43
   },
   {
    "name": "Agon",
@@ -1641,7 +1713,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 36
+   "signal_age": 37
   },
   {
    "name": "Datology",
@@ -1668,7 +1740,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 22
+   "signal_age": 23
   },
   {
    "name": "Ankar",
@@ -1695,7 +1767,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 377
+   "signal_age": 378
   },
   {
    "name": "Model ML",
@@ -1722,7 +1794,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 42
+   "signal_age": 43
   },
   {
    "name": "Capital Group",
@@ -1749,7 +1821,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 20
+   "signal_age": 21
   },
   {
    "name": "ORCA Computing",
@@ -1776,7 +1848,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 12
+   "signal_age": 13
   },
   {
    "name": "Arrive",
@@ -1803,7 +1875,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 41
+   "signal_age": 42
   },
   {
    "name": "CloudBees",
@@ -1848,7 +1920,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 47
+   "signal_age": 48
   },
   {
    "name": "ClickUp",
@@ -1910,7 +1982,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 26
+   "signal_age": 27
   },
   {
    "name": "FTV Capital",
@@ -1937,7 +2009,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 21
+   "signal_age": 22
   },
   {
    "name": "Mindgard",
@@ -1964,7 +2036,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 139
+   "signal_age": 140
   },
   {
    "name": "Gradient Labs",
@@ -1991,7 +2063,7 @@
    "auto": false,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 211
+   "signal_age": 212
   },
   {
    "name": "Tracebit",
@@ -2018,7 +2090,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 287
+   "signal_age": 288
   }
  ],
  "spotted": [],
