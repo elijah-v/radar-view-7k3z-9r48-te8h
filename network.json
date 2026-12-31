@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T14:35:58+00:00",
+ "generated_at": "2026-12-31T14:47:00+00:00",
  "companies": [
   {
    "key": "boltz",
@@ -365,10 +365,10 @@
    "segment": "Pharma data & AI software",
    "model": "sells_to_pharma",
    "covenant": false,
-   "score": 78,
+   "score": 77,
    "parts": {
     "team": 25,
-    "momentum": 9,
+    "momentum": 8,
     "fit": 25,
     "uk": 15,
     "reach": 4

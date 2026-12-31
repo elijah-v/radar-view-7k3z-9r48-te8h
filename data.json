@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T14:34:21+00:00",
+ "generated_at": "2026-12-31T14:45:25+00:00",
  "companies": [
   {
    "name": "CodeRabbit",
@@ -74,7 +74,7 @@
    "auto": false,
    "horizon": "now",
    "why_now": "SDR/BDR open; route to AE not stated: ask on first contact",
-   "signal_age": 140
+   "signal_age": 141
   },
   {
    "name": "Dust",
@@ -589,20 +589,6 @@
      "new": false,
      "flags": [],
      "first_seen": "2026-10-22",
-     "route": "none",
-     "route_quote": "",
-     "inbound_led": false,
-     "spanish": false
-    },
-    {
-     "title": "Senior Account Executive",
-     "location": "United Kingdom / Remote",
-     "url": "https://jobs.ashbyhq.com/cohere/bdcdc6d1-2379-40fe-bfb6-d61768043b37",
-     "pay": "",
-     "kind": "ae",
-     "new": false,
-     "flags": [],
-     "first_seen": "2026-10-02",
      "route": "none",
      "route_quote": "",
      "inbound_led": false,
@@ -1288,7 +1274,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 174
+   "signal_age": 175
   },
   {
    "name": "Zenity",
@@ -1314,8 +1300,8 @@
    "source": "",
    "auto": false,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 45 days ago",
-   "signal_age": 45
+   "why_now": "UK / EMEA sales leader hire, 46 days ago",
+   "signal_age": 46
   },
   {
    "name": "incident.io",
@@ -1341,8 +1327,8 @@
    "source": "",
    "auto": true,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 76 days ago",
-   "signal_age": 76
+   "why_now": "UK / EMEA sales leader hire, 77 days ago",
+   "signal_age": 77
   },
   {
    "name": "Geordie AI",
@@ -1384,7 +1370,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 216
+   "signal_age": 217
   },
   {
    "name": "Conduct",
@@ -1440,7 +1426,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "Sales leader hiring",
-   "signal_age": 20
+   "signal_age": 21
   },
   {
    "name": "Monzo",
@@ -1482,7 +1468,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 12
+   "signal_age": 13
   },
   {
    "name": "Hiverge",
@@ -1524,7 +1510,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 27
+   "signal_age": 28
   },
   {
    "name": "Arondite",
@@ -1551,7 +1537,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 23
+   "signal_age": 24
   },
   {
    "name": "VC Plural",
@@ -1578,7 +1564,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 18
+   "signal_age": 19
   },
   {
    "name": "Valarian",
@@ -1605,7 +1591,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 170
+   "signal_age": 171
   },
   {
    "name": "Arrakis",
@@ -1632,7 +1618,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 159
+   "signal_age": 160
   },
   {
    "name": "Onyx Security",
@@ -1659,7 +1645,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 20
+   "signal_age": 21
   },
   {
    "name": "Fractile",
@@ -1686,7 +1672,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 43
+   "signal_age": 44
   },
   {
    "name": "Agon",
@@ -1713,7 +1699,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 37
+   "signal_age": 38
   },
   {
    "name": "Datology",
@@ -1740,7 +1726,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 23
+   "signal_age": 24
   },
   {
    "name": "Ankar",
@@ -1767,7 +1753,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 378
+   "signal_age": 379
   },
   {
    "name": "Model ML",
@@ -1794,7 +1780,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 43
+   "signal_age": 44
   },
   {
    "name": "Capital Group",
@@ -1821,7 +1807,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 21
+   "signal_age": 22
   },
   {
    "name": "ORCA Computing",
@@ -1848,7 +1834,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 13
+   "signal_age": 14
   },
   {
    "name": "Arrive",
@@ -1875,7 +1861,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 42
+   "signal_age": 43
   },
   {
    "name": "CloudBees",
@@ -1920,7 +1906,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 48
+   "signal_age": 49
   },
   {
    "name": "ClickUp",
@@ -1982,7 +1968,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 27
+   "signal_age": 28
   },
   {
    "name": "FTV Capital",
@@ -2009,7 +1995,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 22
+   "signal_age": 23
   },
   {
    "name": "Mindgard",
@@ -2036,7 +2022,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 140
+   "signal_age": 141
   },
   {
    "name": "Gradient Labs",
@@ -2063,7 +2049,7 @@
    "auto": false,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 212
+   "signal_age": 213
   },
   {
    "name": "Tracebit",
@@ -2090,7 +2076,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 288
+   "signal_age": 289
   }
  ],
  "spotted": [],
