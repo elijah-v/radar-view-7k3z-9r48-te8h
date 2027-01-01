@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T14:45:25+00:00",
+ "generated_at": "2027-01-01T15:11:58+00:00",
  "companies": [
   {
    "name": "CodeRabbit",
@@ -74,7 +74,7 @@
    "auto": false,
    "horizon": "now",
    "why_now": "SDR/BDR open; route to AE not stated: ask on first contact",
-   "signal_age": 141
+   "signal_age": 142
   },
   {
    "name": "Dust",
@@ -1274,7 +1274,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 175
+   "signal_age": 176
   },
   {
    "name": "Zenity",
@@ -1300,8 +1300,8 @@
    "source": "",
    "auto": false,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 46 days ago",
-   "signal_age": 46
+   "why_now": "UK / EMEA sales leader hire, 47 days ago",
+   "signal_age": 47
   },
   {
    "name": "incident.io",
@@ -1327,8 +1327,8 @@
    "source": "",
    "auto": true,
    "horizon": "now",
-   "why_now": "UK / EMEA sales leader hire, 77 days ago",
-   "signal_age": 77
+   "why_now": "UK / EMEA sales leader hire, 78 days ago",
+   "signal_age": 78
   },
   {
    "name": "Geordie AI",
@@ -1370,7 +1370,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 217
+   "signal_age": 218
   },
   {
    "name": "Conduct",
@@ -1426,7 +1426,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "Sales leader hiring",
-   "signal_age": 21
+   "signal_age": 22
   },
   {
    "name": "Monzo",
@@ -1468,7 +1468,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 13
+   "signal_age": 14
   },
   {
    "name": "Hiverge",
@@ -1510,7 +1510,7 @@
    "auto": true,
    "horizon": "now",
    "why_now": "AE hiring, no SDR",
-   "signal_age": 28
+   "signal_age": 29
   },
   {
    "name": "Arondite",
@@ -1537,7 +1537,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 24
+   "signal_age": 25
   },
   {
    "name": "VC Plural",
@@ -1564,7 +1564,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 19
+   "signal_age": 20
   },
   {
    "name": "Valarian",
@@ -1591,7 +1591,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 171
+   "signal_age": 172
   },
   {
    "name": "Arrakis",
@@ -1618,7 +1618,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 160
+   "signal_age": 161
   },
   {
    "name": "Onyx Security",
@@ -1645,7 +1645,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 21
+   "signal_age": 22
   },
   {
    "name": "Fractile",
@@ -1672,7 +1672,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 44
+   "signal_age": 45
   },
   {
    "name": "Agon",
@@ -1699,7 +1699,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 38
+   "signal_age": 39
   },
   {
    "name": "Datology",
@@ -1726,7 +1726,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 24
+   "signal_age": 25
   },
   {
    "name": "Ankar",
@@ -1753,7 +1753,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 379
+   "signal_age": 380
   },
   {
    "name": "Model ML",
@@ -1780,7 +1780,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 44
+   "signal_age": 45
   },
   {
    "name": "Capital Group",
@@ -1807,7 +1807,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 22
+   "signal_age": 23
   },
   {
    "name": "ORCA Computing",
@@ -1834,7 +1834,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 14
+   "signal_age": 15
   },
   {
    "name": "Arrive",
@@ -1861,7 +1861,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 43
+   "signal_age": 44
   },
   {
    "name": "CloudBees",
@@ -1906,7 +1906,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 49
+   "signal_age": 50
   },
   {
    "name": "ClickUp",
@@ -1968,7 +1968,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 28
+   "signal_age": 29
   },
   {
    "name": "FTV Capital",
@@ -1995,7 +1995,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 23
+   "signal_age": 24
   },
   {
    "name": "Mindgard",
@@ -2022,7 +2022,7 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 141
+   "signal_age": 142
   },
   {
    "name": "Gradient Labs",
@@ -2049,7 +2049,7 @@
    "auto": false,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 213
+   "signal_age": 214
   },
   {
    "name": "Tracebit",
@@ -2076,11 +2076,87 @@
    "auto": true,
    "horizon": "pipeline",
    "why_now": "",
-   "signal_age": 289
+   "signal_age": 290
   }
  ],
- "spotted": [],
+ "spotted": [
+  {
+   "name": "Cybersecurity Threat",
+   "score": 54,
+   "kind": "funding",
+   "title": "Bill Ackman’s Dire Warning of a ‘Massive’ Cybersecurity Threat Raises Major Concern for Retirees - AOL.co.uk",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS1FuQXQzYXJTTWc1aVVFb1F4QTV3QnV1ZlR4b0Vfb2VsdElkV2IzVTJrdDB2ZmJwQ1hJQVlqNG1aRlVaY0NVWTVWNmZ4ZFR5aVJpTWd3YzZtb1FLTWFweGVEamRERG9xVFZvTnQtWWdTT25SMDRWUGJMTHhqdTVGbG9rNjU?oc=5",
+   "published": "2027-01-01",
+   "source": "AOL.co.uk",
+   "sector": "Cybersecurity",
+   "covenant": false,
+   "tracked": false
+  },
+  {
+   "name": "Sablefell",
+   "score": 54,
+   "kind": "funding",
+   "title": "Sablefell Raises $7 Million Pre-Seed to Build AI Cyber Defenses in Europe - NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMDBpRUpkd0U2X2JsbzE4aUJfT1ZidGhOT3pJVlZ6Tm9vQzVUSE5HWEY3Vm9HQURaNFo0NkdzY3BydG5XZUhxbjhJUzV2aTJRaWVhazNfQTk5VHJlZWNHMWg4UzFvenk1TzEyYTBiUURMd0U1SVg4SkhScUZjRmZhSkNiNlJMUUh6b3VYQVptSkszaW5NUWpfY1N4c3pSR0RiZWQ5OEwtT0k0UzNzaURMZWVVdmlIOFo0RlVxbDhMRHVFM0NDNWF2SjlqMEYySERXd1E?oc=5",
+   "published": "2026-12-29",
+   "source": "NewsBreak: Local News & Alerts",
+   "sector": "Cybersecurity",
+   "covenant": false,
+   "tracked": false
+  },
+  {
+   "name": "Arenko",
+   "score": 52,
+   "kind": "funding",
+   "title": "British CleanTech scaleup Arenko raises €3.8 million as valuation approaches €82 million, filings reveal - EU-Startups",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVzNkYWk3b2ViTzVDbEhXWV9LS0o5MHA4X003eTJmbUlGVWhYUGlNQWZMUGd4cVBXdzVnX0NsMVFZeW1JeGJTR2QzOHAzNFRIZENlWkdSUDhTcFFHNWFWeGdLZjdsV0hIUDJxaEhSMUVJVVpzOGpSWGJ1ajEzRHhSVFMxT1NnQk53dThOQ3pycWVaUjJ6enVrMmlXQUJxempoRHpFQWpKbF9jZFlMdzFiSU1Pb1ZjaldyQmF6aDBuU2lTMGhNdElydF9hZjJRV0x5QjR3c2VXNA?oc=5",
+   "published": "2026-12-31",
+   "source": "EU-Startups",
+   "sector": "Other",
+   "covenant": false,
+   "tracked": false
+  }
+ ],
  "pipeline": [
+  {
+   "company": "Cybersecurity Threat",
+   "kind": "funding",
+   "date": "2027-01-01",
+   "title": "Bill Ackman’s Dire Warning of a ‘Massive’ Cybersecurity Threat Raises Major Concern for Retirees - AOL.co.uk",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS1FuQXQzYXJTTWc1aVVFb1F4QTV3QnV1ZlR4b0Vfb2VsdElkV2IzVTJrdDB2ZmJwQ1hJQVlqNG1aRlVaY0NVWTVWNmZ4ZFR5aVJpTWd3YzZtb1FLTWFweGVEamRERG9xVFZvTnQtWWdTT25SMDRWUGJMTHhqdTVGbG9rNjU?oc=5",
+   "score": 54,
+   "sector": "Cybersecurity",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
+  {
+   "company": "Arenko",
+   "kind": "funding",
+   "date": "2026-12-31",
+   "title": "British CleanTech scaleup Arenko raises €3.8 million as valuation approaches €82 million, filings reveal - EU-Startups",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVzNkYWk3b2ViTzVDbEhXWV9LS0o5MHA4X003eTJmbUlGVWhYUGlNQWZMUGd4cVBXdzVnX0NsMVFZeW1JeGJTR2QzOHAzNFRIZENlWkdSUDhTcFFHNWFWeGdLZjdsV0hIUDJxaEhSMUVJVVpzOGpSWGJ1ajEzRHhSVFMxT1NnQk53dThOQ3pycWVaUjJ6enVrMmlXQUJxempoRHpFQWpKbF9jZFlMdzFiSU1Pb1ZjaldyQmF6aDBuU2lTMGhNdElydF9hZjJRV0x5QjR3c2VXNA?oc=5",
+   "score": 52,
+   "sector": "Other",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
+  {
+   "company": "Sablefell",
+   "kind": "funding",
+   "date": "2026-12-29",
+   "title": "Sablefell Raises $7 Million Pre-Seed to Build AI Cyber Defenses in Europe - NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMDBpRUpkd0U2X2JsbzE4aUJfT1ZidGhOT3pJVlZ6Tm9vQzVUSE5HWEY3Vm9HQURaNFo0NkdzY3BydG5XZUhxbjhJUzV2aTJRaWVhazNfQTk5VHJlZWNHMWg4UzFvenk1TzEyYTBiUURMd0U1SVg4SkhScUZjRmZhSkNiNlJMUUh6b3VYQVptSkszaW5NUWpfY1N4c3pSR0RiZWQ5OEwtT0k0UzNzaURMZWVVdmlIOFo0RlVxbDhMRHVFM0NDNWF2SjlqMEYySERXd1E?oc=5",
+   "score": 54,
+   "sector": "Cybersecurity",
+   "tracked": false,
+   "hiring": "",
+   "board": "",
+   "covenant": false
+  },
   {
    "company": "Sablefell",
    "kind": "funding",
